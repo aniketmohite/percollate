@@ -9,7 +9,79 @@ It turns them into one traceable recommendation: bid range, no bid, insufficient
 
 This repository is a take-home assessment for Percollate.
 
+## Quick start
+
+**1. Get access.** The repository is private. Accept the GitHub collaborator invite for https://github.com/aniketmohite/percollate.
+
+**2. Install the prerequisites (once).**
+- **macOS:** `brew install uv node` and `brew install --cask libreoffice`
+- **Ubuntu/Debian:** install uv (`curl -LsSf https://astral.sh/uv/install.sh | sh`) and Node.js 20 or newer, then run `sudo apt-get install -y libreoffice-calc`
+- **Windows:** not tested. Use WSL2 and follow the Ubuntu steps.
+
+LibreOffice is needed for calculations. Without it the app still starts, but it can't compute results.
+
+**3. Clone and set up.**
+
+```bash
+git clone https://github.com/aniketmohite/percollate.git
+cd percollate
+./setup.sh
+```
+
+If git asks for credentials, run `gh auth login` first, or use the SSH URL. `setup.sh` creates `.env`, installs the backend (Python 3.12) and frontend packages, and creates the local database.
+
+**4. Configure AI (optional).** Nothing is required. To turn on the AI assistant, edit `.env`:
+
+```
+PERCOLLATE_LLM_PROVIDER=openai
+PERCOLLATE_LLM_MODEL=gpt-5.4-mini
+PERCOLLATE_LLM_API_KEY=<your key>
+```
+
+Without these, everything except the assistant works. All settings are listed under [Environment variables](#environment-variables).
+
+**5. Start the app.** Use two terminals, both in the `percollate` folder:
+
+```bash
+# Terminal 1: API
+cd backend && uv run uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+# Terminal 2: web app
+cd frontend && npm run dev
+```
+
+**6. Use it.** Open **http://localhost:5173**.
+1. **Create an account.** Any email works; the password needs at least 10 characters.
+2. **Create a project.** Click *New bid project*, type a name, then click *Create project and add files*.
+3. **Upload the three files:** the *Tender PDF*, the *Financial model* (.xlsx) and the *Auction history* (.xlsx).
+   - Wait for **All three files ready**. It takes 1–2 minutes; keep the tab open.
+   - No files of your own? Use the sample set in [`backend/tests/fixtures/clean_pack/`](backend/tests/fixtures/clean_pack/).
+4. **Answer the review questions.** Click *Review what Percollate understood* and answer the questions. The recommended answers are marked. Then click *Continue to the bid decision*.
+5. **Get the recommendation.** Enter a capacity (MW) and a minimum equity IRR (%), then click *Calculate recommendation*. It takes 10–30 seconds. Expected results:
+
+   | Files | Inputs | Result |
+   |---|---|---|
+   | Supplied assessment files | 200 MW, 14% | No bid |
+   | Supplied assessment files | 200 MW, 12.5% | Bid range ₹2.49–₹2.54/kWh |
+   | Sample pack | 100 MW, 12% | No bid (500 MW tender, 8 comparable auctions) |
+
+6. **See the details.** *Source evidence and calculation details* opens the analyst views and the AI assistant.
+
+The full walkthrough, with the exact answers to choose, is under [Reviewer walkthrough](#reviewer-walkthrough).
+
+**7. Stop or reset.**
+- To stop, press Ctrl+C in both terminals.
+- To start from scratch, delete the `data/` folder, then run `cd backend && uv run alembic upgrade head`.
+
+**Troubleshooting**
+- **"Calculations unavailable":** LibreOffice wasn't found. Install it, or set `PERCOLLATE_SOFFICE_PATH` in `.env`.
+- **Port already in use:** stop whatever is running on port 8000 or 5173.
+- **Status check:** http://127.0.0.1:8000/api/readiness
+
+---
+
 **Contents**
+- [Quick start](#quick-start)
 - [Product overview](#product-overview)
 - [Core capabilities](#core-capabilities)
 - [Technology stack](#technology-stack)
