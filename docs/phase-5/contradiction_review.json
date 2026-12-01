@@ -1,0 +1,334 @@
+{
+  "reviewed_by": "assistant expert review against the PDF (Phase 0 references)",
+  "summary": {
+    "items": 21,
+    "countable": 20,
+    "deterministic": {
+      "detected": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        15,
+        20
+      ],
+      "partial": [
+        14,
+        21
+      ],
+      "handled_not_detected": [
+        5
+      ]
+    },
+    "ai": {
+      "detected": [
+        2,
+        9,
+        10
+      ],
+      "partial": [
+        6,
+        14
+      ],
+      "issues_verified": 10,
+      "false_positives": 4
+    },
+    "combined": {
+      "detected": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        15,
+        20
+      ],
+      "partial": [
+        14,
+        21
+      ],
+      "missed": [
+        7,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    "material_blockers": [
+      1,
+      4,
+      6,
+      9
+    ],
+    "material_missed": [],
+    "deterministic_false_positives": 1,
+    "classification_counts": {
+      "missing_information": 4,
+      "outdated_or_conflicting_example": 1,
+      "confirmed_contradiction": 4,
+      "potential_ambiguity": 6,
+      "non_material_inconsistency": 1,
+      "missing_referenced_document": 2,
+      "different_conditions_or_scopes": 3
+    }
+  },
+  "phase0_issues": [
+    {
+      "id": 1,
+      "issue": "No tariff ceiling stated",
+      "classification": "missing_information",
+      "material_decision_blocker": true,
+      "deterministic": "detected",
+      "ai": "no",
+      "how": "Requirement \"tariff ceiling: not stated\" + explicit decision rule_absent:tariff_ceiling (blocks simulation until confirmed)"
+    },
+    {
+      "id": 2,
+      "issue": "Shortlisting example (n = T-1 = 7) inconsistent with the 8 bidders shown",
+      "classification": "outdated_or_conflicting_example",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "yes",
+      "how": "AI issue \"Eligibility shortlisting example does not clearly follow the stated formula\" (quotes verified p50-51). Deterministic example checks cover the price band and tariff precision only"
+    },
+    {
+      "id": 3,
+      "issue": "Auto-extension trigger: zone change (cl 40.4) vs any bid in the last 8 minutes (Annex-A rule 3)",
+      "classification": "confirmed_contradiction",
+      "material_decision_blocker": false,
+      "deterministic": "detected",
+      "ai": "no",
+      "how": "Interpretation era_extension_trigger (two statements classified zone_change vs any_bid); informational because replay uses final tariffs"
+    },
+    {
+      "id": 4,
+      "issue": "Range bound rounding (1.65 x 1.02 = 1.683 shown as 1.68) not stated",
+      "classification": "potential_ambiguity",
+      "material_decision_blocker": true,
+      "deterministic": "detected",
+      "ai": "no",
+      "how": "Decision price_band_rounding; the illustration is shown as evidence consistent with both truncate and round"
+    },
+    {
+      "id": 5,
+      "issue": "Under-award possible (S_E < 700 if S_T < 875 MW; range can leave S_E unfilled)",
+      "classification": "non_material_inconsistency",
+      "material_decision_blocker": false,
+      "deterministic": "handled",
+      "ai": "no",
+      "how": "Not a contradiction: a consequence of the rules. The engine reports unallocated capacity in every trace"
+    },
+    {
+      "id": 6,
+      "issue": "Partial award: \"greater than 50 MW\" vs \"not less than 50 MW\"; granularity not stated",
+      "classification": "confirmed_contradiction",
+      "material_decision_blocker": true,
+      "deterministic": "detected",
+      "ai": "partial",
+      "how": "Conflict requirement:min_award_mw (threshold inclusivity) + decision partial_award_granularity; AI flagged the 50% acceptance threshold as unclear"
+    },
+    {
+      "id": 7,
+      "issue": "Whether Green/Orange zones reflect the 2% range",
+      "classification": "potential_ambiguity",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "Not detected. Non-material for replay (zones describe live e-RA dynamics, which are not modelled)"
+    },
+    {
+      "id": 8,
+      "issue": "CUF band \"+10% / -15% of declared\": relative vs absolute",
+      "classification": "potential_ambiguity",
+      "material_decision_blocker": false,
+      "deterministic": "detected",
+      "ai": "no",
+      "how": "Decision cuf_band_basis (affects compliance information, not simulation)"
+    },
+    {
+      "id": 9,
+      "issue": "PPA terms missing (shortfall, excess energy, payment security, LPS)",
+      "classification": "missing_referenced_document",
+      "material_decision_blocker": true,
+      "deterministic": "detected",
+      "ai": "yes",
+      "how": "PPA/PSA referred to but not included; information deferred to the PPA; compliance shows them as unknown. AI flagged the clause 20.4 / PPA deferral"
+    },
+    {
+      "id": 10,
+      "issue": "Key dates \"as per NIT\"",
+      "classification": "missing_referenced_document",
+      "material_decision_blocker": false,
+      "deterministic": "detected",
+      "ai": "yes",
+      "how": "Information deferred to NIT / later intimation; AI flagged e-RA parameters \"to be intimated later\""
+    },
+    {
+      "id": 11,
+      "issue": "Number of bidders / competitors not in the document",
+      "classification": "missing_information",
+      "material_decision_blocker": false,
+      "deterministic": "n/a",
+      "ai": "n/a",
+      "how": "Cannot be in a tender; excluded from coverage"
+    },
+    {
+      "id": 12,
+      "issue": "Part commissioning: 50 MW minimum parts vs \"multiple of 10 MW per unit\" / \"20 MW Project\" in Annex-B",
+      "classification": "different_conditions_or_scopes",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "Not detected (different subjects: commissioning parts vs unit sizes vs an example). Non-material for bid simulation"
+    },
+    {
+      "id": 13,
+      "issue": "Commissioning documents: >= 30 days before trial run vs \"at most 7 days prior\" (Annex-C)",
+      "classification": "different_conditions_or_scopes",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "Not detected; likely different documents (notice vs installation report). Non-material for bid simulation"
+    },
+    {
+      "id": 14,
+      "issue": "Wrong cross-references (8 renumbering errors)",
+      "classification": "confirmed_contradiction",
+      "material_decision_blocker": false,
+      "deterministic": "partial",
+      "ai": "partial",
+      "how": "Deterministic: 33.4 does not exist (p43, p98) and 35.1 points to the wrong clause (p92, suggests clause 36.x) = 3 of 8. AI: 39.2 (p49) = 1 of 8. Combined 4 of 8"
+    },
+    {
+      "id": 15,
+      "issue": "Duplicate Annexure-G; the second is the Annexure-H that is cited",
+      "classification": "confirmed_contradiction",
+      "material_decision_blocker": false,
+      "deterministic": "detected",
+      "ai": "no",
+      "how": "Annexure label G used for different contents + Annexure H referred to but not present"
+    },
+    {
+      "id": 16,
+      "issue": "Title \"in India\" vs scope limited to SEZ/EOU",
+      "classification": "different_conditions_or_scopes",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "Not a contradiction: title vs detailed scope. Not detected"
+    },
+    {
+      "id": 17,
+      "issue": "Covering letter contemplates capacity \"already commissioned\"",
+      "classification": "potential_ambiguity",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "Template wording; not detected. Non-material"
+    },
+    {
+      "id": 18,
+      "issue": "Trading margin incidence (charged to buyer; additivity implied, not stated)",
+      "classification": "potential_ambiguity",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "The value INR 0.07/kWh is extracted; its incidence is not analysed. Non-material for developer revenue"
+    },
+    {
+      "id": 19,
+      "issue": "Year-1 CUF window overlaps the first April-March year",
+      "classification": "potential_ambiguity",
+      "material_decision_blocker": false,
+      "deterministic": "no",
+      "ai": "no",
+      "how": "Not detected. Non-material for bid simulation"
+    },
+    {
+      "id": 20,
+      "issue": "No amendments/corrigenda included",
+      "classification": "missing_information",
+      "material_decision_blocker": false,
+      "deterministic": "detected",
+      "ai": "no",
+      "how": "Amendment note: none uploaded; mentions are general; amendments can be uploaded and block until re-analysed"
+    },
+    {
+      "id": 21,
+      "issue": "Not found: greenshoe, DCR, ALMM List-II, new-equipment rule, O&M clause, LoA issuance date",
+      "classification": "missing_information",
+      "material_decision_blocker": false,
+      "deterministic": "partial",
+      "ai": "no",
+      "how": "ALMM exemption extracted; the other absences are not reported as items (no catalogue concepts for them)"
+    }
+  ],
+  "ai_issue_review": [
+    {
+      "title": "Financial closure deadline is stated relative to SCSD, but exact date depends on other clauses and extensions",
+      "verdict": "false_positive",
+      "note": "Describes a relative deadline; not a contradiction"
+    },
+    {
+      "title": "Success charges payment depends on a later clause not reproduced here",
+      "verdict": "false_positive",
+      "note": "Artefact of the bounded context (\"not reproduced here\")"
+    },
+    {
+      "title": "PPA signing deadline and penalties are tied to Clause 20.4, but that clause is externally deferred and partially missing",
+      "verdict": "valid",
+      "note": "Phase 0 #9 (PPA terms missing)"
+    },
+    {
+      "title": "Reverse auction shortening rule is internally conditional and can change outcomes in borderline cases",
+      "verdict": "partially_valid",
+      "note": "Elimination exceptions are explicit and implemented; an ambiguity at most"
+    },
+    {
+      "title": "Eligibility shortlisting example does not clearly follow the stated formula in all scenarios",
+      "verdict": "valid",
+      "note": "Phase 0 #2"
+    },
+    {
+      "title": "Successful bidder selection range can alter award quantity depending on tie-breaking and timestamp rules",
+      "verdict": "false_positive",
+      "note": "Describes the rule; not a contradiction"
+    },
+    {
+      "title": "Partial-capacity acceptance rule can force or permit refusal based on an unclear 50% threshold",
+      "verdict": "partially_valid",
+      "note": "Related to Phase 0 #6"
+    },
+    {
+      "title": "E-reverse auction business rules say details will be intimated later",
+      "verdict": "valid",
+      "note": "Phase 0 #10"
+    },
+    {
+      "title": "Instruction to use non-disclosure and contact routes may conflict with earlier notice requirements",
+      "verdict": "false_positive",
+      "note": "Not a conflict on reading"
+    },
+    {
+      "title": "Clause references to 20.4 and 39.2 point to partially missing or external material",
+      "verdict": "partially_valid",
+      "note": "39.2 is one of the Phase 0 #14 renumbering errors"
+    }
+  ],
+  "deterministic_false_positive_review": [
+    {
+      "finding": "Reference to clause 36.3 may point to the wrong clause (p23)",
+      "verdict": "false_positive",
+      "note": "The PBG exception plausibly does refer to the affiliate clause 36.3"
+    }
+  ]
+}

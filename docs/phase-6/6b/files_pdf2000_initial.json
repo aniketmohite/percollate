@@ -1,0 +1,36 @@
+{
+ "started": "2026-12-01T01:05:03",
+ "mem_guard_mb": 6000,
+ "cases": [
+  {
+   "name": "pdf_2000_pages_at_limit",
+   "expect": "bounded",
+   "bytes": 1420604,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "t.pdf",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 8948,
+    "blockers": null
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"t.pdf\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 9.2,
+   "peak_tree_rss_mb": 231,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  }
+ ],
+ "server_log_tracebacks": 0,
+ "orphan_soffice_after": 0,
+ "unsafe": []
+}

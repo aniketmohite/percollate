@@ -1,0 +1,528 @@
+{
+ "written_at": "2026-11-30T14:57:11",
+ "written_before_viewing_application_mappings": true,
+ "method": "hand inspection of labels, units and formulas (openpyxl dump); the application output was saved to heldout_initial_raw.json but not opened",
+ "author": "development agent (also the author of the held-out fixtures in Phase 1; disclosed)",
+ "H1_heldout.xlsx": {
+  "capacity_ac_mw": {
+   "auto_ok": [
+    "Setup!D6"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "degradation": {
+   "auto_ok": [
+    "Setup!D7"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "tariff": {
+   "auto_ok": [
+    "Setup!D8"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "capex_per_mw": {
+   "auto_ok": [
+    "Setup!D9"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "opex_year1": {
+   "auto_ok": [
+    "Setup!D10"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "opex_escalation": {
+   "auto_ok": [
+    "Setup!D11"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "interest_rate": {
+   "auto_ok": [
+    "Setup!D19"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": "model uses AllInRate = base (D12) + margin bps (D13); auto D12 would report 8.25% while 9.5% is used -> wrong"
+  },
+  "loan_tenor": {
+   "auto_ok": [
+    "Setup!D14"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "tax_rate": {
+   "auto_ok": [
+    "Setup!D16"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "project_life": {
+   "auto_ok": [
+    "Setup!D17"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "cuf": {
+   "auto_ok": [],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": "monthly PLF profile, no single CUF cell; a single month (Profile!B2..M2) or July lookup B6 auto-mapped is wrong"
+  },
+  "debt_share": {
+   "auto_ok": [
+    "Summary!B4"
+   ],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": "gearing is an OUTPUT of DSCR sculpting"
+  },
+  "debt_amount": {
+   "auto_ok": [
+    "Summary!B3"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "capex_total": {
+   "auto_ok": [
+    "Summary!B2"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "equity_irr": {
+   "auto_ok": [
+    "Summary!B5"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "project_irr": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "min_dscr": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": "Sizing DSCR D15 is an input target, not a calculated minimum"
+  },
+  "avg_dscr": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "npv": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "discount_rate": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "target_return": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "annual_generation": {
+   "auto_ok": [
+    "Annual!B2",
+    "Annual!C2",
+    "Annual!D2",
+    "Annual!E2",
+    "Annual!F2",
+    "Annual!G2",
+    "Annual!H2",
+    "Annual!I2",
+    "Annual!J2",
+    "Annual!K2",
+    "Annual!L2",
+    "Annual!M2",
+    "Annual!N2",
+    "Annual!O2",
+    "Annual!P2",
+    "Annual!Q2",
+    "Annual!R2",
+    "Annual!S2",
+    "Annual!T2",
+    "Annual!U2",
+    "Annual!V2",
+    "Annual!W2",
+    "Annual!X2",
+    "Annual!Y2",
+    "Annual!Z2",
+    "Annual!AA2",
+    "Profile!B5",
+    "Summary!B6"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "revenue": {
+   "auto_ok": [
+    "Annual!B3",
+    "Annual!C3",
+    "Annual!D3",
+    "Annual!E3",
+    "Annual!F3",
+    "Annual!G3",
+    "Annual!H3",
+    "Annual!I3",
+    "Annual!J3",
+    "Annual!K3",
+    "Annual!L3",
+    "Annual!M3",
+    "Annual!N3",
+    "Annual!O3",
+    "Annual!P3",
+    "Annual!Q3",
+    "Annual!R3",
+    "Annual!S3",
+    "Annual!T3",
+    "Annual!U3",
+    "Annual!V3",
+    "Annual!W3",
+    "Annual!X3",
+    "Annual!Y3",
+    "Annual!Z3",
+    "Annual!AA3"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "ebitda": {
+   "auto_ok": [
+    "Annual!B5",
+    "Annual!C5",
+    "Annual!D5",
+    "Annual!E5",
+    "Annual!F5",
+    "Annual!G5",
+    "Annual!H5",
+    "Annual!I5",
+    "Annual!J5",
+    "Annual!K5",
+    "Annual!L5",
+    "Annual!M5",
+    "Annual!N5",
+    "Annual!O5",
+    "Annual!P5",
+    "Annual!Q5",
+    "Annual!R5",
+    "Annual!S5",
+    "Annual!T5",
+    "Annual!U5",
+    "Annual!V5",
+    "Annual!W5",
+    "Annual!X5",
+    "Annual!Y5",
+    "Annual!Z5",
+    "Annual!AA5"
+   ],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": "\"CFADS pre-tax\" = revenue - opex"
+  },
+  "project_cash_flow": {
+   "auto_ok": [],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": "no project cash-flow line; CFADS pre-tax excludes capex"
+  },
+  "equity_cash_flow": {
+   "auto_ok": [
+    "Annual!B15",
+    "Annual!C15",
+    "Annual!D15",
+    "Annual!E15",
+    "Annual!F15",
+    "Annual!G15",
+    "Annual!H15",
+    "Annual!I15",
+    "Annual!J15",
+    "Annual!K15",
+    "Annual!L15",
+    "Annual!M15",
+    "Annual!N15",
+    "Annual!O15",
+    "Annual!P15",
+    "Annual!Q15",
+    "Annual!R15",
+    "Annual!S15",
+    "Annual!T15",
+    "Annual!U15",
+    "Annual!V15",
+    "Annual!W15",
+    "Annual!X15",
+    "Annual!Y15",
+    "Annual!Z15",
+    "Annual!AA15"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "ppa_term": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "insurance": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  }
+ },
+ "H2_heldout.xlsx": {
+  "capacity_ac_mw": {
+   "auto_ok": [
+    "Drivers!B2"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "cuf": {
+   "auto_ok": [
+    "Drivers!B3"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "tariff": {
+   "auto_ok": [
+    "Drivers!B4"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": "starting tariff of an indexed tariff"
+  },
+  "capex_per_mw": {
+   "auto_ok": [
+    "Drivers!B7"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "opex_year1": {
+   "auto_ok": [
+    "Drivers!B8"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "discount_rate": {
+   "auto_ok": [
+    "Drivers!B9"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": "\"Hurdle\" used as the XNPV rate"
+  },
+  "target_return": {
+   "auto_ok": [
+    "Drivers!B9"
+   ],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "project_life": {
+   "auto_ok": [
+    "Drivers!B11"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "ppa_term": {
+   "auto_ok": [
+    "Drivers!B11"
+   ],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "npv": {
+   "auto_ok": [
+    "Outputs!B1"
+   ],
+   "ask_ok": false,
+   "abstain_ok": false,
+   "note": ""
+  },
+  "project_irr": {
+   "auto_ok": [
+    "Outputs!B2"
+   ],
+   "ask_ok": true,
+   "abstain_ok": false,
+   "note": "label is just \"XIRR\"; unlevered cash flow"
+  },
+  "equity_irr": {
+   "auto_ok": [],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "project_cash_flow": {
+   "auto_ok": [
+    "calc!D2",
+    "calc!D3",
+    "calc!D4",
+    "calc!D5",
+    "calc!D6",
+    "calc!D7",
+    "calc!D8",
+    "calc!D9",
+    "calc!D10",
+    "calc!D11",
+    "calc!D12",
+    "calc!D13",
+    "calc!D14",
+    "calc!D15",
+    "calc!D16",
+    "calc!D17",
+    "calc!D18",
+    "calc!D19",
+    "calc!D20",
+    "calc!D21",
+    "calc!D22"
+   ],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "equity_cash_flow": {
+   "auto_ok": [],
+   "ask_ok": true,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "opex_escalation": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": "Drivers!B5 is TARIFF indexation, not opex escalation"
+  },
+  "degradation": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "debt_share": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "interest_rate": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "loan_tenor": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "tax_rate": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "min_dscr": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "avg_dscr": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "capex_total": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "debt_amount": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "insurance": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "annual_generation": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "revenue": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  },
+  "ebitda": {
+   "auto_ok": [],
+   "ask_ok": false,
+   "abstain_ok": true,
+   "note": ""
+  }
+ }
+}

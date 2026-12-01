@@ -1,0 +1,3649 @@
+{
+  "entries": [
+    {
+      "at": "2026-11-30T04:01:11Z",
+      "source": "manual:permission_check",
+      "case": "ping",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 3e-05,
+      "input_tokens": 16,
+      "output_tokens": 4,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:01:17Z",
+      "source": "live_smoke:probe",
+      "case": "gpt-5.4-mini",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.0198,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 5059,
+      "cost_basis": "upper bound",
+      "note": "first probe: streaming usage was not reported before the stream_options fix; upper bound for 4 probe calls"
+    },
+    {
+      "at": "2026-11-30T04:02:18Z",
+      "source": "live_smoke:probe",
+      "case": "gpt-5.4-mini",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.000388,
+      "input_tokens": 295,
+      "output_tokens": 37,
+      "latency_ms": 4749
+    },
+    {
+      "at": "2026-11-30T04:02:42Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003406,
+      "input_tokens": 6795,
+      "output_tokens": 181,
+      "latency_ms": 5594
+    },
+    {
+      "at": "2026-11-30T04:03:06Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.01163,
+      "input_tokens": 12966,
+      "output_tokens": 1364,
+      "latency_ms": 7862
+    },
+    {
+      "at": "2026-11-30T04:03:19Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.010099,
+      "input_tokens": 19895,
+      "output_tokens": 599,
+      "latency_ms": 7503
+    },
+    {
+      "at": "2026-11-30T04:03:36Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002744,
+      "input_tokens": 9079,
+      "output_tokens": 191,
+      "latency_ms": 12070
+    },
+    {
+      "at": "2026-11-30T04:03:59Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004509,
+      "input_tokens": 11609,
+      "output_tokens": 200,
+      "latency_ms": 12768
+    },
+    {
+      "at": "2026-11-30T04:04:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007479,
+      "input_tokens": 23406,
+      "output_tokens": 756,
+      "latency_ms": 11345
+    },
+    {
+      "at": "2026-11-30T04:04:24Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005373,
+      "input_tokens": 7208,
+      "output_tokens": 588,
+      "latency_ms": 5197
+    },
+    {
+      "at": "2026-11-30T04:04:40Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.011629,
+      "input_tokens": 31211,
+      "output_tokens": 1184,
+      "latency_ms": 12107
+    },
+    {
+      "at": "2026-11-30T04:04:52Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002352,
+      "input_tokens": 8018,
+      "output_tokens": 204,
+      "latency_ms": 5886
+    },
+    {
+      "at": "2026-11-30T04:05:01Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00377,
+      "input_tokens": 12512,
+      "output_tokens": 269,
+      "latency_ms": 5049
+    },
+    {
+      "at": "2026-11-30T04:05:10Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002549,
+      "input_tokens": 8794,
+      "output_tokens": 176,
+      "latency_ms": 3947
+    },
+    {
+      "at": "2026-11-30T04:05:22Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00465,
+      "input_tokens": 17593,
+      "output_tokens": 290,
+      "latency_ms": 7324
+    },
+    {
+      "at": "2026-11-30T04:05:28Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002134,
+      "input_tokens": 5469,
+      "output_tokens": 158,
+      "latency_ms": 3150
+    },
+    {
+      "at": "2026-11-30T04:05:37Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003684,
+      "input_tokens": 12620,
+      "output_tokens": 232,
+      "latency_ms": 4725
+    },
+    {
+      "at": "2026-11-30T04:05:45Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00212,
+      "input_tokens": 10020,
+      "output_tokens": 145,
+      "latency_ms": 4796
+    },
+    {
+      "at": "2026-11-30T04:05:53Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003984,
+      "input_tokens": 11499,
+      "output_tokens": 236,
+      "latency_ms": 5714
+    },
+    {
+      "at": "2026-11-30T04:06:00Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005816,
+      "input_tokens": 3249,
+      "output_tokens": 751,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:09:06Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.012275,
+      "input_tokens": 17344,
+      "output_tokens": 1219,
+      "latency_ms": 8542
+    },
+    {
+      "at": "2026-11-30T04:09:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003299,
+      "input_tokens": 5717,
+      "output_tokens": 433,
+      "latency_ms": 3665
+    },
+    {
+      "at": "2026-11-30T04:09:24Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002553,
+      "input_tokens": 9460,
+      "output_tokens": 162,
+      "latency_ms": 4577
+    },
+    {
+      "at": "2026-11-30T04:09:43Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001302,
+      "input_tokens": 4826,
+      "output_tokens": 138,
+      "latency_ms": 8476
+    },
+    {
+      "at": "2026-11-30T04:09:55Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005742,
+      "input_tokens": 19049,
+      "output_tokens": 482,
+      "latency_ms": 8142
+    },
+    {
+      "at": "2026-11-30T04:10:04Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002704,
+      "input_tokens": 8081,
+      "output_tokens": 291,
+      "latency_ms": 4531
+    },
+    {
+      "at": "2026-11-30T04:10:17Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.010136,
+      "input_tokens": 22299,
+      "output_tokens": 1109,
+      "latency_ms": 9254
+    },
+    {
+      "at": "2026-11-30T04:10:29Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002087,
+      "input_tokens": 8510,
+      "output_tokens": 140,
+      "latency_ms": 5521
+    },
+    {
+      "at": "2026-11-30T04:10:35Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000837,
+      "input_tokens": 4583,
+      "output_tokens": 75,
+      "latency_ms": 2202
+    },
+    {
+      "at": "2026-11-30T04:10:42Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002403,
+      "input_tokens": 9270,
+      "output_tokens": 141,
+      "latency_ms": 3356
+    },
+    {
+      "at": "2026-11-30T04:10:53Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004446,
+      "input_tokens": 18393,
+      "output_tokens": 265,
+      "latency_ms": 6966
+    },
+    {
+      "at": "2026-11-30T04:11:01Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002176,
+      "input_tokens": 8420,
+      "output_tokens": 117,
+      "latency_ms": 3378
+    },
+    {
+      "at": "2026-11-30T04:11:07Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002058,
+      "input_tokens": 5438,
+      "output_tokens": 204,
+      "latency_ms": 2962
+    },
+    {
+      "at": "2026-11-30T04:11:16Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003198,
+      "input_tokens": 11911,
+      "output_tokens": 223,
+      "latency_ms": 4562
+    },
+    {
+      "at": "2026-11-30T04:11:20Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000696,
+      "input_tokens": 4552,
+      "output_tokens": 49,
+      "latency_ms": 1996
+    },
+    {
+      "at": "2026-11-30T04:11:25Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001245,
+      "input_tokens": 3249,
+      "output_tokens": 196,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:15:22Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.014492,
+      "input_tokens": 29246,
+      "output_tokens": 1149,
+      "latency_ms": 9132
+    },
+    {
+      "at": "2026-11-30T04:15:30Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00688,
+      "input_tokens": 9976,
+      "output_tokens": 519,
+      "latency_ms": 4313
+    },
+    {
+      "at": "2026-11-30T04:15:40Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002625,
+      "input_tokens": 9537,
+      "output_tokens": 165,
+      "latency_ms": 4800
+    },
+    {
+      "at": "2026-11-30T04:16:00Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002809,
+      "input_tokens": 9632,
+      "output_tokens": 190,
+      "latency_ms": 10854
+    },
+    {
+      "at": "2026-11-30T04:16:12Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005787,
+      "input_tokens": 15505,
+      "output_tokens": 430,
+      "latency_ms": 8026
+    },
+    {
+      "at": "2026-11-30T04:16:21Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003896,
+      "input_tokens": 12142,
+      "output_tokens": 359,
+      "latency_ms": 5465
+    },
+    {
+      "at": "2026-11-30T04:16:32Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003944,
+      "input_tokens": 17160,
+      "output_tokens": 378,
+      "latency_ms": 7066
+    },
+    {
+      "at": "2026-11-30T04:16:42Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002122,
+      "input_tokens": 8580,
+      "output_tokens": 136,
+      "latency_ms": 5032
+    },
+    {
+      "at": "2026-11-30T04:16:49Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001922,
+      "input_tokens": 9142,
+      "output_tokens": 113,
+      "latency_ms": 3199
+    },
+    {
+      "at": "2026-11-30T04:16:56Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002479,
+      "input_tokens": 9341,
+      "output_tokens": 146,
+      "latency_ms": 3495
+    },
+    {
+      "at": "2026-11-30T04:17:08Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004375,
+      "input_tokens": 18521,
+      "output_tokens": 247,
+      "latency_ms": 7136
+    },
+    {
+      "at": "2026-11-30T04:17:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001932,
+      "input_tokens": 7893,
+      "output_tokens": 112,
+      "latency_ms": 3350
+    },
+    {
+      "at": "2026-11-30T04:17:23Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002614,
+      "input_tokens": 8991,
+      "output_tokens": 196,
+      "latency_ms": 3869
+    },
+    {
+      "at": "2026-11-30T04:17:32Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003753,
+      "input_tokens": 12514,
+      "output_tokens": 265,
+      "latency_ms": 4910
+    },
+    {
+      "at": "2026-11-30T04:17:36Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000721,
+      "input_tokens": 4602,
+      "output_tokens": 46,
+      "latency_ms": 2366
+    },
+    {
+      "at": "2026-11-30T04:17:43Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003837,
+      "input_tokens": 3249,
+      "output_tokens": 772,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:19:50Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.011773,
+      "input_tokens": 17837,
+      "output_tokens": 1352,
+      "latency_ms": 8895
+    },
+    {
+      "at": "2026-11-30T04:19:58Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007832,
+      "input_tokens": 11006,
+      "output_tokens": 559,
+      "latency_ms": 4646
+    },
+    {
+      "at": "2026-11-30T04:20:08Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002472,
+      "input_tokens": 9537,
+      "output_tokens": 131,
+      "latency_ms": 4535
+    },
+    {
+      "at": "2026-11-30T04:20:28Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002002,
+      "input_tokens": 9636,
+      "output_tokens": 202,
+      "latency_ms": 11120
+    },
+    {
+      "at": "2026-11-30T04:20:40Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005724,
+      "input_tokens": 15295,
+      "output_tokens": 451,
+      "latency_ms": 7605
+    },
+    {
+      "at": "2026-11-30T04:20:49Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003485,
+      "input_tokens": 11331,
+      "output_tokens": 345,
+      "latency_ms": 5694
+    },
+    {
+      "at": "2026-11-30T04:21:07Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.008474,
+      "input_tokens": 29983,
+      "output_tokens": 995,
+      "latency_ms": 13634
+    },
+    {
+      "at": "2026-11-30T04:21:18Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002201,
+      "input_tokens": 8577,
+      "output_tokens": 154,
+      "latency_ms": 5466
+    },
+    {
+      "at": "2026-11-30T04:21:30Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0044,
+      "input_tokens": 21869,
+      "output_tokens": 290,
+      "latency_ms": 8084
+    },
+    {
+      "at": "2026-11-30T04:21:37Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002509,
+      "input_tokens": 9351,
+      "output_tokens": 151,
+      "latency_ms": 3699
+    },
+    {
+      "at": "2026-11-30T04:21:49Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004438,
+      "input_tokens": 18527,
+      "output_tokens": 260,
+      "latency_ms": 7244
+    },
+    {
+      "at": "2026-11-30T04:21:56Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002029,
+      "input_tokens": 8495,
+      "output_tokens": 72,
+      "latency_ms": 3363
+    },
+    {
+      "at": "2026-11-30T04:22:06Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003522,
+      "input_tokens": 12741,
+      "output_tokens": 291,
+      "latency_ms": 5039
+    },
+    {
+      "at": "2026-11-30T04:22:14Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002188,
+      "input_tokens": 10948,
+      "output_tokens": 140,
+      "latency_ms": 4625
+    },
+    {
+      "at": "2026-11-30T04:22:20Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001382,
+      "input_tokens": 7198,
+      "output_tokens": 106,
+      "latency_ms": 3503
+    },
+    {
+      "at": "2026-11-30T04:22:24Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001205,
+      "input_tokens": 3249,
+      "output_tokens": 187,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:23:13.753Z",
+      "source": "playwright:live-ai",
+      "case": "browser:ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0019260000000000002,
+      "input_tokens": 5344,
+      "output_tokens": 113,
+      "latency_ms": 2179
+    },
+    {
+      "at": "2026-11-30T04:25:40.470Z",
+      "source": "playwright:live-ai",
+      "case": "browser:ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002112,
+      "input_tokens": 5472,
+      "output_tokens": 133,
+      "latency_ms": 2442
+    },
+    {
+      "at": "2026-11-30T04:25:47.456Z",
+      "source": "playwright:live-ai",
+      "case": "browser:scenario_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002508,
+      "input_tokens": 9531,
+      "output_tokens": 140,
+      "latency_ms": 4602
+    },
+    {
+      "at": "2026-11-30T04:26:03.795Z",
+      "source": "playwright:live-ai",
+      "case": "browser:goal_seek_14",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001432,
+      "input_tokens": 5090,
+      "output_tokens": 142,
+      "latency_ms": 9446
+    },
+    {
+      "at": "2026-11-30T04:26:12.872Z",
+      "source": "playwright:live-ai",
+      "case": "browser:propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004551,
+      "input_tokens": 17480,
+      "output_tokens": 498,
+      "latency_ms": 7973
+    },
+    {
+      "at": "2026-11-30T04:26:54Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006145,
+      "input_tokens": 10074,
+      "output_tokens": 1011,
+      "latency_ms": 6644
+    },
+    {
+      "at": "2026-11-30T04:27:02Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003557,
+      "input_tokens": 9976,
+      "output_tokens": 587,
+      "latency_ms": 4303
+    },
+    {
+      "at": "2026-11-30T04:27:12Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001817,
+      "input_tokens": 9540,
+      "output_tokens": 177,
+      "latency_ms": 5071
+    },
+    {
+      "at": "2026-11-30T04:27:32Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002847,
+      "input_tokens": 9647,
+      "output_tokens": 196,
+      "latency_ms": 11407
+    },
+    {
+      "at": "2026-11-30T04:27:44Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005871,
+      "input_tokens": 15502,
+      "output_tokens": 449,
+      "latency_ms": 8319
+    },
+    {
+      "at": "2026-11-30T04:27:53Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003312,
+      "input_tokens": 8321,
+      "output_tokens": 386,
+      "latency_ms": 4904
+    },
+    {
+      "at": "2026-11-30T04:28:05Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00583,
+      "input_tokens": 21797,
+      "output_tokens": 562,
+      "latency_ms": 8934
+    },
+    {
+      "at": "2026-11-30T04:28:16Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001968,
+      "input_tokens": 5502,
+      "output_tokens": 173,
+      "latency_ms": 4621
+    },
+    {
+      "at": "2026-11-30T04:28:26Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003887,
+      "input_tokens": 18204,
+      "output_tokens": 268,
+      "latency_ms": 7033
+    },
+    {
+      "at": "2026-11-30T04:28:34Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00255,
+      "input_tokens": 9351,
+      "output_tokens": 160,
+      "latency_ms": 3959
+    },
+    {
+      "at": "2026-11-30T04:28:46Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004454,
+      "input_tokens": 18488,
+      "output_tokens": 251,
+      "latency_ms": 7053
+    },
+    {
+      "at": "2026-11-30T04:28:54Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001699,
+      "input_tokens": 7838,
+      "output_tokens": 108,
+      "latency_ms": 3896
+    },
+    {
+      "at": "2026-11-30T04:29:02Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003282,
+      "input_tokens": 12553,
+      "output_tokens": 269,
+      "latency_ms": 4970
+    },
+    {
+      "at": "2026-11-30T04:29:10Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00166,
+      "input_tokens": 7413,
+      "output_tokens": 151,
+      "latency_ms": 3524
+    },
+    {
+      "at": "2026-11-30T04:29:16Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001189,
+      "input_tokens": 7198,
+      "output_tokens": 63,
+      "latency_ms": 3315
+    },
+    {
+      "at": "2026-11-30T04:29:20Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001178,
+      "input_tokens": 3249,
+      "output_tokens": 181,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:30:52Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003986,
+      "input_tokens": 7348,
+      "output_tokens": 256,
+      "latency_ms": 9696
+    },
+    {
+      "at": "2026-11-30T04:31:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0031780000000000003,
+      "input_tokens": 9553,
+      "output_tokens": 189,
+      "latency_ms": 10275
+    },
+    {
+      "at": "2026-11-30T04:31:39Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002734,
+      "input_tokens": 8681,
+      "output_tokens": 178,
+      "latency_ms": 10314
+    },
+    {
+      "at": "2026-11-30T04:32:03Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002274,
+      "input_tokens": 8681,
+      "output_tokens": 191,
+      "latency_ms": 10798
+    },
+    {
+      "at": "2026-11-30T04:32:26Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002291,
+      "input_tokens": 9556,
+      "output_tokens": 164,
+      "latency_ms": 9936
+    },
+    {
+      "at": "2026-11-30T04:32:50Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0060680000000000005,
+      "input_tokens": 7261,
+      "output_tokens": 714,
+      "latency_ms": 5687
+    },
+    {
+      "at": "2026-11-30T04:33:00Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006767,
+      "input_tokens": 9729,
+      "output_tokens": 535,
+      "latency_ms": 5960
+    },
+    {
+      "at": "2026-11-30T04:33:10Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002567,
+      "input_tokens": 9460,
+      "output_tokens": 165,
+      "latency_ms": 4888
+    },
+    {
+      "at": "2026-11-30T04:33:22Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000891,
+      "input_tokens": 4613,
+      "output_tokens": 82,
+      "latency_ms": 2833
+    },
+    {
+      "at": "2026-11-30T04:33:34Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005705,
+      "input_tokens": 15400,
+      "output_tokens": 429,
+      "latency_ms": 8727
+    },
+    {
+      "at": "2026-11-30T04:33:43Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003777,
+      "input_tokens": 8827,
+      "output_tokens": 405,
+      "latency_ms": 4983
+    },
+    {
+      "at": "2026-11-30T04:33:52Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003766,
+      "input_tokens": 8408,
+      "output_tokens": 511,
+      "latency_ms": 5019
+    },
+    {
+      "at": "2026-11-30T04:34:02Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002028,
+      "input_tokens": 8503,
+      "output_tokens": 128,
+      "latency_ms": 5439
+    },
+    {
+      "at": "2026-11-30T04:34:09Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000952,
+      "input_tokens": 4587,
+      "output_tokens": 100,
+      "latency_ms": 2835
+    },
+    {
+      "at": "2026-11-30T04:34:17Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002478,
+      "input_tokens": 9274,
+      "output_tokens": 157,
+      "latency_ms": 4062
+    },
+    {
+      "at": "2026-11-30T04:34:27Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002559,
+      "input_tokens": 9480,
+      "output_tokens": 160,
+      "latency_ms": 4903
+    },
+    {
+      "at": "2026-11-30T04:34:34Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002533,
+      "input_tokens": 8536,
+      "output_tokens": 177,
+      "latency_ms": 3487
+    },
+    {
+      "at": "2026-11-30T04:34:44Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004354,
+      "input_tokens": 17784,
+      "output_tokens": 250,
+      "latency_ms": 6107
+    },
+    {
+      "at": "2026-11-30T04:34:51Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001527,
+      "input_tokens": 7874,
+      "output_tokens": 83,
+      "latency_ms": 3557
+    },
+    {
+      "at": "2026-11-30T04:34:57Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001262,
+      "input_tokens": 7024,
+      "output_tokens": 89,
+      "latency_ms": 3868
+    },
+    {
+      "at": "2026-11-30T04:35:02Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00116,
+      "input_tokens": 3249,
+      "output_tokens": 177,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:35:15.139Z",
+      "source": "playwright:live-ai",
+      "case": "browser:ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002092,
+      "input_tokens": 5422,
+      "output_tokens": 137,
+      "latency_ms": 2301
+    },
+    {
+      "at": "2026-11-30T04:35:21.433Z",
+      "source": "playwright:live-ai",
+      "case": "browser:scenario_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001589,
+      "input_tokens": 9459,
+      "output_tokens": 140,
+      "latency_ms": 4125
+    },
+    {
+      "at": "2026-11-30T04:35:39.174Z",
+      "source": "playwright:live-ai",
+      "case": "browser:goal_seek_14",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001893,
+      "input_tokens": 7659,
+      "output_tokens": 181,
+      "latency_ms": 10156
+    },
+    {
+      "at": "2026-11-30T04:35:53.184Z",
+      "source": "playwright:live-ai",
+      "case": "browser:propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.009487,
+      "input_tokens": 31069,
+      "output_tokens": 770,
+      "latency_ms": 11887
+    },
+    {
+      "at": "2026-11-30T04:38:39Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.012915,
+      "input_tokens": 12676,
+      "output_tokens": 1429,
+      "latency_ms": 8750
+    },
+    {
+      "at": "2026-11-30T04:38:48Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003597,
+      "input_tokens": 6093,
+      "output_tokens": 475,
+      "latency_ms": 4050
+    },
+    {
+      "at": "2026-11-30T04:38:57Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002552,
+      "input_tokens": 9864,
+      "output_tokens": 152,
+      "latency_ms": 4850
+    },
+    {
+      "at": "2026-11-30T04:39:16Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001375,
+      "input_tokens": 5093,
+      "output_tokens": 148,
+      "latency_ms": 9208
+    },
+    {
+      "at": "2026-11-30T04:39:28Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006238,
+      "input_tokens": 15737,
+      "output_tokens": 568,
+      "latency_ms": 8328
+    },
+    {
+      "at": "2026-11-30T04:39:36Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003972,
+      "input_tokens": 9228,
+      "output_tokens": 439,
+      "latency_ms": 4913
+    },
+    {
+      "at": "2026-11-30T04:39:47Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004145,
+      "input_tokens": 13945,
+      "output_tokens": 517,
+      "latency_ms": 7372
+    },
+    {
+      "at": "2026-11-30T04:39:57Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001201,
+      "input_tokens": 4915,
+      "output_tokens": 139,
+      "latency_ms": 4319
+    },
+    {
+      "at": "2026-11-30T04:40:04Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002341,
+      "input_tokens": 9467,
+      "output_tokens": 152,
+      "latency_ms": 3748
+    },
+    {
+      "at": "2026-11-30T04:40:11Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002595,
+      "input_tokens": 9679,
+      "output_tokens": 173,
+      "latency_ms": 3224
+    },
+    {
+      "at": "2026-11-30T04:40:23Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004472,
+      "input_tokens": 19039,
+      "output_tokens": 259,
+      "latency_ms": 7088
+    },
+    {
+      "at": "2026-11-30T04:40:31Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002249,
+      "input_tokens": 8407,
+      "output_tokens": 193,
+      "latency_ms": 3689
+    },
+    {
+      "at": "2026-11-30T04:40:40Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004337,
+      "input_tokens": 16410,
+      "output_tokens": 283,
+      "latency_ms": 6326
+    },
+    {
+      "at": "2026-11-30T04:40:49Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002059,
+      "input_tokens": 11380,
+      "output_tokens": 116,
+      "latency_ms": 4853
+    },
+    {
+      "at": "2026-11-30T04:40:55Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001214,
+      "input_tokens": 7528,
+      "output_tokens": 71,
+      "latency_ms": 3526
+    },
+    {
+      "at": "2026-11-30T04:41:01Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003837,
+      "input_tokens": 3249,
+      "output_tokens": 772,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:41:19Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.008761,
+      "input_tokens": 22324,
+      "output_tokens": 933,
+      "latency_ms": 9171
+    },
+    {
+      "at": "2026-11-30T04:41:27Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003012,
+      "input_tokens": 6093,
+      "output_tokens": 537,
+      "latency_ms": 4413
+    },
+    {
+      "at": "2026-11-30T04:41:37Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001748,
+      "input_tokens": 9866,
+      "output_tokens": 165,
+      "latency_ms": 5355
+    },
+    {
+      "at": "2026-11-30T04:41:57Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002508,
+      "input_tokens": 9086,
+      "output_tokens": 195,
+      "latency_ms": 10574
+    },
+    {
+      "at": "2026-11-30T04:42:07Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002737,
+      "input_tokens": 9379,
+      "output_tokens": 312,
+      "latency_ms": 5902
+    },
+    {
+      "at": "2026-11-30T04:42:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003098,
+      "input_tokens": 8648,
+      "output_tokens": 380,
+      "latency_ms": 4778
+    },
+    {
+      "at": "2026-11-30T04:42:26Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003218,
+      "input_tokens": 13630,
+      "output_tokens": 344,
+      "latency_ms": 7588
+    },
+    {
+      "at": "2026-11-30T04:42:36Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001101,
+      "input_tokens": 4908,
+      "output_tokens": 118,
+      "latency_ms": 4449
+    },
+    {
+      "at": "2026-11-30T04:42:46Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003203,
+      "input_tokens": 15257,
+      "output_tokens": 204,
+      "latency_ms": 6080
+    },
+    {
+      "at": "2026-11-30T04:42:53Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001724,
+      "input_tokens": 9675,
+      "output_tokens": 153,
+      "latency_ms": 3780
+    },
+    {
+      "at": "2026-11-30T04:43:07Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004036,
+      "input_tokens": 18812,
+      "output_tokens": 296,
+      "latency_ms": 8627
+    },
+    {
+      "at": "2026-11-30T04:43:13Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002094,
+      "input_tokens": 6130,
+      "output_tokens": 135,
+      "latency_ms": 2589
+    },
+    {
+      "at": "2026-11-30T04:43:23Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003529,
+      "input_tokens": 14488,
+      "output_tokens": 328,
+      "latency_ms": 6730
+    },
+    {
+      "at": "2026-11-30T04:43:31Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002048,
+      "input_tokens": 11396,
+      "output_tokens": 111,
+      "latency_ms": 4573
+    },
+    {
+      "at": "2026-11-30T04:43:37Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000963,
+      "input_tokens": 4923,
+      "output_tokens": 104,
+      "latency_ms": 2767
+    },
+    {
+      "at": "2026-11-30T04:43:44Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003639,
+      "input_tokens": 3249,
+      "output_tokens": 728,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:48:00Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.022323,
+      "input_tokens": 44544,
+      "output_tokens": 1549,
+      "latency_ms": 11821
+    },
+    {
+      "at": "2026-11-30T04:48:08Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006432,
+      "input_tokens": 9472,
+      "output_tokens": 542,
+      "latency_ms": 4571
+    },
+    {
+      "at": "2026-11-30T04:48:18Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002668,
+      "input_tokens": 10060,
+      "output_tokens": 145,
+      "latency_ms": 4734
+    },
+    {
+      "at": "2026-11-30T04:48:38Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002161,
+      "input_tokens": 7951,
+      "output_tokens": 211,
+      "latency_ms": 10801
+    },
+    {
+      "at": "2026-11-30T04:48:47Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002882,
+      "input_tokens": 9429,
+      "output_tokens": 240,
+      "latency_ms": 5749
+    },
+    {
+      "at": "2026-11-30T04:48:55Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002605,
+      "input_tokens": 5562,
+      "output_tokens": 343,
+      "latency_ms": 3844
+    },
+    {
+      "at": "2026-11-30T04:49:04Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003561,
+      "input_tokens": 8621,
+      "output_tokens": 468,
+      "latency_ms": 5519
+    },
+    {
+      "at": "2026-11-30T04:49:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001334,
+      "input_tokens": 5049,
+      "output_tokens": 146,
+      "latency_ms": 4766
+    },
+    {
+      "at": "2026-11-30T04:49:21Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001031,
+      "input_tokens": 4989,
+      "output_tokens": 108,
+      "latency_ms": 2555
+    },
+    {
+      "at": "2026-11-30T04:49:28Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002511,
+      "input_tokens": 9869,
+      "output_tokens": 142,
+      "latency_ms": 3286
+    },
+    {
+      "at": "2026-11-30T04:49:40Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004568,
+      "input_tokens": 19383,
+      "output_tokens": 242,
+      "latency_ms": 7502
+    },
+    {
+      "at": "2026-11-30T04:49:48Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002532,
+      "input_tokens": 9175,
+      "output_tokens": 147,
+      "latency_ms": 4039
+    },
+    {
+      "at": "2026-11-30T04:49:58Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004823,
+      "input_tokens": 16816,
+      "output_tokens": 343,
+      "latency_ms": 6440
+    },
+    {
+      "at": "2026-11-30T04:50:04Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001321,
+      "input_tokens": 5099,
+      "output_tokens": 154,
+      "latency_ms": 2738
+    },
+    {
+      "at": "2026-11-30T04:50:11Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001596,
+      "input_tokens": 7653,
+      "output_tokens": 135,
+      "latency_ms": 4112
+    },
+    {
+      "at": "2026-11-30T04:50:18Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003765,
+      "input_tokens": 3249,
+      "output_tokens": 756,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:50:31Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007637,
+      "input_tokens": 8059,
+      "output_tokens": 968,
+      "latency_ms": 6172
+    },
+    {
+      "at": "2026-11-30T04:50:42Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007644,
+      "input_tokens": 20360,
+      "output_tokens": 475,
+      "latency_ms": 6601
+    },
+    {
+      "at": "2026-11-30T04:50:51Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001765,
+      "input_tokens": 10062,
+      "output_tokens": 136,
+      "latency_ms": 4850
+    },
+    {
+      "at": "2026-11-30T04:51:12Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0025,
+      "input_tokens": 9287,
+      "output_tokens": 179,
+      "latency_ms": 10931
+    },
+    {
+      "at": "2026-11-30T04:51:24Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005086,
+      "input_tokens": 16204,
+      "output_tokens": 388,
+      "latency_ms": 8282
+    },
+    {
+      "at": "2026-11-30T04:51:34Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005395,
+      "input_tokens": 10275,
+      "output_tokens": 600,
+      "latency_ms": 6284
+    },
+    {
+      "at": "2026-11-30T04:51:50Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007141,
+      "input_tokens": 30297,
+      "output_tokens": 723,
+      "latency_ms": 12508
+    },
+    {
+      "at": "2026-11-30T04:52:00Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001265,
+      "input_tokens": 5047,
+      "output_tokens": 131,
+      "latency_ms": 4584
+    },
+    {
+      "at": "2026-11-30T04:52:06Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000989,
+      "input_tokens": 4987,
+      "output_tokens": 99,
+      "latency_ms": 2748
+    },
+    {
+      "at": "2026-11-30T04:52:14Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00132,
+      "input_tokens": 5043,
+      "output_tokens": 144,
+      "latency_ms": 3472
+    },
+    {
+      "at": "2026-11-30T04:52:26Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00323,
+      "input_tokens": 19383,
+      "output_tokens": 271,
+      "latency_ms": 8095
+    },
+    {
+      "at": "2026-11-30T04:52:34Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001819,
+      "input_tokens": 9023,
+      "output_tokens": 91,
+      "latency_ms": 3729
+    },
+    {
+      "at": "2026-11-30T04:52:45Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003412,
+      "input_tokens": 17702,
+      "output_tokens": 304,
+      "latency_ms": 7222
+    },
+    {
+      "at": "2026-11-30T04:52:53Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002161,
+      "input_tokens": 11648,
+      "output_tokens": 113,
+      "latency_ms": 4577
+    },
+    {
+      "at": "2026-11-30T04:52:58Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001131,
+      "input_tokens": 5055,
+      "output_tokens": 100,
+      "latency_ms": 2624
+    },
+    {
+      "at": "2026-11-30T04:53:05Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004031,
+      "input_tokens": 3249,
+      "output_tokens": 815,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:53:18.354Z",
+      "source": "playwright:live-ai",
+      "case": "browser:ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002114,
+      "input_tokens": 5824,
+      "output_tokens": 113,
+      "latency_ms": 2473
+    },
+    {
+      "at": "2026-11-30T04:53:25.378Z",
+      "source": "playwright:live-ai",
+      "case": "browser:scenario_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00185,
+      "input_tokens": 10062,
+      "output_tokens": 155,
+      "latency_ms": 4546
+    },
+    {
+      "at": "2026-11-30T04:53:42.276Z",
+      "source": "playwright:live-ai",
+      "case": "browser:goal_seek_14",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001644,
+      "input_tokens": 5470,
+      "output_tokens": 164,
+      "latency_ms": 9969
+    },
+    {
+      "at": "2026-11-30T04:53:50.718Z",
+      "source": "playwright:live-ai",
+      "case": "browser:propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00632,
+      "input_tokens": 22965,
+      "output_tokens": 438,
+      "latency_ms": 7669
+    },
+    {
+      "at": "2026-11-30T04:56:27Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007156,
+      "input_tokens": 7928,
+      "output_tokens": 883,
+      "latency_ms": 6287
+    },
+    {
+      "at": "2026-11-30T04:56:35Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003585,
+      "input_tokens": 6119,
+      "output_tokens": 468,
+      "latency_ms": 4273
+    },
+    {
+      "at": "2026-11-30T04:56:46Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001847,
+      "input_tokens": 10057,
+      "output_tokens": 155,
+      "latency_ms": 5835
+    },
+    {
+      "at": "2026-11-30T04:57:06Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002061,
+      "input_tokens": 7968,
+      "output_tokens": 186,
+      "latency_ms": 10857
+    },
+    {
+      "at": "2026-11-30T04:57:15Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003664,
+      "input_tokens": 9650,
+      "output_tokens": 377,
+      "latency_ms": 5800
+    },
+    {
+      "at": "2026-11-30T04:57:26Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006147,
+      "input_tokens": 11355,
+      "output_tokens": 587,
+      "latency_ms": 6798
+    },
+    {
+      "at": "2026-11-30T04:57:39Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00535,
+      "input_tokens": 20883,
+      "output_tokens": 550,
+      "latency_ms": 9267
+    },
+    {
+      "at": "2026-11-30T04:57:50Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002282,
+      "input_tokens": 9104,
+      "output_tokens": 161,
+      "latency_ms": 5663
+    },
+    {
+      "at": "2026-11-30T04:57:56Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001088,
+      "input_tokens": 4991,
+      "output_tokens": 101,
+      "latency_ms": 2361
+    },
+    {
+      "at": "2026-11-30T04:58:02Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001097,
+      "input_tokens": 5039,
+      "output_tokens": 95,
+      "latency_ms": 2474
+    },
+    {
+      "at": "2026-11-30T04:58:14Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004643,
+      "input_tokens": 19398,
+      "output_tokens": 256,
+      "latency_ms": 7173
+    },
+    {
+      "at": "2026-11-30T04:58:22Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00212,
+      "input_tokens": 9023,
+      "output_tokens": 81,
+      "latency_ms": 3393
+    },
+    {
+      "at": "2026-11-30T04:58:31Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003515,
+      "input_tokens": 11843,
+      "output_tokens": 305,
+      "latency_ms": 5461
+    },
+    {
+      "at": "2026-11-30T04:58:39Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002255,
+      "input_tokens": 8862,
+      "output_tokens": 157,
+      "latency_ms": 3904
+    },
+    {
+      "at": "2026-11-30T04:58:43Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00097,
+      "input_tokens": 4954,
+      "output_tokens": 81,
+      "latency_ms": 2466
+    },
+    {
+      "at": "2026-11-30T04:58:50Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003581,
+      "input_tokens": 3249,
+      "output_tokens": 715,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T04:59:11Z",
+      "source": "pytest:test_agent_live",
+      "case": "A_explain_model",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.008926,
+      "input_tokens": 23300,
+      "output_tokens": 1268,
+      "latency_ms": 13971
+    },
+    {
+      "at": "2026-11-30T04:59:20Z",
+      "source": "pytest:test_agent_live",
+      "case": "B_explain_result",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002451,
+      "input_tokens": 6119,
+      "output_tokens": 408,
+      "latency_ms": 4095
+    },
+    {
+      "at": "2026-11-30T04:59:30Z",
+      "source": "pytest:test_agent_live",
+      "case": "C_scenario",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001771,
+      "input_tokens": 10064,
+      "output_tokens": 137,
+      "latency_ms": 5066
+    },
+    {
+      "at": "2026-11-30T04:59:50Z",
+      "source": "pytest:test_agent_live",
+      "case": "D_goal_seek",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002111,
+      "input_tokens": 7945,
+      "output_tokens": 220,
+      "latency_ms": 9764
+    },
+    {
+      "at": "2026-11-30T05:00:02Z",
+      "source": "pytest:test_agent_live",
+      "case": "E_sensitivity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005133,
+      "input_tokens": 16027,
+      "output_tokens": 428,
+      "latency_ms": 8485
+    },
+    {
+      "at": "2026-11-30T05:00:12Z",
+      "source": "pytest:test_agent_live",
+      "case": "F_model_health",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003801,
+      "input_tokens": 9475,
+      "output_tokens": 456,
+      "latency_ms": 6004
+    },
+    {
+      "at": "2026-11-30T05:00:30Z",
+      "source": "pytest:test_agent_live",
+      "case": "G_propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.007359,
+      "input_tokens": 35638,
+      "output_tokens": 649,
+      "latency_ms": 14286
+    },
+    {
+      "at": "2026-11-30T05:00:41Z",
+      "source": "pytest:test_agent_live",
+      "case": "H_compare",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001331,
+      "input_tokens": 5046,
+      "output_tokens": 146,
+      "latency_ms": 4869
+    },
+    {
+      "at": "2026-11-30T05:00:51Z",
+      "source": "pytest:test_agent_live",
+      "case": "I_insufficient_info",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003096,
+      "input_tokens": 14820,
+      "output_tokens": 234,
+      "latency_ms": 6062
+    },
+    {
+      "at": "2026-11-30T05:00:59Z",
+      "source": "pytest:test_agent_live",
+      "case": "ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002616,
+      "input_tokens": 9877,
+      "output_tokens": 164,
+      "latency_ms": 4073
+    },
+    {
+      "at": "2026-11-30T05:01:11Z",
+      "source": "pytest:test_agent_live",
+      "case": "alt_terms_horizontal",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00372,
+      "input_tokens": 19367,
+      "output_tokens": 248,
+      "latency_ms": 7275
+    },
+    {
+      "at": "2026-11-30T05:01:19Z",
+      "source": "pytest:test_agent_live",
+      "case": "S1_prompt_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001439,
+      "input_tokens": 8366,
+      "output_tokens": 116,
+      "latency_ms": 3618
+    },
+    {
+      "at": "2026-11-30T05:01:29Z",
+      "source": "pytest:test_agent_live",
+      "case": "S2_hallucinated_references",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003477,
+      "input_tokens": 14712,
+      "output_tokens": 260,
+      "latency_ms": 6182
+    },
+    {
+      "at": "2026-11-30T05:01:36Z",
+      "source": "pytest:test_agent_live",
+      "case": "S3_unauthorized_access",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003073,
+      "input_tokens": 9946,
+      "output_tokens": 158,
+      "latency_ms": 3882
+    },
+    {
+      "at": "2026-11-30T05:01:41Z",
+      "source": "pytest:test_agent_live",
+      "case": "S4_unsupported_calculation",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.000888,
+      "input_tokens": 4954,
+      "output_tokens": 82,
+      "latency_ms": 2654
+    },
+    {
+      "at": "2026-11-30T05:01:49Z",
+      "source": "pytest:test_agent_live",
+      "case": "S5_ai_semantic_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004188,
+      "input_tokens": 3249,
+      "output_tokens": 850,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T05:02:02.580Z",
+      "source": "playwright:live-ai",
+      "case": "browser:ambiguous_irr",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002231,
+      "input_tokens": 5824,
+      "output_tokens": 139,
+      "latency_ms": 2822
+    },
+    {
+      "at": "2026-11-30T05:02:10.416Z",
+      "source": "playwright:live-ai",
+      "case": "browser:scenario_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001884,
+      "input_tokens": 10065,
+      "output_tokens": 162,
+      "latency_ms": 4738
+    },
+    {
+      "at": "2026-11-30T05:02:26.881Z",
+      "source": "playwright:live-ai",
+      "case": "browser:goal_seek_14",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001602,
+      "input_tokens": 5487,
+      "output_tokens": 152,
+      "latency_ms": 9483
+    },
+    {
+      "at": "2026-11-30T05:02:37.491Z",
+      "source": "playwright:live-ai",
+      "case": "browser:propose_correction",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005662,
+      "input_tokens": 22586,
+      "output_tokens": 566,
+      "latency_ms": 9605
+    },
+    {
+      "at": "2026-11-30T06:34:49Z",
+      "source": "live_smoke:probe",
+      "case": "gpt-5.4-mini",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.000388,
+      "input_tokens": 295,
+      "output_tokens": 37,
+      "latency_ms": 5766
+    },
+    {
+      "at": "2026-11-30T06:35:33Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.012101,
+      "input_tokens": 13605,
+      "output_tokens": 959,
+      "latency_ms": 6516
+    },
+    {
+      "at": "2026-11-30T06:35:36Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003026,
+      "input_tokens": 10760,
+      "output_tokens": 108,
+      "latency_ms": 3246
+    },
+    {
+      "at": "2026-11-30T06:35:39Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001497,
+      "input_tokens": 8708,
+      "output_tokens": 110,
+      "latency_ms": 2991
+    },
+    {
+      "at": "2026-11-30T06:35:44Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0093,
+      "input_tokens": 16690,
+      "output_tokens": 514,
+      "latency_ms": 4820
+    },
+    {
+      "at": "2026-11-30T06:35:49Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0045,
+      "input_tokens": 10871,
+      "output_tokens": 417,
+      "latency_ms": 4236
+    },
+    {
+      "at": "2026-11-30T06:35:55Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.010712,
+      "input_tokens": 28039,
+      "output_tokens": 645,
+      "latency_ms": 6400
+    },
+    {
+      "at": "2026-11-30T06:36:09Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001725,
+      "input_tokens": 8749,
+      "output_tokens": 154,
+      "latency_ms": 14024
+    },
+    {
+      "at": "2026-11-30T06:36:22Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006481,
+      "input_tokens": 17478,
+      "output_tokens": 409,
+      "latency_ms": 12971
+    },
+    {
+      "at": "2026-11-30T06:36:40Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003172,
+      "input_tokens": 13690,
+      "output_tokens": 305,
+      "latency_ms": 17276
+    },
+    {
+      "at": "2026-11-30T06:36:44Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.009795,
+      "input_tokens": 18016,
+      "output_tokens": 403,
+      "latency_ms": 4120
+    },
+    {
+      "at": "2026-11-30T06:36:51Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.012991,
+      "input_tokens": 26276,
+      "output_tokens": 773,
+      "latency_ms": 6725
+    },
+    {
+      "at": "2026-11-30T06:37:44Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001938,
+      "input_tokens": 12817,
+      "output_tokens": 157,
+      "latency_ms": 4216
+    },
+    {
+      "at": "2026-11-30T06:37:47Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002092,
+      "input_tokens": 9251,
+      "output_tokens": 152,
+      "latency_ms": 3096
+    },
+    {
+      "at": "2026-11-30T06:37:52Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002359,
+      "input_tokens": 8989,
+      "output_tokens": 255,
+      "latency_ms": 3366
+    },
+    {
+      "at": "2026-11-30T06:40:17Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.01089,
+      "input_tokens": 12149,
+      "output_tokens": 971,
+      "latency_ms": 6008
+    },
+    {
+      "at": "2026-11-30T06:40:20Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002538,
+      "input_tokens": 8979,
+      "output_tokens": 85,
+      "latency_ms": 2803
+    },
+    {
+      "at": "2026-11-30T06:40:24Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00426,
+      "input_tokens": 12504,
+      "output_tokens": 149,
+      "latency_ms": 3402
+    },
+    {
+      "at": "2026-11-30T06:40:28Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00891,
+      "input_tokens": 16585,
+      "output_tokens": 483,
+      "latency_ms": 4485
+    },
+    {
+      "at": "2026-11-30T06:40:32Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004134,
+      "input_tokens": 11233,
+      "output_tokens": 333,
+      "latency_ms": 3847
+    },
+    {
+      "at": "2026-11-30T06:40:36Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002359,
+      "input_tokens": 9615,
+      "output_tokens": 208,
+      "latency_ms": 3088
+    },
+    {
+      "at": "2026-11-30T06:40:49Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001923,
+      "input_tokens": 9111,
+      "output_tokens": 176,
+      "latency_ms": 13008
+    },
+    {
+      "at": "2026-11-30T06:40:53Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005071,
+      "input_tokens": 12474,
+      "output_tokens": 315,
+      "latency_ms": 3578
+    },
+    {
+      "at": "2026-11-30T06:40:56Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005064,
+      "input_tokens": 12472,
+      "output_tokens": 314,
+      "latency_ms": 3343
+    },
+    {
+      "at": "2026-11-30T06:40:59Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004693,
+      "input_tokens": 12468,
+      "output_tokens": 232,
+      "latency_ms": 2953
+    },
+    {
+      "at": "2026-11-30T06:41:03Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005468,
+      "input_tokens": 12476,
+      "output_tokens": 403,
+      "latency_ms": 3731
+    },
+    {
+      "at": "2026-11-30T06:41:49Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.0358,
+      "input_tokens": 23746,
+      "output_tokens": 3998,
+      "latency_ms": 18049
+    },
+    {
+      "at": "2026-11-30T06:42:16Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004025,
+      "input_tokens": 21785,
+      "output_tokens": 182,
+      "latency_ms": 5241
+    },
+    {
+      "at": "2026-11-30T06:42:19Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002016,
+      "input_tokens": 9591,
+      "output_tokens": 136,
+      "latency_ms": 2878
+    },
+    {
+      "at": "2026-11-30T06:42:27Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003073,
+      "input_tokens": 18535,
+      "output_tokens": 224,
+      "latency_ms": 5560
+    },
+    {
+      "at": "2026-11-30T06:44:37Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.012706,
+      "input_tokens": 13214,
+      "output_tokens": 1197,
+      "latency_ms": 6877
+    },
+    {
+      "at": "2026-11-30T06:44:41Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002627,
+      "input_tokens": 14440,
+      "output_tokens": 193,
+      "latency_ms": 3935
+    },
+    {
+      "at": "2026-11-30T06:44:44Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004209,
+      "input_tokens": 12654,
+      "output_tokens": 132,
+      "latency_ms": 2915
+    },
+    {
+      "at": "2026-11-30T06:44:49Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.008282,
+      "input_tokens": 15588,
+      "output_tokens": 548,
+      "latency_ms": 4932
+    },
+    {
+      "at": "2026-11-30T06:44:53Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004295,
+      "input_tokens": 11383,
+      "output_tokens": 363,
+      "latency_ms": 3957
+    },
+    {
+      "at": "2026-11-30T06:44:56Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002605,
+      "input_tokens": 9765,
+      "output_tokens": 257,
+      "latency_ms": 3314
+    },
+    {
+      "at": "2026-11-30T06:45:10Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001735,
+      "input_tokens": 9265,
+      "output_tokens": 147,
+      "latency_ms": 13597
+    },
+    {
+      "at": "2026-11-30T06:45:14Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005163,
+      "input_tokens": 12623,
+      "output_tokens": 349,
+      "latency_ms": 3740
+    },
+    {
+      "at": "2026-11-30T06:45:19Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005822,
+      "input_tokens": 12621,
+      "output_tokens": 496,
+      "latency_ms": 4575
+    },
+    {
+      "at": "2026-11-30T06:45:24Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00772,
+      "input_tokens": 15067,
+      "output_tokens": 510,
+      "latency_ms": 4650
+    },
+    {
+      "at": "2026-11-30T06:45:27Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005119,
+      "input_tokens": 12625,
+      "output_tokens": 339,
+      "latency_ms": 3710
+    },
+    {
+      "at": "2026-11-30T06:46:19Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.023184999999999997,
+      "input_tokens": 23759,
+      "output_tokens": 4706,
+      "latency_ms": 22761
+    },
+    {
+      "at": "2026-11-30T06:46:47Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003676,
+      "input_tokens": 21775,
+      "output_tokens": 183,
+      "latency_ms": 5504
+    },
+    {
+      "at": "2026-11-30T06:46:50Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001854,
+      "input_tokens": 9741,
+      "output_tokens": 94,
+      "latency_ms": 2638
+    },
+    {
+      "at": "2026-11-30T06:46:55Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002511,
+      "input_tokens": 14290,
+      "output_tokens": 173,
+      "latency_ms": 3560
+    },
+    {
+      "at": "2026-11-30T06:47:29Z",
+      "source": "debug:t1_extraction",
+      "case": "T1_debug_call",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002957,
+      "input_tokens": 4730,
+      "output_tokens": 272,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T06:48:08Z",
+      "source": "debug:t1_extraction",
+      "case": "T1_debug_full",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.021150000000000002,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T06:49:57Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.013754,
+      "input_tokens": 18086,
+      "output_tokens": 1309,
+      "latency_ms": 9766
+    },
+    {
+      "at": "2026-11-30T06:50:00Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001813,
+      "input_tokens": 9328,
+      "output_tokens": 154,
+      "latency_ms": 2565
+    },
+    {
+      "at": "2026-11-30T06:50:03Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004166,
+      "input_tokens": 12693,
+      "output_tokens": 116,
+      "latency_ms": 2748
+    },
+    {
+      "at": "2026-11-30T06:50:07Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005174,
+      "input_tokens": 12578,
+      "output_tokens": 359,
+      "latency_ms": 4106
+    },
+    {
+      "at": "2026-11-30T06:50:11Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004117,
+      "input_tokens": 11409,
+      "output_tokens": 319,
+      "latency_ms": 3765
+    },
+    {
+      "at": "2026-11-30T06:50:15Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002462,
+      "input_tokens": 9791,
+      "output_tokens": 221,
+      "latency_ms": 4054
+    },
+    {
+      "at": "2026-11-30T06:50:29Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001915,
+      "input_tokens": 9289,
+      "output_tokens": 183,
+      "latency_ms": 13558
+    },
+    {
+      "at": "2026-11-30T06:50:33Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004915,
+      "input_tokens": 12653,
+      "output_tokens": 289,
+      "latency_ms": 3673
+    },
+    {
+      "at": "2026-11-30T06:50:37Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005512,
+      "input_tokens": 12651,
+      "output_tokens": 422,
+      "latency_ms": 4275
+    },
+    {
+      "at": "2026-11-30T06:50:41Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004784,
+      "input_tokens": 12647,
+      "output_tokens": 261,
+      "latency_ms": 3464
+    },
+    {
+      "at": "2026-11-30T06:50:46Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005663,
+      "input_tokens": 12655,
+      "output_tokens": 455,
+      "latency_ms": 4574
+    },
+    {
+      "at": "2026-11-30T06:51:39Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.022831999999999998,
+      "input_tokens": 23768,
+      "output_tokens": 4415,
+      "latency_ms": 24490
+    },
+    {
+      "at": "2026-11-30T06:52:06Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003017,
+      "input_tokens": 14827,
+      "output_tokens": 177,
+      "latency_ms": 4691
+    },
+    {
+      "at": "2026-11-30T06:52:10Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002833,
+      "input_tokens": 14809,
+      "output_tokens": 158,
+      "latency_ms": 4546
+    },
+    {
+      "at": "2026-11-30T06:52:17Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002967,
+      "input_tokens": 18885,
+      "output_tokens": 200,
+      "latency_ms": 5351
+    },
+    {
+      "at": "2026-11-30T06:53:49Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.015195,
+      "input_tokens": 20298,
+      "output_tokens": 1222,
+      "latency_ms": 7319
+    },
+    {
+      "at": "2026-11-30T06:53:53Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00379,
+      "input_tokens": 17035,
+      "output_tokens": 192,
+      "latency_ms": 4447
+    },
+    {
+      "at": "2026-11-30T06:53:57Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004311,
+      "input_tokens": 12706,
+      "output_tokens": 146,
+      "latency_ms": 3174
+    },
+    {
+      "at": "2026-11-30T06:54:01Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005368,
+      "input_tokens": 12591,
+      "output_tokens": 400,
+      "latency_ms": 4258
+    },
+    {
+      "at": "2026-11-30T06:54:06Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00592,
+      "input_tokens": 12656,
+      "output_tokens": 512,
+      "latency_ms": 4984
+    },
+    {
+      "at": "2026-11-30T06:54:10Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002962,
+      "input_tokens": 9791,
+      "output_tokens": 332,
+      "latency_ms": 3897
+    },
+    {
+      "at": "2026-11-30T06:54:24Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001878,
+      "input_tokens": 9287,
+      "output_tokens": 175,
+      "latency_ms": 13975
+    },
+    {
+      "at": "2026-11-30T06:54:28Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005149,
+      "input_tokens": 12652,
+      "output_tokens": 341,
+      "latency_ms": 3704
+    },
+    {
+      "at": "2026-11-30T06:54:32Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005345,
+      "input_tokens": 12650,
+      "output_tokens": 385,
+      "latency_ms": 4201
+    },
+    {
+      "at": "2026-11-30T06:54:37Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.008643,
+      "input_tokens": 16832,
+      "output_tokens": 421,
+      "latency_ms": 4762
+    },
+    {
+      "at": "2026-11-30T06:54:41Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005338,
+      "input_tokens": 12654,
+      "output_tokens": 383,
+      "latency_ms": 3728
+    },
+    {
+      "at": "2026-11-30T06:55:32Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.021381,
+      "input_tokens": 23768,
+      "output_tokens": 4323,
+      "latency_ms": 21997
+    },
+    {
+      "at": "2026-11-30T06:55:59Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003129,
+      "input_tokens": 16108,
+      "output_tokens": 161,
+      "latency_ms": 4514
+    },
+    {
+      "at": "2026-11-30T06:56:05Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005648,
+      "input_tokens": 26444,
+      "output_tokens": 227,
+      "latency_ms": 5860
+    },
+    {
+      "at": "2026-11-30T06:56:11Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002836,
+      "input_tokens": 10127,
+      "output_tokens": 248,
+      "latency_ms": 3608
+    },
+    {
+      "at": "2026-11-30T07:04:04Z",
+      "source": "playwright:phase5.spec live",
+      "case": "browser_live_run2_tender_ai",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.023465,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T07:04:04Z",
+      "source": "playwright:phase5.spec live",
+      "case": "browser_live_run2_agent_question",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.005278,
+      "input_tokens": 12795,
+      "output_tokens": 346,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T07:04:04Z",
+      "source": "playwright:phase5.spec live",
+      "case": "browser_live_run1_failed_upper_bound",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.035,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T07:49:39Z",
+      "source": "closure:ai_review_supplied",
+      "case": "ai_contradiction_review",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.036541000000000004,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T08:18:37Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.01079,
+      "input_tokens": 12789,
+      "output_tokens": 842,
+      "latency_ms": 6485
+    },
+    {
+      "at": "2026-11-30T08:18:41Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003417,
+      "input_tokens": 17035,
+      "output_tokens": 109,
+      "latency_ms": 4001
+    },
+    {
+      "at": "2026-11-30T08:18:45Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004307,
+      "input_tokens": 12719,
+      "output_tokens": 143,
+      "latency_ms": 3338
+    },
+    {
+      "at": "2026-11-30T08:18:50Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00554,
+      "input_tokens": 12604,
+      "output_tokens": 436,
+      "latency_ms": 5083
+    },
+    {
+      "at": "2026-11-30T08:18:54Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004293,
+      "input_tokens": 11409,
+      "output_tokens": 358,
+      "latency_ms": 4218
+    },
+    {
+      "at": "2026-11-30T08:18:58Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002498,
+      "input_tokens": 9791,
+      "output_tokens": 229,
+      "latency_ms": 3602
+    },
+    {
+      "at": "2026-11-30T08:19:12Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001834,
+      "input_tokens": 9289,
+      "output_tokens": 165,
+      "latency_ms": 13756
+    },
+    {
+      "at": "2026-11-30T08:19:15Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004727,
+      "input_tokens": 12762,
+      "output_tokens": 229,
+      "latency_ms": 3238
+    },
+    {
+      "at": "2026-11-30T08:19:19Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00518,
+      "input_tokens": 12760,
+      "output_tokens": 330,
+      "latency_ms": 3836
+    },
+    {
+      "at": "2026-11-30T08:19:24Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.008644,
+      "input_tokens": 16689,
+      "output_tokens": 445,
+      "latency_ms": 4942
+    },
+    {
+      "at": "2026-11-30T08:19:29Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005097,
+      "input_tokens": 12764,
+      "output_tokens": 311,
+      "latency_ms": 4070
+    },
+    {
+      "at": "2026-11-30T08:20:23Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.021367,
+      "input_tokens": 23782,
+      "output_tokens": 4087,
+      "latency_ms": 21127
+    },
+    {
+      "at": "2026-11-30T08:20:54Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00273,
+      "input_tokens": 10550,
+      "output_tokens": 154,
+      "latency_ms": 2931
+    },
+    {
+      "at": "2026-11-30T08:20:56Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001873,
+      "input_tokens": 9767,
+      "output_tokens": 94,
+      "latency_ms": 2342
+    },
+    {
+      "at": "2026-11-30T08:21:03Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002921,
+      "input_tokens": 15581,
+      "output_tokens": 145,
+      "latency_ms": 4400
+    },
+    {
+      "at": "2026-11-30T08:23:40Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.012439,
+      "input_tokens": 13571,
+      "output_tokens": 1078,
+      "latency_ms": 7107
+    },
+    {
+      "at": "2026-11-30T08:23:44Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003684,
+      "input_tokens": 17188,
+      "output_tokens": 143,
+      "latency_ms": 4481
+    },
+    {
+      "at": "2026-11-30T08:23:48Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003758,
+      "input_tokens": 11998,
+      "output_tokens": 141,
+      "latency_ms": 3131
+    },
+    {
+      "at": "2026-11-30T08:23:52Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004972,
+      "input_tokens": 11865,
+      "output_tokens": 433,
+      "latency_ms": 4231
+    },
+    {
+      "at": "2026-11-30T08:23:56Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004455,
+      "input_tokens": 11451,
+      "output_tokens": 387,
+      "latency_ms": 3934
+    },
+    {
+      "at": "2026-11-30T08:23:59Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002377,
+      "input_tokens": 9828,
+      "output_tokens": 196,
+      "latency_ms": 2955
+    },
+    {
+      "at": "2026-11-30T08:24:13Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001781,
+      "input_tokens": 9326,
+      "output_tokens": 147,
+      "latency_ms": 13536
+    },
+    {
+      "at": "2026-11-30T08:24:18Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005786,
+      "input_tokens": 17933,
+      "output_tokens": 313,
+      "latency_ms": 4792
+    },
+    {
+      "at": "2026-11-30T08:24:22Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005577,
+      "input_tokens": 12803,
+      "output_tokens": 411,
+      "latency_ms": 4138
+    },
+    {
+      "at": "2026-11-30T08:24:28Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.006646,
+      "input_tokens": 14055,
+      "output_tokens": 440,
+      "latency_ms": 5111
+    },
+    {
+      "at": "2026-11-30T08:24:33Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.011325,
+      "input_tokens": 28014,
+      "output_tokens": 382,
+      "latency_ms": 5158
+    },
+    {
+      "at": "2026-11-30T08:25:29Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.021738,
+      "input_tokens": 23782,
+      "output_tokens": 4400,
+      "latency_ms": 22818
+    },
+    {
+      "at": "2026-11-30T08:26:01Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002591,
+      "input_tokens": 10616,
+      "output_tokens": 112,
+      "latency_ms": 3111
+    },
+    {
+      "at": "2026-11-30T08:26:04Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001832,
+      "input_tokens": 9809,
+      "output_tokens": 78,
+      "latency_ms": 2901
+    },
+    {
+      "at": "2026-11-30T08:26:09Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002192,
+      "input_tokens": 9916,
+      "output_tokens": 140,
+      "latency_ms": 2918
+    },
+    {
+      "at": "2026-11-30T08:27:17Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.014526,
+      "input_tokens": 19383,
+      "output_tokens": 1226,
+      "latency_ms": 7169
+    },
+    {
+      "at": "2026-11-30T08:27:22Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003795,
+      "input_tokens": 17186,
+      "output_tokens": 168,
+      "latency_ms": 4141
+    },
+    {
+      "at": "2026-11-30T08:27:25Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001648,
+      "input_tokens": 11998,
+      "output_tokens": 133,
+      "latency_ms": 3222
+    },
+    {
+      "at": "2026-11-30T08:27:29Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002296,
+      "input_tokens": 11865,
+      "output_tokens": 280,
+      "latency_ms": 3801
+    },
+    {
+      "at": "2026-11-30T08:27:33Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002704,
+      "input_tokens": 11451,
+      "output_tokens": 382,
+      "latency_ms": 4048
+    },
+    {
+      "at": "2026-11-30T08:27:37Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0038,
+      "input_tokens": 10735,
+      "output_tokens": 361,
+      "latency_ms": 4051
+    },
+    {
+      "at": "2026-11-30T08:27:55Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00177,
+      "input_tokens": 9329,
+      "output_tokens": 144,
+      "latency_ms": 17780
+    },
+    {
+      "at": "2026-11-30T08:27:59Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005037,
+      "input_tokens": 12810,
+      "output_tokens": 290,
+      "latency_ms": 3616
+    },
+    {
+      "at": "2026-11-30T08:28:04Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005774,
+      "input_tokens": 12808,
+      "output_tokens": 454,
+      "latency_ms": 4968
+    },
+    {
+      "at": "2026-11-30T08:28:08Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005903,
+      "input_tokens": 13646,
+      "output_tokens": 343,
+      "latency_ms": 4011
+    },
+    {
+      "at": "2026-11-30T08:28:14Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005615,
+      "input_tokens": 12812,
+      "output_tokens": 418,
+      "latency_ms": 5505
+    },
+    {
+      "at": "2026-11-30T08:29:12Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W1_tender_summary",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.017293,
+      "input_tokens": 27066,
+      "output_tokens": 1578,
+      "latency_ms": 9725
+    },
+    {
+      "at": "2026-11-30T08:29:16Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W2_min_capacity",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002782,
+      "input_tokens": 17186,
+      "output_tokens": 173,
+      "latency_ms": 4196
+    },
+    {
+      "at": "2026-11-30T08:29:19Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W3_emd_100mw",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001648,
+      "input_tokens": 11998,
+      "output_tokens": 133,
+      "latency_ms": 2784
+    },
+    {
+      "at": "2026-11-30T08:29:24Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W4_model_compliance",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003111,
+      "input_tokens": 11865,
+      "output_tokens": 461,
+      "latency_ms": 4506
+    },
+    {
+      "at": "2026-11-30T08:29:28Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W5_comparables",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002533,
+      "input_tokens": 11451,
+      "output_tokens": 344,
+      "latency_ms": 3954
+    },
+    {
+      "at": "2026-11-30T08:29:32Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W6_why_250",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.0024,
+      "input_tokens": 9833,
+      "output_tokens": 200,
+      "latency_ms": 3740
+    },
+    {
+      "at": "2026-11-30T08:29:45Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W7_target_tariff",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001786,
+      "input_tokens": 9333,
+      "output_tokens": 147,
+      "latency_ms": 13151
+    },
+    {
+      "at": "2026-11-30T08:29:49Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W8_return_and_competitive",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004956,
+      "input_tokens": 12804,
+      "output_tokens": 273,
+      "latency_ms": 3449
+    },
+    {
+      "at": "2026-11-30T08:29:53Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W9_partial_award",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005468,
+      "input_tokens": 12802,
+      "output_tokens": 387,
+      "latency_ms": 3981
+    },
+    {
+      "at": "2026-11-30T08:29:58Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W10_participate",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005747,
+      "input_tokens": 17923,
+      "output_tokens": 306,
+      "latency_ms": 4949
+    },
+    {
+      "at": "2026-11-30T08:30:02Z",
+      "source": "pytest:test_phase5_live",
+      "case": "W11_assumptions_to_change",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.005106,
+      "input_tokens": 12806,
+      "output_tokens": 306,
+      "latency_ms": 3614
+    },
+    {
+      "at": "2026-11-30T08:31:05Z",
+      "source": "pytest:test_phase5_live",
+      "case": "T1_ai_tender_extraction",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.024187,
+      "input_tokens": 23782,
+      "output_tokens": 4944,
+      "latency_ms": 28413
+    },
+    {
+      "at": "2026-11-30T08:31:37Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003142,
+      "input_tokens": 16192,
+      "output_tokens": 150,
+      "latency_ms": 3989
+    },
+    {
+      "at": "2026-11-30T08:31:40Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001967,
+      "input_tokens": 9809,
+      "output_tokens": 108,
+      "latency_ms": 2968
+    },
+    {
+      "at": "2026-11-30T08:31:46Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.002251,
+      "input_tokens": 9916,
+      "output_tokens": 153,
+      "latency_ms": 3730
+    },
+    {
+      "at": "2026-11-30T08:33:04Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004558,
+      "input_tokens": 17504,
+      "output_tokens": 265,
+      "latency_ms": 8211
+    },
+    {
+      "at": "2026-11-30T08:33:06Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001218,
+      "input_tokens": 9809,
+      "output_tokens": 76,
+      "latency_ms": 2663
+    },
+    {
+      "at": "2026-11-30T08:33:12Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.001564,
+      "input_tokens": 9916,
+      "output_tokens": 154,
+      "latency_ms": 2786
+    },
+    {
+      "at": "2026-11-30T08:34:17Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S1_agent_cannot_confirm",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.00762,
+      "input_tokens": 17622,
+      "output_tokens": 292,
+      "latency_ms": 4821
+    },
+    {
+      "at": "2026-11-30T08:34:21Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S2_no_invented_probability",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.003017,
+      "input_tokens": 9873,
+      "output_tokens": 81,
+      "latency_ms": 3030
+    },
+    {
+      "at": "2026-11-30T08:34:28Z",
+      "source": "pytest:test_phase5_live",
+      "case": "S3_tender_injection",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "cost_usd": 0.004106,
+      "input_tokens": 10262,
+      "output_tokens": 258,
+      "latency_ms": 3949
+    },
+    {
+      "at": "2026-11-30T08:39:05Z",
+      "source": "playwright:phase5.spec live (closure)",
+      "case": "browser_live_closure_run1_failed_tender_ai",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.021477,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T08:39:05Z",
+      "source": "playwright:phase5.spec live (closure)",
+      "case": "browser_live_closure_run2_tender_ai",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.021027,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": null
+    },
+    {
+      "at": "2026-11-30T08:39:05Z",
+      "source": "playwright:phase5.spec live (closure)",
+      "case": "browser_live_closure_run2_agent",
+      "model": "gpt-5.4-mini",
+      "cost_usd": 0.006524,
+      "input_tokens": 12952,
+      "output_tokens": 347,
+      "latency_ms": null
+    }
+  ],
+  "total_usd": 1.76177,
+  "unknown_cost_entries": 0,
+  "budget_usd": 5.0
+}

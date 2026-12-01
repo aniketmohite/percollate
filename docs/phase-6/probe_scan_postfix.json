@@ -1,0 +1,513 @@
+{
+ "label": "postfix",
+ "run": {
+  "status": "succeeded",
+  "error": null,
+  "id": "4f0381e809f6488eb24d21c5653062c3",
+  "results_keys": [
+   "ai_extraction",
+   "ai_issues",
+   "amendments",
+   "candidate_counts",
+   "identifier",
+   "interpretations",
+   "requirements",
+   "running_header",
+   "sentence_count",
+   "structural",
+   "summary",
+   "technology_terms",
+   "timings_ms",
+   "title"
+  ]
+ },
+ "counts": {
+  "missing": 19
+ },
+ "page_lines": [
+  {
+   "text": "er voto Biagio sit sfsar fetes",
+   "ocr": true,
+   "conf": 26.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "HE",
+   "ocr": true,
+   "conf": 39.5,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "(MRT AACA SIA)",
+   "ocr": true,
+   "conf": 32.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "WH a",
+   "ocr": true,
+   "conf": 27.7,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Solar Energy Corporation of India Ltd.",
+   "ocr": true,
+   "conf": 94.5,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "agi ada SUN FOR (A Navratna Government of India Enterprise)",
+   "ocr": true,
+   "conf": 88.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "EVER",
+   "ocr": true,
+   "conf": 96.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "wwe mea caw Hot",
+   "ocr": true,
+   "conf": 31.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "- SN",
+   "ocr": true,
+   "conf": 63.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "SECI/FA/ECB/9064/Corrigendum/01",
+   "ocr": true,
+   "conf": 89.1,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Dated:",
+   "ocr": true,
+   "conf": 96.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "14! July 2026",
+   "ocr": true,
+   "conf": 83.9,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Sub: Corrigendum w.r.t Arranging and providing ECBs / Foreign Currency Term",
+   "ocr": true,
+   "conf": 94.4,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Loan Facility (Unsecured) equivalent to INR 1,000 Crore Expression of Interest",
+   "ocr": true,
+   "conf": 95.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "--",
+   "ocr": true,
+   "conf": 58.6,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "EOl).",
+   "ocr": true,
+   "conf": 66.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Ref: -SECI/FA/ECB/9064",
+   "ocr": true,
+   "conf": 90.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "With reference to the above-mentioned Expression of Interest (EOI) for arranging and",
+   "ocr": true,
+   "conf": 93.6,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "providing External Commercial Borrowings (ECBs) / Foreign Currency Term Loan",
+   "ocr": true,
+   "conf": 95.4,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Facility (Unsecured) equivalent to INR 1,000 Crore, it is hereby informed that the due",
+   "ocr": true,
+   "conf": 96.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "date for submission of bids/documents has been extended detailed below:",
+   "ocr": true,
+   "conf": 95.7,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "as",
+   "ocr": true,
+   "conf": 96.1,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "T",
+   "ocr": true,
+   "conf": 0.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "ne",
+   "ocr": true,
+   "conf": 47.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Clause Existing Provision Revised Provision",
+   "ocr": true,
+   "conf": 96.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Last Date for",
+   "ocr": true,
+   "conf": 96.6,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "1 Submission of 15.07.2026 22.07.2026",
+   "ocr": true,
+   "conf": 96.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Bids/Documents",
+   "ocr": true,
+   "conf": 91.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "All other terms and conditions of the EO! shall remain unchanged.",
+   "ocr": true,
+   "conf": 94.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "This corrigendum shall form integral part of the EOI.",
+   "ocr": true,
+   "conf": 96.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "an",
+   "ocr": true,
+   "conf": 97.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "For and on behalf of",
+   "ocr": true,
+   "conf": 96.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Solar Energy Corporation of India limited",
+   "ocr": true,
+   "conf": 95.7,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Sat PAR ara",
+   "ocr": true,
+   "conf": 42.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "/ ASHWINI KUMAR",
+   "ocr": true,
+   "conf": 81.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "_Syook Das",
+   "ocr": true,
+   "conf": 46.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "0296 order Paes (FA)",
+   "ocr": true,
+   "conf": 34.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "/ Executive Director (Fin",
+   "ocr": true,
+   "conf": 91.2,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "ale wae ithe oe a",
+   "ocr": true,
+   "conf": 31.5,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "fear fe",
+   "ocr": true,
+   "conf": 34.6,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "./Solar Energy Corp. of",
+   "ocr": true,
+   "conf": 84.9,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "ED(Finance) are 1a TEA)",
+   "ocr": true,
+   "conf": 51.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "/ (A Navratna Government of India",
+   "ocr": true,
+   "conf": 89.4,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "tat aren wis at Enterprise)",
+   "ocr": true,
+   "conf": 50.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "oz a a it",
+   "ocr": true,
+   "conf": 39.5,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "6th Floor, Plate-B, NBCC Office",
+   "ocr": true,
+   "conf": 80.7,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Block Tower-2, Ea",
+   "ocr": true,
+   "conf": 73.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Gaia arate : 6 at aifsrer, vac - wratera sete :",
+   "ocr": true,
+   "conf": 48.9,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "a, vordiefiet craz-2, Regd. Office 6th Floor, Plate-B,",
+   "ocr": true,
+   "conf": 75.1,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "NBCC Office Block Tower-2,",
+   "ocr": true,
+   "conf": 94.6,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "aig Reecft-",
+   "ocr": true,
+   "conf": 38.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "yd fecag ar, 110023",
+   "ocr": true,
+   "conf": 52.5,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "East Kidwai Nagar, New Delhi-110023",
+   "ocr": true,
+   "conf": 93.8,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "/ Phone: (011) 24666200, 3-Aal / 748EC /",
+   "ocr": true,
+   "conf": 72.4,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "{Hg Email: corporate@seci.co.in, Website www.seci.co.in",
+   "ocr": true,
+   "conf": 75.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": ":",
+   "ocr": true,
+   "conf": 91.3,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "(An ISO 9001:2015 \"QMS\", ISO 14001:2015, \"EMS\", ISO 45001:2018, \"OH&SMS\" Certified Company)",
+   "ocr": true,
+   "conf": 89.0,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "AIsMSVA/CIN U40106DL2011G01225263",
+   "ocr": true,
+   "conf": 43.1,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": ":",
+   "ocr": true,
+   "conf": 82.3,
+   "suspect": null,
+   "uncertain_order": false
+  }
+ ],
+ "page_meta": {
+  "page": 1,
+  "printed": null,
+  "status": "ocr",
+  "page_count": 1,
+  "ocr": {
+   "rotation": 0,
+   "skew_deg": -0.7,
+   "mean_conf": 72.0,
+   "low_confidence_words": [
+    "er",
+    "voto",
+    "Biagio",
+    "sit",
+    "sfsar",
+    "fetes",
+    "(MRT",
+    "WH",
+    "a",
+    "AACA",
+    "SIA)",
+    "HE",
+    "agi",
+    "ada",
+    "wwe",
+    "mea",
+    "caw",
+    "Hot",
+    "SN",
+    "14!",
+    "\u2014-",
+    "EOl).",
+    "(EOI)",
+    "T",
+    "ne",
+    "Sat",
+    "PAR",
+    "ara",
+    "/",
+    "0296",
+    "order",
+    "Paes",
+    "(FA)",
+    "_Syook",
+    "ale",
+    "wae",
+    "ithe",
+    "oe",
+    "fear",
+    "fe",
+    "./Solar",
+    "a",
+    "are",
+    "1a",
+    "TEA)",
+    "tat",
+    "aren",
+    "wis",
+    "oz",
+    "at"
+   ],
+   "dpi": 300,
+   "engine": "tesseract 5.5.5",
+   "embedded_text_layer": "replaced by local OCR"
+  },
+  "layout_uncertain": false,
+  "layout_reason": null,
+  "two_column": false,
+  "note": null
+ },
+ "requirements_found": []
+}

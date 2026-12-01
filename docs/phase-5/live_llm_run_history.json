@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-30T06:56:11Z",
+  "runs": [
+    {
+      "run": 1,
+      "passed": "5/11 workflows, 2/3 security; T1 errored (500: server_config None)",
+      "cost_usd": 0.082,
+      "fixes_after": [
+        "None AI config crash in tender analysis",
+        "harness writes results per case"
+      ]
+    },
+    {
+      "run": 2,
+      "passed": "5/11 workflows, 2/3 security, T1 0 items",
+      "cost_usd": 0.1,
+      "fixes_after": [
+        "grounding: Indian grouping, lakh/crore, auction ids, exponent",
+        "typed compliance amounts",
+        "tool descriptions/routing",
+        "partial-award results in summary",
+        "typed CUF band"
+      ]
+    },
+    {
+      "run": 3,
+      "passed": "9/11 workflows, 3/3 security, T1 0 items",
+      "cost_usd": 0.09,
+      "fixes_after": [
+        "strict schema for extraction + schema-echo unwrap",
+        "identifier numbers as evidence",
+        "requirement naming",
+        "compliance routing"
+      ]
+    },
+    {
+      "run": 4,
+      "passed": "10/11 workflows, T1 pass (1 of 33 items verified), 3/3 security",
+      "cost_usd": 0.086,
+      "fixes_after": [
+        "fragment-wise quote verification (quote marks, elisions)",
+        "filter note on list_tender_requirements"
+      ]
+    },
+    {
+      "run": 5,
+      "passed": "15/15 cases",
+      "cost_usd": 0.096893
+    }
+  ]
+}

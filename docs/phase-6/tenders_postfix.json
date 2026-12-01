@@ -1,0 +1,5177 @@
+{
+ "label": "postfix",
+ "started_at": "2026-11-30T16:13:12",
+ "tenders": {
+  "U1_native": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "8e90e5e8a3c7497eabc856fe3afc5bf0",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 450.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 25.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 150.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 5.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 3,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "explicit",
+     "value": [
+      "lots"
+     ],
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "explicit",
+     "value": 3.75,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 500000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "explicit",
+     "value": 1000000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "explicit",
+     "value": 30.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 20,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "explicit",
+     "value": 21,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "financial_closure_months": {
+     "kind": "explicit",
+     "value": 9,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": [
+    "referenced_document:PPA"
+   ],
+   "counts": {
+    "explicit": 13,
+    "missing": 7
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "value_check": {
+    "tender_capacity_mw": {
+     "expected": 450,
+     "got": 450.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "min_bid_mw": {
+     "expected": 25,
+     "got": 25.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "max_bid_mw": {
+     "expected": 150,
+     "got": 150.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "capacity_step_mw": {
+     "expected": 5,
+     "got": 5.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "ppa_term_years": {
+     "expected": 20,
+     "got": 20,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "tariff_ceiling": {
+     "expected": 3.75,
+     "got": 3.75,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "emd_per_mw": {
+     "expected": 500000,
+     "got": 500000.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "pbg_per_mw": {
+     "expected": 1000000,
+     "got": 1000000.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "tariff_decimals": {
+     "expected": 3,
+     "got": 3,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "min_cuf_pct": {
+     "expected": 30,
+     "got": 30.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "scsd_months": {
+     "expected": 21,
+     "got": 21,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "financial_closure_months": {
+     "expected": 9,
+     "got": 9,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    }
+   },
+   "citations": {
+    "checked": 13,
+    "valid": 13,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       2,
+       "2"
+      ]
+     ],
+     "tie_break": [
+      [
+       2,
+       "2"
+      ]
+     ],
+     "tariff_ceiling": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "pbg_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_cuf_pct": [
+      [
+       2,
+       "2"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "scsd_months": [
+      [
+       2,
+       "2"
+      ]
+     ],
+     "financial_closure_months": [
+      [
+       2,
+       "2"
+      ]
+     ]
+    }
+   }
+  },
+  "U1_scanned_300dpi": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "f15639f85c3e44d09a2af66e2ece4d3c",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 3.1,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "suggested",
+     "value": 450.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "suggested",
+     "value": 25.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "suggested",
+     "value": 150.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "suggested",
+     "value": 5.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "suggested",
+     "value": 3,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "suggested",
+     "value": [
+      "lots"
+     ],
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "suggested",
+     "value": 3.75,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "suggested",
+     "value": 500000.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "suggested",
+     "value": 1000000.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "suggested",
+     "value": 30.0,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "suggested",
+     "value": 20,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "suggested",
+     "value": 21,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "financial_closure_months": {
+     "kind": "suggested",
+     "value": 9,
+     "pages": [],
+     "validation": "ocr_text",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": [
+    "referenced_document:PPA"
+   ],
+   "counts": {
+    "suggested": 13,
+    "missing": 7
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED",
+    "TENDER_CAPACITY_MISSING"
+   ],
+   "unresolved_rules": null,
+   "value_check": {
+    "tender_capacity_mw": {
+     "expected": 450,
+     "got": 450.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "min_bid_mw": {
+     "expected": 25,
+     "got": 25.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "max_bid_mw": {
+     "expected": 150,
+     "got": 150.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "capacity_step_mw": {
+     "expected": 5,
+     "got": 5.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "ppa_term_years": {
+     "expected": 20,
+     "got": 20,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "tariff_ceiling": {
+     "expected": 3.75,
+     "got": 3.75,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "emd_per_mw": {
+     "expected": 500000,
+     "got": 500000.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "pbg_per_mw": {
+     "expected": 1000000,
+     "got": 1000000.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "tariff_decimals": {
+     "expected": 3,
+     "got": 3,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "min_cuf_pct": {
+     "expected": 30,
+     "got": 30.0,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "scsd_months": {
+     "expected": 21,
+     "got": 21,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    },
+    "financial_closure_months": {
+     "expected": 9,
+     "got": 9,
+     "kind": "suggested",
+     "correct": true,
+     "wrong": false
+    }
+   },
+   "citations": {
+    "checked": 13,
+    "valid": 13,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       null
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       null
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       null
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       null
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       2,
+       null
+      ]
+     ],
+     "tie_break": [
+      [
+       2,
+       null
+      ]
+     ],
+     "tariff_ceiling": [
+      [
+       1,
+       null
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       null
+      ]
+     ],
+     "pbg_per_mw": [
+      [
+       1,
+       null
+      ]
+     ],
+     "min_cuf_pct": [
+      [
+       2,
+       null
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       null
+      ]
+     ],
+     "scsd_months": [
+      [
+       2,
+       null
+      ]
+     ],
+     "financial_closure_months": [
+      [
+       2,
+       null
+      ]
+     ]
+    }
+   }
+  },
+  "C2_contradictions": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "07e78b30ed5940a58b4a814fdc1d4fb0",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 600.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 20.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 200.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "explicit",
+     "value": 2.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "conflicting",
+     "value": 500000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      500000.0,
+      600000.0
+     ]
+    },
+    "pbg_per_mw": {
+     "kind": "explicit",
+     "value": 1000000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [
+      "1.2e+06 INR/MW when: For projects with co-located storage, the Performance Security shall be INR 12,00,000/MW. (p2)"
+     ],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "rfs_document_fee": {
+     "kind": "conflicting",
+     "value": 25000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      25000.0,
+      10000.0
+     ]
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "conflicting",
+     "value": 18,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      18,
+      24
+     ]
+    },
+    "bid_validity_months": {
+     "kind": "explicit",
+     "value": 6,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "price_band_rounding",
+     "question": "How is the upper bound of the successful-bidder range (L1 + x%) rounded to the tariff precision?"
+    },
+    {
+     "id": "requirement:emd_per_mw",
+     "question": "Earnest money deposit (bid security): which statement applies?"
+    },
+    {
+     "id": "requirement:rfs_document_fee",
+     "question": "Cost of tender document: which statement applies?"
+    },
+    {
+     "id": "requirement:scsd_months",
+     "question": "Scheduled commencement / commissioning period: which statement applies?"
+    },
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tariff_decimals",
+     "question": "Tariff precision (decimal places): not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": [
+    "referenced_document:PPA",
+    "example_conflicts_rule:price_band"
+   ],
+   "counts": {
+    "explicit": 7,
+    "missing": 11,
+    "conflicting": 3
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 10,
+    "valid": 10,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ],
+      [
+       2,
+       "2"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "price_band_pct": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ],
+      [
+       2,
+       "2"
+      ]
+     ],
+     "pbg_per_mw": [
+      [
+       2,
+       "2"
+      ]
+     ],
+     "rfs_document_fee": [
+      [
+       1,
+       "1"
+      ],
+      [
+       2,
+       "2"
+      ]
+     ],
+     "scsd_months": [
+      [
+       1,
+       "1"
+      ],
+      [
+       2,
+       "2"
+      ]
+     ],
+     "bid_validity_months": [
+      [
+       2,
+       "2"
+      ]
+     ]
+    }
+   }
+  },
+  "U7_cover_split_corrigendum": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "3c5437702b71402896040c0a2f593946",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 800.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 40.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 240.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 20.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "explicit",
+     "value": 2.5,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "conflicting",
+     "value": 600000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      600000.0,
+      750000.0
+     ]
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "explicit",
+     "value": 24,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "price_band_rounding",
+     "question": "How is the upper bound of the successful-bidder range (L1 + x%) rounded to the tariff precision?"
+    },
+    {
+     "id": "requirement:emd_per_mw",
+     "question": "Earnest money deposit (bid security): which statement applies?"
+    },
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 10,
+    "conflicting": 1
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "value_check": {
+    "tender_capacity_mw": {
+     "expected": 800,
+     "got": 800.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "min_bid_mw": {
+     "expected": 40,
+     "got": 40.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "max_bid_mw": {
+     "expected": 240,
+     "got": 240.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "capacity_step_mw": {
+     "expected": 20,
+     "got": 20.0,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "price_band_pct": {
+     "expected": 2.5,
+     "got": 2.5,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    },
+    "scsd_months": {
+     "expected": 24,
+     "got": 24,
+     "kind": "explicit",
+     "correct": true,
+     "wrong": false
+    }
+   },
+   "citations": {
+    "checked": 9,
+    "valid": 9,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       2,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       2,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       2,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       2,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       3,
+       "2"
+      ]
+     ],
+     "price_band_pct": [
+      [
+       3,
+       "2"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       2,
+       "1"
+      ],
+      [
+       4,
+       "3"
+      ]
+     ],
+     "scsd_months": [
+      [
+       2,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       3,
+       "2"
+      ]
+     ]
+    }
+   },
+   "u7_pages": {
+    "tender_capacity_mw": [
+     [
+      2,
+      "1"
+     ]
+    ],
+    "min_bid_mw": [
+     [
+      2,
+      "1"
+     ]
+    ],
+    "max_bid_mw": [
+     [
+      2,
+      "1"
+     ]
+    ],
+    "capacity_step_mw": [
+     [
+      2,
+      "1"
+     ]
+    ],
+    "price_band_pct": [
+     [
+      3,
+      "2"
+     ]
+    ],
+    "scsd_months": [
+     [
+      2,
+      "1"
+     ]
+    ]
+   },
+   "u7_emd": {
+    "kind": "conflicting",
+    "value": 600000.0,
+    "pages": [],
+    "validation": "quote_verified",
+    "conditions": [],
+    "conflict_values": [
+     600000.0,
+     750000.0
+    ]
+   }
+  },
+  "U2a_marginal_price_all": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "4b7dfb4e4b47445c853e3378583b4151",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U2b_single_clearing": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "bed01da0b6fd4316bbb031eddb8bf916",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.6,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U3a_match_l1_rate": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "8c6526d15e344f42973ff97a7a10e811",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U3b_bucket_filling_l1": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "f1ced8c346644a858aba37ff30b470f5",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U4a_annual_escalation": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "1b3cc439436646aab8c32d38069970b6",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U4b_indexed_tariff": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "d6cfd90745b34f57aa5912fd96e83a2a",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U5a_weighted_score": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "510c2e1d1f904b5caf926964632cffc9",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "U6a_second_price": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "9432c5d0c3054ee5a5919b08257bc48a",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "unsupported_mechanism",
+     "question": "The tender describes an auction mechanism the simulation engine does not implement. How should it proceed?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "N1_escalation_om": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "cc7d1ad2998c43428f6b520476bf2d18",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.6,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": [
+    "referenced_document:PPA"
+   ],
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "N2_l1_band": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "1948a62680f540849950249a0f7aaa9e",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "explicit",
+     "value": 2.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "price_band_rounding",
+     "question": "How is the upper bound of the successful-bidder range (L1 + x%) rounded to the tariff precision?"
+    },
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 9,
+    "missing": 10
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 9,
+    "valid": 9,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "price_band_pct": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "N3_uniform_format": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "d4a747017bff41738e27c6bf8f713319",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 0.5,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "explicit",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_bid_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 300.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "explicit",
+     "value": 10.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "emd_per_mw": {
+     "kind": "explicit",
+     "value": 900000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:price_band_pct",
+     "question": "Successful-bidder range above L1: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:effective_capacity_factor",
+     "question": "Capacity eligible for award (share of total bid capacity): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:tie_break",
+     "question": "Tie-break order (equal final tariff): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:min_award_mw",
+     "question": "Minimum project size (smallest single project that can be awarded): not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:partial_mandatory_acceptance_pct",
+     "question": "Partial award must be accepted at or above: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": null,
+   "counts": {
+    "explicit": 8,
+    "missing": 11
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 8,
+    "valid": 8,
+    "no_reference": [],
+    "excerpt_not_on_page": [],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "capacity_step_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "emd_per_mw": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       1,
+       "1"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       1,
+       "1"
+      ]
+     ]
+    }
+   }
+  },
+  "PUB_T1_SECI_RTC_V": {
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "ab43879cfdb14fe3a571ff5d5a189726",
+    "results_keys": [
+     "ai_extraction",
+     "ai_issues",
+     "amendments",
+     "candidate_counts",
+     "identifier",
+     "interpretations",
+     "requirements",
+     "running_header",
+     "sentence_count",
+     "structural",
+     "summary",
+     "technology_terms",
+     "timings_ms",
+     "title"
+    ]
+   },
+   "seconds": 6.2,
+   "requirements": {
+    "tender_capacity_mw": {
+     "kind": "conflicting",
+     "value": 1000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      1000.0,
+      500.0
+     ]
+    },
+    "min_bid_mw": {
+     "kind": "conflicting",
+     "value": 100.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      100.0,
+      50.0
+     ]
+    },
+    "max_bid_mw": {
+     "kind": "explicit",
+     "value": 500.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "capacity_step_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_decimals": {
+     "kind": "explicit",
+     "value": 2,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_precision_mode": {
+     "kind": "explicit",
+     "value": "truncate",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "price_band_pct": {
+     "kind": "explicit",
+     "value": 2.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "effective_capacity_factor": {
+     "kind": "explicit",
+     "value": 0.8,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "eliminate_highest_before_auction": {
+     "kind": "explicit",
+     "value": true,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "elimination_skip_if_tied": {
+     "kind": "explicit",
+     "value": true,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "elimination_capacity_cover": {
+     "kind": "explicit",
+     "value": true,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "elimination_min_remaining_bidders": {
+     "kind": "explicit",
+     "value": 3,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tie_break": {
+     "kind": "explicit",
+     "value": [
+      "time_stamp",
+      "financial_bid",
+      "lots"
+     ],
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_award_mw": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_refuse_below_pct": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "partial_mandatory_acceptance_pct": {
+     "kind": "explicit",
+     "value": 50.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "tariff_ceiling": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "era_decrement_inr": {
+     "kind": "explicit",
+     "value": 0.01,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "era_initial_minutes": {
+     "kind": "explicit",
+     "value": 30,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "era_extension_minutes": {
+     "kind": "explicit",
+     "value": 8,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "era_extension_trigger": {
+     "kind": "conflicting",
+     "value": "zone_change",
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": [
+      "zone_change",
+      "any_bid"
+     ]
+    },
+    "emd_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "pbg_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "success_charge_per_mw": {
+     "kind": "explicit",
+     "value": 100000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "net_worth_per_mw": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "trading_margin_inr_kwh": {
+     "kind": "explicit",
+     "value": 0.07,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "rfs_document_fee": {
+     "kind": "explicit",
+     "value": 50000.0,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "min_cuf_pct": {
+     "kind": "missing",
+     "value": null,
+     "pages": [],
+     "validation": "unverified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "ppa_term_years": {
+     "kind": "explicit",
+     "value": 25,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "scsd_months": {
+     "kind": "explicit",
+     "value": 18,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "bid_validity_months": {
+     "kind": "explicit",
+     "value": 12,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    },
+    "financial_closure_months": {
+     "kind": "explicit",
+     "value": 6,
+     "pages": [],
+     "validation": "quote_verified",
+     "conditions": [],
+     "conflict_values": []
+    }
+   },
+   "interpretations": [
+    {
+     "id": "price_band_rounding",
+     "question": "How is the upper bound of the successful-bidder range (L1 + x%) rounded to the tariff precision?"
+    },
+    {
+     "id": "partial_award_granularity",
+     "question": "In what steps can a partial (balance) award be made to the last successful bidder?"
+    },
+    {
+     "id": "era_extension_trigger",
+     "question": "Which e-RA auto-extension trigger applies?"
+    },
+    {
+     "id": "requirement:tender_capacity_mw",
+     "question": "Total tendered capacity: which statement applies?"
+    },
+    {
+     "id": "requirement:min_bid_mw",
+     "question": "Minimum bid capacity: which statement applies?"
+    },
+    {
+     "id": "rule_absent:tariff_ceiling",
+     "question": "Tariff ceiling: not stated in the tender. How should the simulation treat it?"
+    },
+    {
+     "id": "rule_absent:capacity_step_mw",
+     "question": "Bid capacity multiple: not stated in the tender. How should the simulation treat it?"
+    }
+   ],
+   "structural": [
+    "unresolved_reference:ebeef1431c",
+    "duplicate_label:I",
+    "duplicate_label:A",
+    "referenced_document:NIT",
+    "referenced_document:PPA",
+    "referenced_document:PSA",
+    "deferred:nit",
+    "deferred:later intimation",
+    "deferred:ppa",
+    "deferred:guidelines",
+    "reference_topic:c47bec52a0"
+   ],
+   "counts": {
+    "conflicting": 3,
+    "explicit": 23,
+    "missing": 6
+   },
+   "status": "analyzed",
+   "readiness_blockers": [
+    "CAPACITY_REQUIRED",
+    "INTERPRETATION_REQUIRED",
+    "MARKET_MISSING",
+    "MODEL_MISSING",
+    "TARGET_REQUIRED",
+    "TENDER_CAPACITY_MISSING"
+   ],
+   "unresolved_rules": null,
+   "citations": {
+    "checked": 26,
+    "valid": 25,
+    "no_reference": [],
+    "excerpt_not_on_page": [
+     [
+      "effective_capacity_factor",
+      55
+     ]
+    ],
+    "value_not_in_excerpt": [],
+    "printed_pages": {
+     "tender_capacity_mw": [
+      [
+       10,
+       "9"
+      ],
+      [
+       68,
+       "67"
+      ]
+     ],
+     "min_bid_mw": [
+      [
+       11,
+       "10"
+      ],
+      [
+       21,
+       "20"
+      ]
+     ],
+     "max_bid_mw": [
+      [
+       11,
+       "10"
+      ]
+     ],
+     "tariff_decimals": [
+      [
+       55,
+       "54"
+      ],
+      [
+       108,
+       "107"
+      ],
+      [
+       55,
+       "54"
+      ]
+     ],
+     "tariff_precision_mode": [
+      [
+       55,
+       "54"
+      ]
+     ],
+     "price_band_pct": [
+      [
+       58,
+       "57"
+      ]
+     ],
+     "effective_capacity_factor": [
+      [
+       55,
+       "54"
+      ],
+      [
+       56,
+       "55"
+      ],
+      [
+       56,
+       "55"
+      ]
+     ],
+     "eliminate_highest_before_auction": [
+      [
+       56,
+       "55"
+      ],
+      [
+       56,
+       "55"
+      ]
+     ],
+     "elimination_skip_if_tied": [
+      [
+       56,
+       "55"
+      ]
+     ],
+     "elimination_capacity_cover": [
+      [
+       56,
+       "55"
+      ]
+     ],
+     "elimination_min_remaining_bidders": [
+      [
+       56,
+       "55"
+      ]
+     ],
+     "tie_break": [
+      [
+       58,
+       "57"
+      ],
+      [
+       58,
+       "57"
+      ],
+      [
+       58,
+       "57"
+      ]
+     ],
+     "min_award_mw": [
+      [
+       59,
+       "58"
+      ]
+     ],
+     "partial_refuse_below_pct": [
+      [
+       59,
+       "58"
+      ]
+     ],
+     "partial_mandatory_acceptance_pct": [
+      [
+       59,
+       "58"
+      ]
+     ],
+     "era_decrement_inr": [
+      [
+       57,
+       "56"
+      ]
+     ],
+     "era_initial_minutes": [
+      [
+       57,
+       "56"
+      ]
+     ],
+     "era_extension_minutes": [
+      [
+       57,
+       "56"
+      ],
+      [
+       123,
+       "122"
+      ]
+     ],
+     "era_extension_trigger": [
+      [
+       57,
+       "56"
+      ],
+      [
+       123,
+       "122"
+      ]
+     ],
+     "success_charge_per_mw": [
+      [
+       32,
+       "31"
+      ]
+     ],
+     "trading_margin_inr_kwh": [
+      [
+       67,
+       "66"
+      ]
+     ],
+     "rfs_document_fee": [
+      [
+       3,
+       "2"
+      ]
+     ],
+     "ppa_term_years": [
+      [
+       6,
+       "5"
+      ],
+      [
+       34,
+       "33"
+      ]
+     ],
+     "scsd_months": [
+      [
+       22,
+       "21"
+      ]
+     ],
+     "bid_validity_months": [
+      [
+       45,
+       "44"
+      ],
+      [
+       71,
+       "70"
+      ],
+      [
+       107,
+       "106"
+      ]
+     ],
+     "financial_closure_months": [
+      [
+       36,
+       "35"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

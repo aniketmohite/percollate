@@ -1,0 +1,4476 @@
+{
+ "label": "postfix",
+ "started_at": "2026-11-30T16:13:30",
+ "datasets": {
+  "M1_public_tidy": {
+   "blocking": null,
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "a053bde4adc7415488e73ed83560fdce",
+    "results_keys": [
+     "counts",
+     "decisions_applied",
+     "proposals",
+     "quality",
+     "readme_excerpt",
+     "synthetic_declared",
+     "tables",
+     "timings_ms"
+    ]
+   },
+   "status": "analyzed",
+   "counts": {
+    "auctions": 0,
+    "bids": 13
+   },
+   "tables": [
+    {
+     "sheet": "Results",
+     "header_row": 1,
+     "level": "bid",
+     "rows": 13,
+     "mapping": {
+      "auction_id": {
+       "column": 0,
+       "header": "Auction",
+       "unit": null,
+       "pattern_rank": 2,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "auction_date": {
+       "column": 1,
+       "header": "e-RA date",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "bidder": {
+       "column": 2,
+       "header": "Bidder",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "quoted_capacity_mw": {
+       "column": 3,
+       "header": "Bid capacity (MW)",
+       "unit": "MW",
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "final_tariff": {
+       "column": 4,
+       "header": "Final tariff (INR/kWh)",
+       "unit": "INR/kWh",
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "capacity_awarded_mw": {
+       "column": 5,
+       "header": "Allotted capacity (MW)",
+       "unit": "MW",
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      }
+     }
+    }
+   ],
+   "proposals": [],
+   "quality": [
+    {
+     "check": "winners_only",
+     "kind": "structural",
+     "count": 3,
+     "message": "Every bid row is a winning bid: losing bids are not in the data, so competition cannot be replayed (losers are never inferred)."
+    },
+    {
+     "check": "no_rule_information",
+     "kind": "info",
+     "message": "The dataset does not record the auction rules used (eligible capacity, price band, tie-breaks). Historical rules are not assumed to match the current tender."
+    }
+   ],
+   "comparables": {
+    "n": 0,
+    "criteria": [
+     "same technology as the tender (unknown)",
+     "capacity in plain MW",
+     "tariffs in INR/kWh (unit conversions decided by you)",
+     "bid rows with tariff and capacity"
+    ],
+    "notes": [
+     "The tender technology is unknown (analyse the tender or choose categories): no auction is selected automatically."
+    ],
+    "excluded": null
+   },
+   "comparables_error": null,
+   "summary": {
+    "auctions": 3,
+    "bids": 13,
+    "categories": {
+     "unknown": 3
+    },
+    "agencies": {},
+    "auctions_by_year": {},
+    "capacity_offered_mw": {
+     "n": 0
+    },
+    "winning_final_tariffs": {
+     "n": 13,
+     "min": 2.5,
+     "median": 3.05,
+     "max": 4.99
+    },
+    "losing_final_tariffs": {
+     "n": 0
+    },
+    "quoted_mw_total": 2506.0,
+    "awarded_mw_total": 2206.0,
+    "bidder_participation": [
+     {
+      "bidder": "ReNew Solar Power Private Limited",
+      "auctions": 2
+     },
+     {
+      "bidder": "ACME Solar Holdings Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Adani Renewable Energy Holding Twelve Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Vena Energy Aura Private Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Hero Solar Energy Private Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "JSW Neo Energy Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Hexa Climate Solutions Private Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Serentica Renewables India 11 Private Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Rays Power Infra Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Sael Industries Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Refex Green Power Limited",
+      "auctions": 1
+     },
+     {
+      "bidder": "Illuminate Hybren Private Limited",
+      "auctions": 1
+     }
+    ],
+    "note": "Tariffs awaiting a unit decision are left out of the tariff distributions; bidder names are display-normalised (groups only if you merged them)."
+   },
+   "bid_records": [
+    {
+     "auction_id": [
+      "SECI-ISTS-XVIII",
+      "SECI-ISTS-XVIII",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-12-24",
+      "2024-12-24",
+      null,
+      null
+     ],
+     "bidder": [
+      "ReNew Solar Power Private Limited",
+      "ReNew Solar Power Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      250,
+      250.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.04,
+      3.04,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      250,
+      250.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-ISTS-XVIII",
+      "SECI-ISTS-XVIII",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-12-24",
+      "2024-12-24",
+      null,
+      null
+     ],
+     "bidder": [
+      "ACME Solar Holdings Limited",
+      "ACME Solar Holdings Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      300,
+      300.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.05,
+      3.05,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      300,
+      300.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-ISTS-XVIII",
+      "SECI-ISTS-XVIII",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-12-24",
+      "2024-12-24",
+      null,
+      null
+     ],
+     "bidder": [
+      "Adani Renewable Energy Holding Twelve Limited",
+      "Adani Renewable Energy Holding Twelve Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      200,
+      200.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.1,
+      3.1,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-FDRE-IV",
+      "SECI-FDRE-IV",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-07-25",
+      "2024-07-25",
+      null,
+      null
+     ],
+     "bidder": [
+      "Vena Energy Aura Private Limited",
+      "Vena Energy Aura Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      4.98,
+      4.98,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-FDRE-IV",
+      "SECI-FDRE-IV",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-07-25",
+      "2024-07-25",
+      null,
+      null
+     ],
+     "bidder": [
+      "Hero Solar Energy Private Limited",
+      "Hero Solar Energy Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      4.98,
+      4.98,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-FDRE-IV",
+      "SECI-FDRE-IV",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-07-25",
+      "2024-07-25",
+      null,
+      null
+     ],
+     "bidder": [
+      "JSW Neo Energy Limited",
+      "JSW Neo Energy Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      230,
+      230.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      4.98,
+      4.98,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      230,
+      230.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-FDRE-IV",
+      "SECI-FDRE-IV",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-07-25",
+      "2024-07-25",
+      null,
+      null
+     ],
+     "bidder": [
+      "Hexa Climate Solutions Private Limited",
+      "Hexa Climate Solutions Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      4.99,
+      4.99,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "SECI-FDRE-IV",
+      "SECI-FDRE-IV",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-07-25",
+      "2024-07-25",
+      null,
+      null
+     ],
+     "bidder": [
+      "Serentica Renewables India 11 Private Limited",
+      "Serentica Renewables India 11 Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      250,
+      250.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      4.99,
+      4.99,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "NTPC-SOLAR-01",
+      "NTPC-SOLAR-01",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-10-17",
+      "2024-10-17",
+      null,
+      null
+     ],
+     "bidder": [
+      "Rays Power Infra Limited",
+      "Rays Power Infra Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.5,
+      2.5,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "NTPC-SOLAR-01",
+      "NTPC-SOLAR-01",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-10-17",
+      "2024-10-17",
+      null,
+      null
+     ],
+     "bidder": [
+      "Sael Industries Limited",
+      "Sael Industries Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      300,
+      300.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.5,
+      2.5,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      300,
+      300.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "NTPC-SOLAR-01",
+      "NTPC-SOLAR-01",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-10-17",
+      "2024-10-17",
+      null,
+      null
+     ],
+     "bidder": [
+      "Refex Green Power Limited",
+      "Refex Green Power Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.5,
+      2.5,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "NTPC-SOLAR-01",
+      "NTPC-SOLAR-01",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-10-17",
+      "2024-10-17",
+      null,
+      null
+     ],
+     "bidder": [
+      "ReNew Solar Power Private Limited",
+      "ReNew Solar Power Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      300,
+      300.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.51,
+      2.51,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      300,
+      300.0,
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "NTPC-SOLAR-01",
+      "NTPC-SOLAR-01",
+      null,
+      null
+     ],
+     "auction_date": [
+      "2024-10-17",
+      "2024-10-17",
+      null,
+      null
+     ],
+     "bidder": [
+      "Illuminate Hybren Private Limited",
+      "Illuminate Hybren Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      176,
+      176.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.51,
+      2.51,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      176,
+      176.0,
+      null,
+      null
+     ],
+     "flags": []
+    }
+   ],
+   "stacks": {
+    "NTPC-SOLAR-01": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 10
+       },
+       "auction_id": {
+        "original": "NTPC-SOLAR-01",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "NTPC-SOLAR-01"
+       },
+       "auction_date": {
+        "original": "2024-10-17",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-10-17",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Rays Power Infra Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Rays Power Infra Limited",
+        "display": "Rays Power Infra Limited",
+        "key": "rays power infra"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 2.5,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.5
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 11
+       },
+       "auction_id": {
+        "original": "NTPC-SOLAR-01",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "NTPC-SOLAR-01"
+       },
+       "auction_date": {
+        "original": "2024-10-17",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-10-17",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Sael Industries Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Sael Industries Limited",
+        "display": "Sael Industries Limited",
+        "key": "sael industries"
+       },
+       "quoted_capacity_mw": {
+        "original": 300,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 300.0
+       },
+       "final_tariff": {
+        "original": 2.5,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.5
+       },
+       "capacity_awarded_mw": {
+        "original": 300,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 300.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 12
+       },
+       "auction_id": {
+        "original": "NTPC-SOLAR-01",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "NTPC-SOLAR-01"
+       },
+       "auction_date": {
+        "original": "2024-10-17",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-10-17",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Refex Green Power Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Refex Green Power Limited",
+        "display": "Refex Green Power Limited",
+        "key": "refex green power"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 2.5,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.5
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 13
+       },
+       "auction_id": {
+        "original": "NTPC-SOLAR-01",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "NTPC-SOLAR-01"
+       },
+       "auction_date": {
+        "original": "2024-10-17",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-10-17",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "ReNew Solar Power Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "ReNew Solar Power Private Limited",
+        "display": "ReNew Solar Power Private Limited",
+        "key": "renew solar power"
+       },
+       "quoted_capacity_mw": {
+        "original": 300,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 300.0
+       },
+       "final_tariff": {
+        "original": 2.51,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.51
+       },
+       "capacity_awarded_mw": {
+        "original": 300,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 300.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 14
+       },
+       "auction_id": {
+        "original": "NTPC-SOLAR-01",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "NTPC-SOLAR-01"
+       },
+       "auction_date": {
+        "original": "2024-10-17",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-10-17",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Illuminate Hybren Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Illuminate Hybren Private Limited",
+        "display": "Illuminate Hybren Private Limited",
+        "key": "illuminate hybren"
+       },
+       "quoted_capacity_mw": {
+        "original": 176,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 176.0
+       },
+       "final_tariff": {
+        "original": 2.51,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.51
+       },
+       "capacity_awarded_mw": {
+        "original": 176,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 176.0
+       }
+      }
+     ]
+    },
+    "SECI-FDRE-IV": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 5
+       },
+       "auction_id": {
+        "original": "SECI-FDRE-IV",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-FDRE-IV"
+       },
+       "auction_date": {
+        "original": "2024-07-25",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-07-25",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Vena Energy Aura Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Vena Energy Aura Private Limited",
+        "display": "Vena Energy Aura Private Limited",
+        "key": "vena energy aura"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 4.98,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 4.98
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 6
+       },
+       "auction_id": {
+        "original": "SECI-FDRE-IV",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-FDRE-IV"
+       },
+       "auction_date": {
+        "original": "2024-07-25",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-07-25",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Hero Solar Energy Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Hero Solar Energy Private Limited",
+        "display": "Hero Solar Energy Private Limited",
+        "key": "hero solar energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 4.98,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 4.98
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 7
+       },
+       "auction_id": {
+        "original": "SECI-FDRE-IV",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-FDRE-IV"
+       },
+       "auction_date": {
+        "original": "2024-07-25",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-07-25",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "JSW Neo Energy Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "JSW Neo Energy Limited",
+        "display": "JSW Neo Energy Limited",
+        "key": "jsw neo energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 230,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 230.0
+       },
+       "final_tariff": {
+        "original": 4.98,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 4.98
+       },
+       "capacity_awarded_mw": {
+        "original": 230,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 230.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 8
+       },
+       "auction_id": {
+        "original": "SECI-FDRE-IV",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-FDRE-IV"
+       },
+       "auction_date": {
+        "original": "2024-07-25",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-07-25",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Hexa Climate Solutions Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Hexa Climate Solutions Private Limited",
+        "display": "Hexa Climate Solutions Private Limited",
+        "key": "hexa climate solutions"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 4.99,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 4.99
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 9
+       },
+       "auction_id": {
+        "original": "SECI-FDRE-IV",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-FDRE-IV"
+       },
+       "auction_date": {
+        "original": "2024-07-25",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-07-25",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Serentica Renewables India 11 Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Serentica Renewables India 11 Private Limited",
+        "display": "Serentica Renewables India 11 Private Limited",
+        "key": "serentica renewables 11"
+       },
+       "quoted_capacity_mw": {
+        "original": 250,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 250.0
+       },
+       "final_tariff": {
+        "original": 4.99,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 4.99
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       }
+      }
+     ]
+    },
+    "SECI-ISTS-XVIII": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 2
+       },
+       "auction_id": {
+        "original": "SECI-ISTS-XVIII",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-ISTS-XVIII"
+       },
+       "auction_date": {
+        "original": "2024-12-24",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-12-24",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "ReNew Solar Power Private Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "ReNew Solar Power Private Limited",
+        "display": "ReNew Solar Power Private Limited",
+        "key": "renew solar power"
+       },
+       "quoted_capacity_mw": {
+        "original": 250,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 250.0
+       },
+       "final_tariff": {
+        "original": 3.04,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.04
+       },
+       "capacity_awarded_mw": {
+        "original": 250,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 250.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 3
+       },
+       "auction_id": {
+        "original": "SECI-ISTS-XVIII",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-ISTS-XVIII"
+       },
+       "auction_date": {
+        "original": "2024-12-24",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-12-24",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "ACME Solar Holdings Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "ACME Solar Holdings Limited",
+        "display": "ACME Solar Holdings Limited",
+        "key": "acme solar holdings"
+       },
+       "quoted_capacity_mw": {
+        "original": 300,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 300.0
+       },
+       "final_tariff": {
+        "original": 3.05,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.05
+       },
+       "capacity_awarded_mw": {
+        "original": 300,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 300.0
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "8e06d0bd-b936-4a8d-afe7-d58c9a1196ff",
+        "ref_type": "table_row",
+        "sheet": "Results",
+        "row_index": 4
+       },
+       "auction_id": {
+        "original": "SECI-ISTS-XVIII",
+        "column": "Auction",
+        "unit_header": null,
+        "value": "SECI-ISTS-XVIII"
+       },
+       "auction_date": {
+        "original": "2024-12-24",
+        "column": "e-RA date",
+        "unit_header": null,
+        "value": "2024-12-24",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "bidder": {
+        "original": "Adani Renewable Energy Holding Twelve Limited",
+        "column": "Bidder",
+        "unit_header": null,
+        "value": "Adani Renewable Energy Holding Twelve Limited",
+        "display": "Adani Renewable Energy Holding Twelve Limited",
+        "key": "adani renewable energy holding twelve"
+       },
+       "quoted_capacity_mw": {
+        "original": 200,
+        "column": "Bid capacity (MW)",
+        "unit_header": "MW",
+        "value": 200.0
+       },
+       "final_tariff": {
+        "original": 3.1,
+        "column": "Final tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.1
+       },
+       "capacity_awarded_mw": {
+        "original": 50,
+        "column": "Allotted capacity (MW)",
+        "unit_header": "MW",
+        "value": 50.0
+       }
+      }
+     ]
+    }
+   }
+  },
+  "M1_public_cerc_layout": {
+   "blocking": [
+    {
+     "code": "NO_AUCTION_ID",
+     "message": "Bid rows were found but no column identifies the auction each bid belongs to (for example \"Tender ID\", \"Auction ref\", \"RfS No.\"). Replay needs bids grouped by auction; add such a column. Sheet \"SECI-ISTS-XVIII\" (header row 3, 4 data row(s)): recognised bidder, capacity_awarded_mw, final_tariff, quoted_capacity_mw; not recognised: auction identifier; unrecognised headers: S. No.. Sheet \"SECI-FDRE-IV\" (header row 3, 6 data row(s)): recognised bidder, capacity_awarded_mw, final_tariff, quoted_capacity_mw; not recognised: auction identifier; unrecognised headers: S. No.. Sheet \"NTPC-SOLAR-01\" (header row 3, 6 data row(s)): recognised bidder, capacity_awarded_mw, final_tariff, quoted_capacity_mw; not recognised: auction identifier; unrecognised headers: S. No.."
+    }
+   ],
+   "run": {
+    "status": "blocked",
+    "error": null,
+    "id": "ec304b3b2cce457ebbc4acd85a430cb4",
+    "results_keys": [
+     "blocking_issues"
+    ]
+   },
+   "status": "not_analyzed",
+   "counts": null,
+   "tables": [],
+   "proposals": [],
+   "quality": [],
+   "comparables": null,
+   "comparables_error": null,
+   "summary": null,
+   "bid_records": [],
+   "stacks": {}
+  },
+  "M2_grouped_mwh_kw": {
+   "blocking": [
+    {
+     "code": "NO_AUCTION_ID",
+     "message": "Bid rows were found but no column identifies the auction each bid belongs to (for example \"Tender ID\", \"Auction ref\", \"RfS No.\"). Replay needs bids grouped by auction; add such a column. Sheet \"Discovered rates\" (header row 1, 11 data row(s)): recognised bidder, final_tariff, quoted_capacity_mw, successful; not recognised: auction identifier."
+    }
+   ],
+   "run": {
+    "status": "blocked",
+    "error": null,
+    "id": "e34ce717f0f04adca6c97e91eefcfa27",
+    "results_keys": [
+     "blocking_issues"
+    ]
+   },
+   "status": "not_analyzed",
+   "counts": null,
+   "tables": [],
+   "proposals": [],
+   "quality": [],
+   "comparables": null,
+   "comparables_error": null,
+   "summary": null,
+   "bid_records": [],
+   "stacks": {}
+  },
+  "M2_flat_mwh_kw": {
+   "blocking": null,
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "92d24b4eae994f96844c516c828a8201",
+    "results_keys": [
+     "counts",
+     "decisions_applied",
+     "proposals",
+     "quality",
+     "readme_excerpt",
+     "synthetic_declared",
+     "tables",
+     "timings_ms"
+    ]
+   },
+   "status": "analyzed",
+   "counts": {
+    "auctions": 0,
+    "bids": 9
+   },
+   "tables": [
+    {
+     "sheet": "Bids",
+     "header_row": 1,
+     "level": "bid",
+     "rows": 9,
+     "mapping": {
+      "auction_id": {
+       "column": 0,
+       "header": "Auction ref",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "bidder": {
+       "column": 2,
+       "header": "Developer",
+       "unit": null,
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "quoted_capacity_mw": {
+       "column": 3,
+       "header": "Quantum (kW)",
+       "unit": "kW",
+       "pattern_rank": 2,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "final_tariff": {
+       "column": 4,
+       "header": "Discovered rate (Rs/MWh)",
+       "unit": "Rs/MWh",
+       "pattern_rank": 3,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "successful": {
+       "column": 5,
+       "header": "Result",
+       "unit": null,
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      }
+     }
+    }
+   ],
+   "proposals": [
+    {
+     "id": "capacity_unit:Bids:quoted_capacity_mw",
+     "description": "Column \"Quantum (kW)\" is in kW. Proposed: convert to MW (\u00d70.001).",
+     "decision": null
+    },
+    {
+     "id": "mwh_column:Bids:final_tariff",
+     "description": "Column \"Discovered rate (Rs/MWh)\" is per MWh. Proposed: divide by 1000 to obtain INR/kWh.",
+     "decision": null
+    }
+   ],
+   "quality": [
+    {
+     "check": "implausible_tariff_unconfirmed",
+     "kind": "suspected",
+     "count": 9,
+     "message": "9 tariff value(s) are implausible in INR/kWh until the proposed unit conversion is decided; their auctions are excluded from comparables meanwhile."
+    },
+    {
+     "check": "no_rule_information",
+     "kind": "info",
+     "message": "The dataset does not record the auction rules used (eligible capacity, price band, tie-breaks). Historical rules are not assumed to match the current tender."
+    }
+   ],
+   "comparables": {
+    "n": 0,
+    "criteria": [
+     "same technology as the tender (unknown)",
+     "capacity in plain MW",
+     "tariffs in INR/kWh (unit conversions decided by you)",
+     "bid rows with tariff and capacity"
+    ],
+    "notes": [
+     "The tender technology is unknown (analyse the tender or choose categories): no auction is selected automatically."
+    ],
+    "excluded": null
+   },
+   "comparables_error": null,
+   "summary": {
+    "auctions": 2,
+    "bids": 9,
+    "categories": {
+     "unknown": 2
+    },
+    "agencies": {},
+    "auctions_by_year": {},
+    "capacity_offered_mw": {
+     "n": 0
+    },
+    "winning_final_tariffs": {
+     "n": 0
+    },
+    "losing_final_tariffs": {
+     "n": 0
+    },
+    "quoted_mw_total": 725000.0,
+    "awarded_mw_total": 0.0,
+    "bidder_participation": [
+     {
+      "bidder": "Aster Wind",
+      "auctions": 2
+     },
+     {
+      "bidder": "Birch Energy",
+      "auctions": 2
+     },
+     {
+      "bidder": "Cobalt RE",
+      "auctions": 1
+     },
+     {
+      "bidder": "Delta Green",
+      "auctions": 1
+     },
+     {
+      "bidder": "Eagle Solar",
+      "auctions": 1
+     },
+     {
+      "bidder": "Fern Power",
+      "auctions": 1
+     },
+     {
+      "bidder": "Gale Renewables",
+      "auctions": 1
+     }
+    ],
+    "note": "Tariffs awaiting a unit decision are left out of the tariff distributions; bidder names are display-normalised (groups only if you merged them)."
+   },
+   "bid_records": [
+    {
+     "auction_id": [
+      "GUVNL-W-2025-04",
+      "GUVNL-W-2025-04",
+      null,
+      null
+     ],
+     "bidder": [
+      "Aster Wind",
+      "Aster Wind",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      50000,
+      50000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      3245,
+      3245.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Won",
+      true,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "GUVNL-W-2025-04",
+      "GUVNL-W-2025-04",
+      null,
+      null
+     ],
+     "bidder": [
+      "Birch Energy",
+      "Birch Energy",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100000,
+      100000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      3268,
+      3268.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Won",
+      true,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "GUVNL-W-2025-04",
+      "GUVNL-W-2025-04",
+      null,
+      null
+     ],
+     "bidder": [
+      "Cobalt RE",
+      "Cobalt RE",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      75000,
+      75000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      3301,
+      3301.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Partially won",
+      null,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "GUVNL-W-2025-04",
+      "GUVNL-W-2025-04",
+      null,
+      null
+     ],
+     "bidder": [
+      "Delta Green",
+      "Delta Green",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      50000,
+      50000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      3390,
+      3390.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Lost",
+      false,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "MSEDCL-S-2025-09",
+      "MSEDCL-S-2025-09",
+      null,
+      null
+     ],
+     "bidder": [
+      "Aster Wind",
+      "Aster Wind",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100000,
+      100000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      2610,
+      2610.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Won",
+      true,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "MSEDCL-S-2025-09",
+      "MSEDCL-S-2025-09",
+      null,
+      null
+     ],
+     "bidder": [
+      "Eagle Solar",
+      "Eagle Solar",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      150000,
+      150000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      2625,
+      2625.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Won",
+      true,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "MSEDCL-S-2025-09",
+      "MSEDCL-S-2025-09",
+      null,
+      null
+     ],
+     "bidder": [
+      "Fern Power",
+      "Fern Power",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      50000,
+      50000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      2690,
+      2690.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Lost",
+      false,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "MSEDCL-S-2025-09",
+      "MSEDCL-S-2025-09",
+      null,
+      null
+     ],
+     "bidder": [
+      "Gale Renewables",
+      "Gale Renewables",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100000,
+      100000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      2701,
+      2701.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Lost",
+      false,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    },
+    {
+     "auction_id": [
+      "MSEDCL-S-2025-09",
+      "MSEDCL-S-2025-09",
+      null,
+      null
+     ],
+     "bidder": [
+      "Birch Energy",
+      "Birch Energy",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      50000,
+      50000.0,
+      null,
+      "capacity_unit:Bids:quoted_capacity_mw"
+     ],
+     "final_tariff": [
+      2744,
+      2744.0,
+      null,
+      "mwh_column:Bids:final_tariff"
+     ],
+     "successful": [
+      "Lost",
+      false,
+      null,
+      null
+     ],
+     "flags": [
+      "quoted_capacity_mw",
+      "final_tariff"
+     ]
+    }
+   ],
+   "stacks": {
+    "GUVNL-W-2025-04": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 2
+       },
+       "auction_id": {
+        "original": "GUVNL-W-2025-04",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "GUVNL-W-2025-04"
+       },
+       "bidder": {
+        "original": "Aster Wind",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Aster Wind",
+        "display": "Aster Wind",
+        "key": "aster wind"
+       },
+       "quoted_capacity_mw": {
+        "original": 50000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 50000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 3245,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 3245.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Won",
+        "column": "Result",
+        "unit_header": null,
+        "value": true
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 3
+       },
+       "auction_id": {
+        "original": "GUVNL-W-2025-04",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "GUVNL-W-2025-04"
+       },
+       "bidder": {
+        "original": "Birch Energy",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Birch Energy",
+        "display": "Birch Energy",
+        "key": "birch energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 100000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 100000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 3268,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 3268.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Won",
+        "column": "Result",
+        "unit_header": null,
+        "value": true
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 4
+       },
+       "auction_id": {
+        "original": "GUVNL-W-2025-04",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "GUVNL-W-2025-04"
+       },
+       "bidder": {
+        "original": "Cobalt RE",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Cobalt RE",
+        "display": "Cobalt RE",
+        "key": "cobalt re"
+       },
+       "quoted_capacity_mw": {
+        "original": 75000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 75000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 3301,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 3301.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Partially won",
+        "column": "Result",
+        "unit_header": null,
+        "value": null
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 5
+       },
+       "auction_id": {
+        "original": "GUVNL-W-2025-04",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "GUVNL-W-2025-04"
+       },
+       "bidder": {
+        "original": "Delta Green",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Delta Green",
+        "display": "Delta Green",
+        "key": "delta green"
+       },
+       "quoted_capacity_mw": {
+        "original": 50000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 50000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 3390,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 3390.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Lost",
+        "column": "Result",
+        "unit_header": null,
+        "value": false
+       }
+      }
+     ]
+    },
+    "MSEDCL-S-2025-09": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 6
+       },
+       "auction_id": {
+        "original": "MSEDCL-S-2025-09",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "MSEDCL-S-2025-09"
+       },
+       "bidder": {
+        "original": "Aster Wind",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Aster Wind",
+        "display": "Aster Wind",
+        "key": "aster wind"
+       },
+       "quoted_capacity_mw": {
+        "original": 100000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 100000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 2610,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 2610.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Won",
+        "column": "Result",
+        "unit_header": null,
+        "value": true
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 7
+       },
+       "auction_id": {
+        "original": "MSEDCL-S-2025-09",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "MSEDCL-S-2025-09"
+       },
+       "bidder": {
+        "original": "Eagle Solar",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Eagle Solar",
+        "display": "Eagle Solar",
+        "key": "eagle solar"
+       },
+       "quoted_capacity_mw": {
+        "original": 150000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 150000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 2625,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 2625.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Won",
+        "column": "Result",
+        "unit_header": null,
+        "value": true
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 8
+       },
+       "auction_id": {
+        "original": "MSEDCL-S-2025-09",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "MSEDCL-S-2025-09"
+       },
+       "bidder": {
+        "original": "Fern Power",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Fern Power",
+        "display": "Fern Power",
+        "key": "fern power"
+       },
+       "quoted_capacity_mw": {
+        "original": 50000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 50000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 2690,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 2690.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Lost",
+        "column": "Result",
+        "unit_header": null,
+        "value": false
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 9
+       },
+       "auction_id": {
+        "original": "MSEDCL-S-2025-09",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "MSEDCL-S-2025-09"
+       },
+       "bidder": {
+        "original": "Gale Renewables",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Gale Renewables",
+        "display": "Gale Renewables",
+        "key": "gale renewables"
+       },
+       "quoted_capacity_mw": {
+        "original": 100000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 100000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 2701,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 2701.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Lost",
+        "column": "Result",
+        "unit_header": null,
+        "value": false
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "ab996d14-803d-4d7f-97ec-0c36f08bf3b1",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 10
+       },
+       "auction_id": {
+        "original": "MSEDCL-S-2025-09",
+        "column": "Auction ref",
+        "unit_header": null,
+        "value": "MSEDCL-S-2025-09"
+       },
+       "bidder": {
+        "original": "Birch Energy",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Birch Energy",
+        "display": "Birch Energy",
+        "key": "birch energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 50000,
+        "column": "Quantum (kW)",
+        "unit_header": "kW",
+        "value": 50000.0,
+        "pending": "capacity_unit:Bids:quoted_capacity_mw"
+       },
+       "final_tariff": {
+        "original": 2744,
+        "column": "Discovered rate (Rs/MWh)",
+        "unit_header": "Rs/MWh",
+        "value": 2744.0,
+        "pending": "mwh_column:Bids:final_tariff",
+        "implausible": true
+       },
+       "successful": {
+        "original": "Lost",
+        "column": "Result",
+        "unit_header": null,
+        "value": false
+       }
+      }
+     ]
+    }
+   }
+  },
+  "M3_quality_csv": {
+   "blocking": null,
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "b0646b02324646fd833c8906c556834c",
+    "results_keys": [
+     "counts",
+     "decisions_applied",
+     "proposals",
+     "quality",
+     "readme_excerpt",
+     "synthetic_declared",
+     "tables",
+     "timings_ms"
+    ]
+   },
+   "status": "analyzed",
+   "counts": {
+    "auctions": 0,
+    "bids": 11
+   },
+   "tables": [
+    {
+     "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+     "header_row": 1,
+     "level": "bid",
+     "rows": 11,
+     "mapping": {
+      "auction_id": {
+       "column": 0,
+       "header": "Auction Ref",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "bidder": {
+       "column": 1,
+       "header": "Developer",
+       "unit": null,
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "quoted_capacity_mw": {
+       "column": 2,
+       "header": "Bid Capacity (MW)",
+       "unit": "MW",
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "final_tariff": {
+       "column": 3,
+       "header": "Discovered Tariff (INR/kWh)",
+       "unit": "INR/kWh",
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "capacity_awarded_mw": {
+       "column": 4,
+       "header": "Allocated MW",
+       "unit": null,
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "auction_date": {
+       "column": 5,
+       "header": "Auction Date",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "category": {
+       "column": 6,
+       "header": "Technology",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      }
+     }
+    }
+   ],
+   "proposals": [
+    {
+     "id": "drop_duplicate:1fbf02bf2d54420f8e123d712fe53e7e:5",
+     "description": "Row 5 of 1fbf02bf2d54420f8e123d712fe53e7e repeats row 4 exactly (Q-01, Tara Energy). Proposed: count it once.",
+     "decision": null
+    },
+    {
+     "id": "name_variants:ravi solar",
+     "description": "3 spellings of the same name: Ravi Solar Ltd. / Ravi Solar Private Limited / Ravi Solar Pvt Ltd (display only; bids are not merged).",
+     "decision": null
+    }
+   ],
+   "quality": [
+    {
+     "check": "duplicate_rows",
+     "kind": "structural",
+     "count": 1,
+     "message": "1 exact duplicate bid row(s)."
+    },
+    {
+     "check": "missing_final_tariff",
+     "kind": "structural",
+     "count": 1,
+     "message": "1 bid(s) have no final tariff."
+    },
+    {
+     "check": "negative_values",
+     "kind": "structural",
+     "count": 1,
+     "message": "1 negative value(s)."
+    },
+    {
+     "check": "zero_quoted_capacity",
+     "kind": "structural",
+     "count": 1,
+     "message": "1 bid(s) quote zero capacity (not a valid bid)."
+    },
+    {
+     "check": "possible_duplicate",
+     "kind": "suspected",
+     "count": 3,
+     "message": "3 bidder(s) appear more than once in the same auction with different values (possible duplicate or several bids by one group)."
+    },
+    {
+     "check": "unusual_value",
+     "kind": "suspected",
+     "count": 2,
+     "message": "2 final tariff(s) are far from the rest of the data (robust z > 6). Kept as recorded; review them."
+    },
+    {
+     "check": "no_rule_information",
+     "kind": "info",
+     "message": "The dataset does not record the auction rules used (eligible capacity, price band, tie-breaks). Historical rules are not assumed to match the current tender."
+    },
+    {
+     "check": "mixed_date_formats",
+     "kind": "info",
+     "message": "auction date uses 3 formats: iso (4), dd/mm/yyyy (4), Mon dd yyyy (3). All were parsed; text dates are listed below."
+    }
+   ],
+   "comparables": {
+    "n": 0,
+    "criteria": [
+     "same technology as the tender (unknown)",
+     "capacity in plain MW",
+     "tariffs in INR/kWh (unit conversions decided by you)",
+     "bid rows with tariff and capacity"
+    ],
+    "notes": [
+     "The tender technology is unknown (analyse the tender or choose categories): no auction is selected automatically."
+    ],
+    "excluded": null
+   },
+   "comparables_error": null,
+   "summary": {
+    "auctions": 3,
+    "bids": 11,
+    "categories": {
+     "Solar": 2,
+     "Wind": 1
+    },
+    "agencies": {},
+    "auctions_by_year": {},
+    "capacity_offered_mw": {
+     "n": 0
+    },
+    "winning_final_tariffs": {
+     "n": 6,
+     "min": 2.6,
+     "median": 2.88,
+     "max": 3.150001
+    },
+    "losing_final_tariffs": {
+     "n": 4,
+     "min": 2.58,
+     "median": 2.625,
+     "max": 2.66
+    },
+    "quoted_mw_total": 1020.0,
+    "awarded_mw_total": 550.0,
+    "bidder_participation": [
+     {
+      "bidder": "Ravi Solar Ltd.",
+      "auctions": 2
+     },
+     {
+      "bidder": "Vayu Wind",
+      "auctions": 2
+     },
+     {
+      "bidder": "Tara Energy",
+      "auctions": 1
+     },
+     {
+      "bidder": "Uday Power",
+      "auctions": 1
+     },
+     {
+      "bidder": "Wira Green",
+      "auctions": 1
+     }
+    ],
+    "note": "Tariffs awaiting a unit decision are left out of the tariff distributions; bidder names are display-normalised (groups only if you merged them)."
+   },
+   "bid_records": [
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Ravi Solar Pvt Ltd",
+      "Ravi Solar Pvt Ltd",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.61,
+      2.61,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Ravi Solar Private Limited",
+      "Ravi Solar Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.64,
+      2.64,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Tara Energy",
+      "Tara Energy",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      150,
+      150.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.66,
+      2.66,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Tara Energy",
+      "Tara Energy",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      150,
+      150.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.66,
+      2.66,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": [
+      "duplicate_pending"
+     ]
+    },
+    {
+     "auction_id": [
+      "Q-02",
+      "Q-02",
+      null,
+      null
+     ],
+     "bidder": [
+      "Ravi Solar Ltd.",
+      "Ravi Solar Ltd.",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      -50,
+      -50.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.58,
+      2.58,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "14/07/2025",
+      "2025-07-14",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-02",
+      "Q-02",
+      null,
+      null
+     ],
+     "bidder": [
+      "Uday Power",
+      "Uday Power",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.59,
+      2.59,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "14/07/2025",
+      "2025-07-14",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-02",
+      "Q-02",
+      null,
+      null
+     ],
+     "bidder": [
+      "Vayu Wind",
+      "Vayu Wind",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      120,
+      120.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "14/07/2025",
+      "2025-07-14",
+      null,
+      null
+     ],
+     "category": [
+      "Wind",
+      "Wind",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-02",
+      "Q-02",
+      null,
+      null
+     ],
+     "bidder": [
+      "Uday Power",
+      "Uday Power",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.6,
+      2.6,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "14/07/2025",
+      "2025-07-14",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-03",
+      "Q-03",
+      null,
+      null
+     ],
+     "bidder": [
+      "Vayu Wind",
+      "Vayu Wind",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      200,
+      200.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.12,
+      3.12,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      200,
+      200.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "Sep 2, 2025",
+      "2025-09-02",
+      null,
+      null
+     ],
+     "category": [
+      "Wind",
+      "Wind",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-03",
+      "Q-03",
+      null,
+      null
+     ],
+     "bidder": [
+      "Wira Green",
+      "Wira Green",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.15,
+      3.15,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "Sep 2, 2025",
+      "2025-09-02",
+      null,
+      null
+     ],
+     "category": [
+      "Wind",
+      "Wind",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-03",
+      "Q-03",
+      null,
+      null
+     ],
+     "bidder": [
+      "Wira Green",
+      "Wira Green",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.150001,
+      3.150001,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "Sep 2, 2025",
+      "2025-09-02",
+      null,
+      null
+     ],
+     "category": [
+      "Wind",
+      "Wind",
+      null,
+      null
+     ],
+     "flags": []
+    }
+   ],
+   "stacks": {
+    "Q-02": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 6
+       },
+       "auction_id": {
+        "original": "Q-02",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-02"
+       },
+       "bidder": {
+        "original": "Ravi Solar Ltd.",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Ravi Solar Ltd.",
+        "display": "Ravi Solar Ltd.",
+        "key": "ravi solar"
+       },
+       "quoted_capacity_mw": {
+        "original": -50,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": -50.0
+       },
+       "final_tariff": {
+        "original": 2.58,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.58
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "14/07/2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-07-14",
+        "format": "dd/mm/yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 7
+       },
+       "auction_id": {
+        "original": "Q-02",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-02"
+       },
+       "bidder": {
+        "original": "Uday Power",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Uday Power",
+        "display": "Uday Power",
+        "key": "uday power"
+       },
+       "quoted_capacity_mw": {
+        "original": 0,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 0.0
+       },
+       "final_tariff": {
+        "original": 2.59,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.59
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "14/07/2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-07-14",
+        "format": "dd/mm/yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 8
+       },
+       "auction_id": {
+        "original": "Q-02",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-02"
+       },
+       "bidder": {
+        "original": "Vayu Wind",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Vayu Wind",
+        "display": "Vayu Wind",
+        "key": "vayu wind"
+       },
+       "quoted_capacity_mw": {
+        "original": 120,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 120.0
+       },
+       "final_tariff": {
+        "original": null,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": null
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "14/07/2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-07-14",
+        "format": "dd/mm/yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Wind",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Wind"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 9
+       },
+       "auction_id": {
+        "original": "Q-02",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-02"
+       },
+       "bidder": {
+        "original": "Uday Power",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Uday Power",
+        "display": "Uday Power",
+        "key": "uday power"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 2.6,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.6
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 100.0
+       },
+       "auction_date": {
+        "original": "14/07/2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-07-14",
+        "format": "dd/mm/yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      }
+     ]
+    },
+    "Q-03": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 10
+       },
+       "auction_id": {
+        "original": "Q-03",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-03"
+       },
+       "bidder": {
+        "original": "Vayu Wind",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Vayu Wind",
+        "display": "Vayu Wind",
+        "key": "vayu wind"
+       },
+       "quoted_capacity_mw": {
+        "original": 200,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 200.0
+       },
+       "final_tariff": {
+        "original": 3.12,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.12
+       },
+       "capacity_awarded_mw": {
+        "original": 200,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 200.0
+       },
+       "auction_date": {
+        "original": "Sep 2, 2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-09-02",
+        "format": "Mon dd yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Wind",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Wind"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 11
+       },
+       "auction_id": {
+        "original": "Q-03",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-03"
+       },
+       "bidder": {
+        "original": "Wira Green",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Wira Green",
+        "display": "Wira Green",
+        "key": "wira green"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 3.15,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.15
+       },
+       "capacity_awarded_mw": {
+        "original": 50,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 50.0
+       },
+       "auction_date": {
+        "original": "Sep 2, 2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-09-02",
+        "format": "Mon dd yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Wind",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Wind"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 12
+       },
+       "auction_id": {
+        "original": "Q-03",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-03"
+       },
+       "bidder": {
+        "original": "Wira Green",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Wira Green",
+        "display": "Wira Green",
+        "key": "wira green"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 3.150001,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.150001
+       },
+       "capacity_awarded_mw": {
+        "original": 50,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 50.0
+       },
+       "auction_date": {
+        "original": "Sep 2, 2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-09-02",
+        "format": "Mon dd yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Wind",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Wind"
+       }
+      }
+     ]
+    },
+    "Q-01": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 2
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Ravi Solar Pvt Ltd",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Ravi Solar Pvt Ltd",
+        "display": "Ravi Solar Ltd.",
+        "key": "ravi solar"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 2.61,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.61
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 100.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 3
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Ravi Solar Private Limited",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Ravi Solar Private Limited",
+        "display": "Ravi Solar Ltd.",
+        "key": "ravi solar"
+       },
+       "quoted_capacity_mw": {
+        "original": 50,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 50.0
+       },
+       "final_tariff": {
+        "original": 2.64,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.64
+       },
+       "capacity_awarded_mw": {
+        "original": 50,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 50.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 4
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Tara Energy",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Tara Energy",
+        "display": "Tara Energy",
+        "key": "tara energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 150,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 150.0
+       },
+       "final_tariff": {
+        "original": 2.66,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.66
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "1fbf02bf-2d54-420f-8e12-3d712fe53e7e",
+        "ref_type": "table_row",
+        "sheet": "1fbf02bf2d54420f8e123d712fe53e7e",
+        "row_index": 5
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Tara Energy",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Tara Energy",
+        "display": "Tara Energy",
+        "key": "tara energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 150,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 150.0
+       },
+       "final_tariff": {
+        "original": 2.66,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.66
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       },
+       "_pending_duplicate": "drop_duplicate:1fbf02bf2d54420f8e123d712fe53e7e:5"
+      }
+     ]
+    }
+   }
+  },
+  "M4_empty": {
+   "blocking": [
+    {
+     "code": "NO_ROWS",
+     "message": "A header row was found but the table has no data rows. Sheet \"Bids\" (header row 1, 0 data row(s)): recognised auction_date, auction_id, bidder, capacity_awarded_mw, category, final_tariff, quoted_capacity_mw."
+    }
+   ],
+   "run": {
+    "status": "blocked",
+    "error": null,
+    "id": "f84a039ba9964411a407c8e853463023",
+    "results_keys": [
+     "blocking_issues"
+    ]
+   },
+   "status": "not_analyzed",
+   "counts": null,
+   "tables": [],
+   "proposals": [],
+   "quality": [],
+   "comparables": null,
+   "comparables_error": null,
+   "summary": null,
+   "bid_records": [],
+   "stacks": {}
+  },
+  "M5_unrelated": {
+   "blocking": [
+    {
+     "code": "NO_TABLES",
+     "message": "No auction table was recognised (no header row with auction/bid columns). Check that the file has a header row such as tender id, bidder, capacity, tariff."
+    }
+   ],
+   "run": {
+    "status": "blocked",
+    "error": null,
+    "id": "322f6720ee1e40bc89459f9cc9d6597c",
+    "results_keys": [
+     "blocking_issues"
+    ]
+   },
+   "status": "not_analyzed",
+   "counts": null,
+   "tables": [],
+   "proposals": [],
+   "quality": [],
+   "comparables": null,
+   "comparables_error": null,
+   "summary": null,
+   "bid_records": [],
+   "stacks": {}
+  },
+  "M6_multisheet": {
+   "blocking": null,
+   "run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "c50c7d5f0c53471692583eb0045e4e4b",
+    "results_keys": [
+     "counts",
+     "decisions_applied",
+     "proposals",
+     "quality",
+     "readme_excerpt",
+     "synthetic_declared",
+     "tables",
+     "timings_ms"
+    ]
+   },
+   "status": "analyzed",
+   "counts": {
+    "auctions": 0,
+    "bids": 6
+   },
+   "tables": [
+    {
+     "sheet": "Bids",
+     "header_row": 1,
+     "level": "bid",
+     "rows": 6,
+     "mapping": {
+      "auction_id": {
+       "column": 0,
+       "header": "Auction Ref",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "bidder": {
+       "column": 1,
+       "header": "Developer",
+       "unit": null,
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "quoted_capacity_mw": {
+       "column": 2,
+       "header": "Bid Capacity (MW)",
+       "unit": "MW",
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "final_tariff": {
+       "column": 3,
+       "header": "Discovered Tariff (INR/kWh)",
+       "unit": "INR/kWh",
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "capacity_awarded_mw": {
+       "column": 4,
+       "header": "Allocated MW",
+       "unit": null,
+       "pattern_rank": 1,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "auction_date": {
+       "column": 5,
+       "header": "Auction Date",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      },
+      "category": {
+       "column": 6,
+       "header": "Technology",
+       "unit": null,
+       "pattern_rank": 0,
+       "exact": true,
+       "confidence": "high",
+       "alternatives": []
+      }
+     }
+    }
+   ],
+   "proposals": [
+    {
+     "id": "drop_duplicate:Bids:5",
+     "description": "Row 5 of Bids repeats row 4 exactly (Q-01, Tara Energy). Proposed: count it once.",
+     "decision": null
+    },
+    {
+     "id": "name_variants:ravi solar",
+     "description": "2 spellings of the same name: Ravi Solar Private Limited / Ravi Solar Pvt Ltd (display only; bids are not merged).",
+     "decision": null
+    }
+   ],
+   "quality": [
+    {
+     "check": "duplicate_rows",
+     "kind": "structural",
+     "count": 1,
+     "message": "1 exact duplicate bid row(s)."
+    },
+    {
+     "check": "possible_duplicate",
+     "kind": "suspected",
+     "count": 1,
+     "message": "1 bidder(s) appear more than once in the same auction with different values (possible duplicate or several bids by one group)."
+    },
+    {
+     "check": "no_rule_information",
+     "kind": "info",
+     "message": "The dataset does not record the auction rules used (eligible capacity, price band, tie-breaks). Historical rules are not assumed to match the current tender."
+    },
+    {
+     "check": "mixed_date_formats",
+     "kind": "info",
+     "message": "auction date uses 2 formats: iso (4), Mon dd yyyy (2). All were parsed; text dates are listed below."
+    }
+   ],
+   "comparables": {
+    "n": 0,
+    "criteria": [
+     "same technology as the tender (unknown)",
+     "capacity in plain MW",
+     "tariffs in INR/kWh (unit conversions decided by you)",
+     "bid rows with tariff and capacity"
+    ],
+    "notes": [
+     "The tender technology is unknown (analyse the tender or choose categories): no auction is selected automatically."
+    ],
+    "excluded": null
+   },
+   "comparables_error": null,
+   "summary": {
+    "auctions": 2,
+    "bids": 6,
+    "categories": {
+     "Solar": 1,
+     "Wind": 1
+    },
+    "agencies": {},
+    "auctions_by_year": {},
+    "capacity_offered_mw": {
+     "n": 0
+    },
+    "winning_final_tariffs": {
+     "n": 4,
+     "min": 2.61,
+     "median": 2.88,
+     "max": 3.15
+    },
+    "losing_final_tariffs": {
+     "n": 2,
+     "min": 2.66,
+     "median": 2.66,
+     "max": 2.66
+    },
+    "quoted_mw_total": 750.0,
+    "awarded_mw_total": 400.0,
+    "bidder_participation": [
+     {
+      "bidder": "Ravi Solar Pvt Ltd",
+      "auctions": 1
+     },
+     {
+      "bidder": "Tara Energy",
+      "auctions": 1
+     },
+     {
+      "bidder": "Vayu Wind",
+      "auctions": 1
+     },
+     {
+      "bidder": "Wira Green",
+      "auctions": 1
+     }
+    ],
+    "note": "Tariffs awaiting a unit decision are left out of the tariff distributions; bidder names are display-normalised (groups only if you merged them)."
+   },
+   "bid_records": [
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Ravi Solar Pvt Ltd",
+      "Ravi Solar Pvt Ltd",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.61,
+      2.61,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Ravi Solar Private Limited",
+      "Ravi Solar Private Limited",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.64,
+      2.64,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Tara Energy",
+      "Tara Energy",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      150,
+      150.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.66,
+      2.66,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-01",
+      "Q-01",
+      null,
+      null
+     ],
+     "bidder": [
+      "Tara Energy",
+      "Tara Energy",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      150,
+      150.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      2.66,
+      2.66,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      0,
+      0.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "2025-03-11",
+      "2025-03-11",
+      null,
+      null
+     ],
+     "category": [
+      "Solar",
+      "Solar",
+      null,
+      null
+     ],
+     "flags": [
+      "duplicate_pending"
+     ]
+    },
+    {
+     "auction_id": [
+      "Q-03",
+      "Q-03",
+      null,
+      null
+     ],
+     "bidder": [
+      "Vayu Wind",
+      "Vayu Wind",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      200,
+      200.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.12,
+      3.12,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      200,
+      200.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "Sep 2, 2025",
+      "2025-09-02",
+      null,
+      null
+     ],
+     "category": [
+      "Wind",
+      "Wind",
+      null,
+      null
+     ],
+     "flags": []
+    },
+    {
+     "auction_id": [
+      "Q-03",
+      "Q-03",
+      null,
+      null
+     ],
+     "bidder": [
+      "Wira Green",
+      "Wira Green",
+      null,
+      null
+     ],
+     "quoted_capacity_mw": [
+      100,
+      100.0,
+      null,
+      null
+     ],
+     "final_tariff": [
+      3.15,
+      3.15,
+      null,
+      null
+     ],
+     "capacity_awarded_mw": [
+      50,
+      50.0,
+      null,
+      null
+     ],
+     "auction_date": [
+      "Sep 2, 2025",
+      "2025-09-02",
+      null,
+      null
+     ],
+     "category": [
+      "Wind",
+      "Wind",
+      null,
+      null
+     ],
+     "flags": []
+    }
+   ],
+   "stacks": {
+    "Q-03": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "84c73f9b-74d3-4998-8544-f008fdc0b36f",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 6
+       },
+       "auction_id": {
+        "original": "Q-03",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-03"
+       },
+       "bidder": {
+        "original": "Vayu Wind",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Vayu Wind",
+        "display": "Vayu Wind",
+        "key": "vayu wind"
+       },
+       "quoted_capacity_mw": {
+        "original": 200,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 200.0
+       },
+       "final_tariff": {
+        "original": 3.12,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.12
+       },
+       "capacity_awarded_mw": {
+        "original": 200,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 200.0
+       },
+       "auction_date": {
+        "original": "Sep 2, 2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-09-02",
+        "format": "Mon dd yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Wind",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Wind"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "84c73f9b-74d3-4998-8544-f008fdc0b36f",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 7
+       },
+       "auction_id": {
+        "original": "Q-03",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-03"
+       },
+       "bidder": {
+        "original": "Wira Green",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Wira Green",
+        "display": "Wira Green",
+        "key": "wira green"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 3.15,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 3.15
+       },
+       "capacity_awarded_mw": {
+        "original": 50,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 50.0
+       },
+       "auction_date": {
+        "original": "Sep 2, 2025",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-09-02",
+        "format": "Mon dd yyyy",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Wind",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Wind"
+       }
+      }
+     ]
+    },
+    "Q-01": {
+     "auction": null,
+     "bids": [
+      {
+       "_ref": {
+        "source_id": "84c73f9b-74d3-4998-8544-f008fdc0b36f",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 2
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Ravi Solar Pvt Ltd",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Ravi Solar Pvt Ltd",
+        "display": "Ravi Solar Pvt Ltd",
+        "key": "ravi solar"
+       },
+       "quoted_capacity_mw": {
+        "original": 100,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 100.0
+       },
+       "final_tariff": {
+        "original": 2.61,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.61
+       },
+       "capacity_awarded_mw": {
+        "original": 100,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 100.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "84c73f9b-74d3-4998-8544-f008fdc0b36f",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 3
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Ravi Solar Private Limited",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Ravi Solar Private Limited",
+        "display": "Ravi Solar Pvt Ltd",
+        "key": "ravi solar"
+       },
+       "quoted_capacity_mw": {
+        "original": 50,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 50.0
+       },
+       "final_tariff": {
+        "original": 2.64,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.64
+       },
+       "capacity_awarded_mw": {
+        "original": 50,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 50.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "84c73f9b-74d3-4998-8544-f008fdc0b36f",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 4
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Tara Energy",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Tara Energy",
+        "display": "Tara Energy",
+        "key": "tara energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 150,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 150.0
+       },
+       "final_tariff": {
+        "original": 2.66,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.66
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       }
+      },
+      {
+       "_ref": {
+        "source_id": "84c73f9b-74d3-4998-8544-f008fdc0b36f",
+        "ref_type": "table_row",
+        "sheet": "Bids",
+        "row_index": 5
+       },
+       "auction_id": {
+        "original": "Q-01",
+        "column": "Auction Ref",
+        "unit_header": null,
+        "value": "Q-01"
+       },
+       "bidder": {
+        "original": "Tara Energy",
+        "column": "Developer",
+        "unit_header": null,
+        "value": "Tara Energy",
+        "display": "Tara Energy",
+        "key": "tara energy"
+       },
+       "quoted_capacity_mw": {
+        "original": 150,
+        "column": "Bid Capacity (MW)",
+        "unit_header": "MW",
+        "value": 150.0
+       },
+       "final_tariff": {
+        "original": 2.66,
+        "column": "Discovered Tariff (INR/kWh)",
+        "unit_header": "INR/kWh",
+        "value": 2.66
+       },
+       "capacity_awarded_mw": {
+        "original": 0,
+        "column": "Allocated MW",
+        "unit_header": null,
+        "value": 0.0
+       },
+       "auction_date": {
+        "original": "2025-03-11",
+        "column": "Auction Date",
+        "unit_header": null,
+        "value": "2025-03-11",
+        "format": "iso",
+        "ambiguous": false
+       },
+       "category": {
+        "original": "Solar",
+        "column": "Technology",
+        "unit_header": null,
+        "value": "Solar"
+       },
+       "_pending_duplicate": "drop_duplicate:Bids:5"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

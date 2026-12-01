@@ -1,0 +1,4405 @@
+{
+ "contract_version": "1.0.0",
+ "schemas": {
+  "SourceDocument": {
+   "$defs": {
+    "CapabilityLevel": {
+     "enum": [
+      "L0_rejected",
+      "L1_structural",
+      "L2_semantic",
+      "L3_usable"
+     ],
+     "title": "CapabilityLevel",
+     "type": "string"
+    },
+    "ErrorCode": {
+     "enum": [
+      "FILE_EMPTY",
+      "FILE_TOO_LARGE",
+      "FILE_TYPE_MISMATCH",
+      "FILE_CORRUPT",
+      "FILE_ENCRYPTED",
+      "ZIP_BOMB_SUSPECTED",
+      "PDF_NO_TEXT_LAYER",
+      "LIMIT_EXCEEDED",
+      "MACROS_PRESENT",
+      "EXTERNAL_REFERENCE",
+      "CIRCULAR_REFERENCE",
+      "UNSUPPORTED_FUNCTION",
+      "CALC_ERROR_VALUE",
+      "CACHE_MISMATCH",
+      "ENGINE_TIMEOUT",
+      "ENGINE_FAILURE",
+      "INPUT_NOT_EDITABLE",
+      "GOAL_SEEK_NO_SOLUTION",
+      "MAPPING_AMBIGUOUS",
+      "MAPPING_MISSING",
+      "UNIT_AMBIGUOUS",
+      "TENDER_RULE_CONFLICT",
+      "TENDER_RULE_MISSING",
+      "INTERPRETATION_REQUIRED",
+      "INSUFFICIENT_HISTORY",
+      "DATA_QUALITY_BLOCKING",
+      "LLM_UNAVAILABLE",
+      "LLM_INVALID_OUTPUT",
+      "LLM_BUDGET_EXCEEDED",
+      "AGENT_STEP_LIMIT",
+      "UNGROUNDED_NUMBER",
+      "NOT_FOUND",
+      "UNAUTHENTICATED",
+      "CONFLICT",
+      "INTERNAL"
+     ],
+     "title": "ErrorCode",
+     "type": "string"
+    },
+    "IssueClass": {
+     "enum": [
+      "confirmed_defect",
+      "suspected_issue"
+     ],
+     "title": "IssueClass",
+     "type": "string"
+    },
+    "RunStatus": {
+     "enum": [
+      "pending",
+      "running",
+      "succeeded",
+      "partial",
+      "blocked",
+      "failed",
+      "cancelled"
+     ],
+     "title": "RunStatus",
+     "type": "string"
+    },
+    "Severity": {
+     "enum": [
+      "info",
+      "low",
+      "medium",
+      "high",
+      "critical"
+     ],
+     "title": "Severity",
+     "type": "string"
+    },
+    "SourceKind": {
+     "enum": [
+      "workbook",
+      "tender_pdf",
+      "auction_data"
+     ],
+     "title": "SourceKind",
+     "type": "string"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    },
+    "ValidationIssue": {
+     "additionalProperties": false,
+     "properties": {
+      "id": {
+       "format": "uuid",
+       "title": "Id",
+       "type": "string"
+      },
+      "severity": {
+       "$ref": "#/$defs/Severity"
+      },
+      "category": {
+       "title": "Category",
+       "type": "string"
+      },
+      "code": {
+       "anyOf": [
+        {
+         "$ref": "#/$defs/ErrorCode"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      },
+      "issue_class": {
+       "$ref": "#/$defs/IssueClass"
+      },
+      "description": {
+       "title": "Description",
+       "type": "string"
+      },
+      "references": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "References",
+       "type": "array"
+      },
+      "evidence": {
+       "additionalProperties": true,
+       "title": "Evidence",
+       "type": "object"
+      },
+      "impact": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Impact"
+      },
+      "suggested_resolution": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Suggested Resolution"
+      },
+      "blocks": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Blocks",
+       "type": "array"
+      }
+     },
+     "required": [
+      "id",
+      "severity",
+      "category",
+      "issue_class",
+      "description"
+     ],
+     "title": "ValidationIssue",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "1.0",
+     "default": "1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "id": {
+     "format": "uuid",
+     "title": "Id",
+     "type": "string"
+    },
+    "project_id": {
+     "format": "uuid",
+     "title": "Project Id",
+     "type": "string"
+    },
+    "kind": {
+     "$ref": "#/$defs/SourceKind"
+    },
+    "original_filename": {
+     "maxLength": 255,
+     "title": "Original Filename",
+     "type": "string"
+    },
+    "detected_format": {
+     "enum": [
+      "xlsx",
+      "xlsm",
+      "csv",
+      "pdf",
+      "unknown"
+     ],
+     "title": "Detected Format",
+     "type": "string"
+    },
+    "sha256": {
+     "pattern": "^[0-9a-f]{64}$",
+     "title": "Sha256",
+     "type": "string"
+    },
+    "size_bytes": {
+     "minimum": 0,
+     "title": "Size Bytes",
+     "type": "integer"
+    },
+    "storage_ref": {
+     "title": "Storage Ref",
+     "type": "string"
+    },
+    "status": {
+     "$ref": "#/$defs/RunStatus"
+    },
+    "capability": {
+     "$ref": "#/$defs/CapabilityLevel"
+    },
+    "issues": {
+     "items": {
+      "$ref": "#/$defs/ValidationIssue"
+     },
+     "title": "Issues",
+     "type": "array"
+    },
+    "uploaded_at": {
+     "format": "date-time",
+     "title": "Uploaded At",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "project_id",
+    "kind",
+    "original_filename",
+    "detected_format",
+    "sha256",
+    "size_bytes",
+    "storage_ref",
+    "status",
+    "capability",
+    "uploaded_at"
+   ],
+   "title": "SourceDocument",
+   "type": "object"
+  },
+  "SourceReference": {
+   "$defs": {
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    }
+   },
+   "$ref": "#/$defs/SourceReference"
+  },
+  "WorkbookStructure": {
+   "$defs": {
+    "CapabilityLevel": {
+     "enum": [
+      "L0_rejected",
+      "L1_structural",
+      "L2_semantic",
+      "L3_usable"
+     ],
+     "title": "CapabilityLevel",
+     "type": "string"
+    },
+    "NamedRange": {
+     "additionalProperties": false,
+     "properties": {
+      "name": {
+       "title": "Name",
+       "type": "string"
+      },
+      "scope_sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Scope Sheet"
+      },
+      "refers_to": {
+       "title": "Refers To",
+       "type": "string"
+      },
+      "used_by_formulas": {
+       "title": "Used By Formulas",
+       "type": "boolean"
+      },
+      "broken": {
+       "default": false,
+       "title": "Broken",
+       "type": "boolean"
+      }
+     },
+     "required": [
+      "name",
+      "refers_to",
+      "used_by_formulas"
+     ],
+     "title": "NamedRange",
+     "type": "object"
+    },
+    "OperationCapability": {
+     "additionalProperties": false,
+     "properties": {
+      "operation": {
+       "enum": [
+        "inspect",
+        "trace",
+        "health_scan",
+        "explain",
+        "scenario",
+        "goal_seek",
+        "sensitivity",
+        "replay",
+        "recommend"
+       ],
+       "title": "Operation",
+       "type": "string"
+      },
+      "allowed": {
+       "title": "Allowed",
+       "type": "boolean"
+      },
+      "reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Reason"
+      },
+      "scope": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Scope",
+       "type": "array"
+      }
+     },
+     "required": [
+      "operation",
+      "allowed"
+     ],
+     "title": "OperationCapability",
+     "type": "object"
+    },
+    "SheetInfo": {
+     "additionalProperties": false,
+     "properties": {
+      "name": {
+       "title": "Name",
+       "type": "string"
+      },
+      "index": {
+       "title": "Index",
+       "type": "integer"
+      },
+      "visibility": {
+       "enum": [
+        "visible",
+        "hidden",
+        "veryHidden"
+       ],
+       "title": "Visibility",
+       "type": "string"
+      },
+      "used_range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Used Range"
+      },
+      "populated_cells": {
+       "title": "Populated Cells",
+       "type": "integer"
+      },
+      "formula_cells": {
+       "title": "Formula Cells",
+       "type": "integer"
+      },
+      "merged_regions": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Merged Regions",
+       "type": "array"
+      }
+     },
+     "required": [
+      "name",
+      "index",
+      "visibility",
+      "populated_cells",
+      "formula_cells"
+     ],
+     "title": "SheetInfo",
+     "type": "object"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    },
+    "UnsupportedFeature": {
+     "additionalProperties": false,
+     "properties": {
+      "feature": {
+       "enum": [
+        "function",
+        "external_reference",
+        "circular_reference",
+        "macro",
+        "data_table",
+        "dynamic_array",
+        "other"
+       ],
+       "title": "Feature",
+       "type": "string"
+      },
+      "detail": {
+       "title": "Detail",
+       "type": "string"
+      },
+      "references": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "References",
+       "type": "array"
+      },
+      "affects_outputs": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Affects Outputs",
+       "type": "array"
+      }
+     },
+     "required": [
+      "feature",
+      "detail"
+     ],
+     "title": "UnsupportedFeature",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "description": "Summary-level structure. Full cell graphs stay server-side (derived storage) and are paged on request.",
+   "properties": {
+    "schema_version": {
+     "const": "1.0",
+     "default": "1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "workbook_id": {
+     "format": "uuid",
+     "title": "Workbook Id",
+     "type": "string"
+    },
+    "source_id": {
+     "format": "uuid",
+     "title": "Source Id",
+     "type": "string"
+    },
+    "sheets": {
+     "items": {
+      "$ref": "#/$defs/SheetInfo"
+     },
+     "title": "Sheets",
+     "type": "array"
+    },
+    "named_ranges": {
+     "items": {
+      "$ref": "#/$defs/NamedRange"
+     },
+     "title": "Named Ranges",
+     "type": "array"
+    },
+    "tables": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Tables",
+     "type": "array"
+    },
+    "populated_cells": {
+     "title": "Populated Cells",
+     "type": "integer"
+    },
+    "formula_cells": {
+     "title": "Formula Cells",
+     "type": "integer"
+    },
+    "functions_used": {
+     "additionalProperties": {
+      "type": "integer"
+     },
+     "title": "Functions Used",
+     "type": "object"
+    },
+    "dependency_edges": {
+     "title": "Dependency Edges",
+     "type": "integer"
+    },
+    "has_cached_values": {
+     "title": "Has Cached Values",
+     "type": "boolean"
+    },
+    "unsupported": {
+     "items": {
+      "$ref": "#/$defs/UnsupportedFeature"
+     },
+     "title": "Unsupported",
+     "type": "array"
+    },
+    "capability": {
+     "$ref": "#/$defs/CapabilityLevel"
+    },
+    "operations": {
+     "items": {
+      "$ref": "#/$defs/OperationCapability"
+     },
+     "title": "Operations",
+     "type": "array"
+    },
+    "graph_ref": {
+     "title": "Graph Ref",
+     "type": "string"
+    }
+   },
+   "required": [
+    "workbook_id",
+    "source_id",
+    "sheets",
+    "populated_cells",
+    "formula_cells",
+    "dependency_edges",
+    "has_cached_values",
+    "capability",
+    "graph_ref"
+   ],
+   "title": "WorkbookStructure",
+   "type": "object"
+  },
+  "FinancialAssumption": {
+   "$defs": {
+    "Normalized_Union_float__str__date__bool__": {
+     "additionalProperties": false,
+     "properties": {
+      "original": {
+       "default": null,
+       "title": "Original"
+      },
+      "original_unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Original Unit"
+      },
+      "value": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "string"
+        },
+        {
+         "format": "date",
+         "type": "string"
+        },
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Value"
+      },
+      "unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Unit"
+      },
+      "transformation": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Transformation"
+      },
+      "status": {
+       "default": "not_needed",
+       "enum": [
+        "applied",
+        "proposed",
+        "rejected",
+        "not_needed"
+       ],
+       "title": "Status",
+       "type": "string"
+      },
+      "confidence": {
+       "default": 1.0,
+       "maximum": 1,
+       "minimum": 0,
+       "title": "Confidence",
+       "type": "number"
+      },
+      "missing": {
+       "default": false,
+       "title": "Missing",
+       "type": "boolean"
+      },
+      "missing_reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Missing Reason"
+      }
+     },
+     "title": "Normalized[Union[float, str, date, bool]]",
+     "type": "object"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "concept": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Concept"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    },
+    "value": {
+     "$ref": "#/$defs/Normalized_Union_float__str__date__bool__"
+    },
+    "reference": {
+     "$ref": "#/$defs/SourceReference"
+    },
+    "editable": {
+     "title": "Editable",
+     "type": "boolean"
+    },
+    "dependents_count": {
+     "title": "Dependents Count",
+     "type": "integer"
+    },
+    "feeds_outputs": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Feeds Outputs",
+     "type": "array"
+    },
+    "mapping_status": {
+     "default": "unmapped",
+     "enum": [
+      "unmapped",
+      "suggested",
+      "confirmed",
+      "rejected"
+     ],
+     "title": "Mapping Status",
+     "type": "string"
+    },
+    "mapping_confidence": {
+     "default": 0.0,
+     "maximum": 1,
+     "minimum": 0,
+     "title": "Mapping Confidence",
+     "type": "number"
+    },
+    "issues": {
+     "items": {
+      "format": "uuid",
+      "type": "string"
+     },
+     "title": "Issues",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "label",
+    "value",
+    "reference",
+    "editable",
+    "dependents_count"
+   ],
+   "title": "FinancialAssumption",
+   "type": "object"
+  },
+  "FinancialMetric": {
+   "$defs": {
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    },
+    "Verification": {
+     "enum": [
+      "verified_against_cache",
+      "recalculated_cache_mismatch",
+      "recalculated_no_cache",
+      "user_acknowledged",
+      "not_computable"
+     ],
+     "title": "Verification",
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "concept": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Concept"
+    },
+    "meaning": {
+     "title": "Meaning",
+     "type": "string"
+    },
+    "value": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Value"
+    },
+    "unit": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Unit"
+    },
+    "formula": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Formula"
+    },
+    "reference": {
+     "$ref": "#/$defs/SourceReference"
+    },
+    "engine": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Engine"
+    },
+    "verification": {
+     "$ref": "#/$defs/Verification"
+    },
+    "precedents_count": {
+     "default": 0,
+     "title": "Precedents Count",
+     "type": "integer"
+    },
+    "cached_value": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Cached Value"
+    }
+   },
+   "required": [
+    "id",
+    "meaning",
+    "reference",
+    "verification"
+   ],
+   "title": "FinancialMetric",
+   "type": "object"
+  },
+  "TenderRequirement": {
+   "$defs": {
+    "Interpretation": {
+     "additionalProperties": false,
+     "properties": {
+      "option_id": {
+       "title": "Option Id",
+       "type": "string"
+      },
+      "text": {
+       "title": "Text",
+       "type": "string"
+      },
+      "suggested": {
+       "default": false,
+       "title": "Suggested",
+       "type": "boolean"
+      },
+      "chosen_by": {
+       "anyOf": [
+        {
+         "format": "uuid",
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Chosen By"
+      },
+      "chosen_at": {
+       "anyOf": [
+        {
+         "format": "date-time",
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Chosen At"
+      }
+     },
+     "required": [
+      "option_id",
+      "text"
+     ],
+     "title": "Interpretation",
+     "type": "object"
+    },
+    "Normalized_Union_float__str__date__bool__": {
+     "additionalProperties": false,
+     "properties": {
+      "original": {
+       "default": null,
+       "title": "Original"
+      },
+      "original_unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Original Unit"
+      },
+      "value": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "string"
+        },
+        {
+         "format": "date",
+         "type": "string"
+        },
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Value"
+      },
+      "unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Unit"
+      },
+      "transformation": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Transformation"
+      },
+      "status": {
+       "default": "not_needed",
+       "enum": [
+        "applied",
+        "proposed",
+        "rejected",
+        "not_needed"
+       ],
+       "title": "Status",
+       "type": "string"
+      },
+      "confidence": {
+       "default": 1.0,
+       "maximum": 1,
+       "minimum": 0,
+       "title": "Confidence",
+       "type": "number"
+      },
+      "missing": {
+       "default": false,
+       "title": "Missing",
+       "type": "boolean"
+      },
+      "missing_reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Missing Reason"
+      }
+     },
+     "title": "Normalized[Union[float, str, date, bool]]",
+     "type": "object"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "category": {
+     "enum": [
+      "overview",
+      "technical",
+      "financial",
+      "eligibility",
+      "auction_rule",
+      "penalty",
+      "timeline",
+      "other"
+     ],
+     "title": "Category",
+     "type": "string"
+    },
+    "original_clause": {
+     "maxLength": 1200,
+     "title": "Original Clause",
+     "type": "string"
+    },
+    "value": {
+     "$ref": "#/$defs/Normalized_Union_float__str__date__bool__"
+    },
+    "conditions": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Conditions",
+     "type": "array"
+    },
+    "exceptions": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Exceptions",
+     "type": "array"
+    },
+    "references": {
+     "items": {
+      "$ref": "#/$defs/SourceReference"
+     },
+     "title": "References",
+     "type": "array"
+    },
+    "validation": {
+     "enum": [
+      "regex_verified",
+      "llm_only",
+      "user_confirmed",
+      "unverified"
+     ],
+     "title": "Validation",
+     "type": "string"
+    },
+    "conflict": {
+     "default": "none",
+     "enum": [
+      "none",
+      "conflicting",
+      "missing"
+     ],
+     "title": "Conflict",
+     "type": "string"
+    },
+    "interpretations": {
+     "items": {
+      "$ref": "#/$defs/Interpretation"
+     },
+     "title": "Interpretations",
+     "type": "array"
+    },
+    "used_by_replay": {
+     "default": false,
+     "title": "Used By Replay",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "category",
+    "original_clause",
+    "value",
+    "references",
+    "validation"
+   ],
+   "title": "TenderRequirement",
+   "type": "object"
+  },
+  "AuctionRecord": {
+   "$defs": {
+    "Normalized_date_": {
+     "additionalProperties": false,
+     "properties": {
+      "original": {
+       "default": null,
+       "title": "Original"
+      },
+      "original_unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Original Unit"
+      },
+      "value": {
+       "anyOf": [
+        {
+         "format": "date",
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Value"
+      },
+      "unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Unit"
+      },
+      "transformation": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Transformation"
+      },
+      "status": {
+       "default": "not_needed",
+       "enum": [
+        "applied",
+        "proposed",
+        "rejected",
+        "not_needed"
+       ],
+       "title": "Status",
+       "type": "string"
+      },
+      "confidence": {
+       "default": 1.0,
+       "maximum": 1,
+       "minimum": 0,
+       "title": "Confidence",
+       "type": "number"
+      },
+      "missing": {
+       "default": false,
+       "title": "Missing",
+       "type": "boolean"
+      },
+      "missing_reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Missing Reason"
+      }
+     },
+     "title": "Normalized[date]",
+     "type": "object"
+    },
+    "Normalized_float_": {
+     "additionalProperties": false,
+     "properties": {
+      "original": {
+       "default": null,
+       "title": "Original"
+      },
+      "original_unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Original Unit"
+      },
+      "value": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Value"
+      },
+      "unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Unit"
+      },
+      "transformation": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Transformation"
+      },
+      "status": {
+       "default": "not_needed",
+       "enum": [
+        "applied",
+        "proposed",
+        "rejected",
+        "not_needed"
+       ],
+       "title": "Status",
+       "type": "string"
+      },
+      "confidence": {
+       "default": 1.0,
+       "maximum": 1,
+       "minimum": 0,
+       "title": "Confidence",
+       "type": "number"
+      },
+      "missing": {
+       "default": false,
+       "title": "Missing",
+       "type": "boolean"
+      },
+      "missing_reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Missing Reason"
+      }
+     },
+     "title": "Normalized[float]",
+     "type": "object"
+    },
+    "Normalized_str_": {
+     "additionalProperties": false,
+     "properties": {
+      "original": {
+       "default": null,
+       "title": "Original"
+      },
+      "original_unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Original Unit"
+      },
+      "value": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Value"
+      },
+      "unit": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Unit"
+      },
+      "transformation": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Transformation"
+      },
+      "status": {
+       "default": "not_needed",
+       "enum": [
+        "applied",
+        "proposed",
+        "rejected",
+        "not_needed"
+       ],
+       "title": "Status",
+       "type": "string"
+      },
+      "confidence": {
+       "default": 1.0,
+       "maximum": 1,
+       "minimum": 0,
+       "title": "Confidence",
+       "type": "number"
+      },
+      "missing": {
+       "default": false,
+       "title": "Missing",
+       "type": "boolean"
+      },
+      "missing_reason": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Missing Reason"
+      }
+     },
+     "title": "Normalized[str]",
+     "type": "object"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "auction_id": {
+     "title": "Auction Id",
+     "type": "string"
+    },
+    "bidder_id": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Bidder Id"
+    },
+    "bidder_name": {
+     "$ref": "#/$defs/Normalized_str_"
+    },
+    "tariff": {
+     "$ref": "#/$defs/Normalized_float_"
+    },
+    "opening_tariff": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Normalized_float_"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "bid_capacity_mw": {
+     "$ref": "#/$defs/Normalized_float_"
+    },
+    "allocated_capacity_mw": {
+     "$ref": "#/$defs/Normalized_float_"
+    },
+    "outcome": {
+     "anyOf": [
+      {
+       "enum": [
+        "won_full",
+        "won_partial",
+        "lost",
+        "unknown"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Outcome"
+    },
+    "auction_date": {
+     "$ref": "#/$defs/Normalized_date_"
+    },
+    "reference": {
+     "$ref": "#/$defs/SourceReference"
+    },
+    "issues": {
+     "items": {
+      "format": "uuid",
+      "type": "string"
+     },
+     "title": "Issues",
+     "type": "array"
+    }
+   },
+   "required": [
+    "auction_id",
+    "bidder_name",
+    "tariff",
+    "bid_capacity_mw",
+    "allocated_capacity_mw",
+    "auction_date",
+    "reference"
+   ],
+   "title": "AuctionRecord",
+   "type": "object"
+  },
+  "ValidationIssue": {
+   "$defs": {
+    "ErrorCode": {
+     "enum": [
+      "FILE_EMPTY",
+      "FILE_TOO_LARGE",
+      "FILE_TYPE_MISMATCH",
+      "FILE_CORRUPT",
+      "FILE_ENCRYPTED",
+      "ZIP_BOMB_SUSPECTED",
+      "PDF_NO_TEXT_LAYER",
+      "LIMIT_EXCEEDED",
+      "MACROS_PRESENT",
+      "EXTERNAL_REFERENCE",
+      "CIRCULAR_REFERENCE",
+      "UNSUPPORTED_FUNCTION",
+      "CALC_ERROR_VALUE",
+      "CACHE_MISMATCH",
+      "ENGINE_TIMEOUT",
+      "ENGINE_FAILURE",
+      "INPUT_NOT_EDITABLE",
+      "GOAL_SEEK_NO_SOLUTION",
+      "MAPPING_AMBIGUOUS",
+      "MAPPING_MISSING",
+      "UNIT_AMBIGUOUS",
+      "TENDER_RULE_CONFLICT",
+      "TENDER_RULE_MISSING",
+      "INTERPRETATION_REQUIRED",
+      "INSUFFICIENT_HISTORY",
+      "DATA_QUALITY_BLOCKING",
+      "LLM_UNAVAILABLE",
+      "LLM_INVALID_OUTPUT",
+      "LLM_BUDGET_EXCEEDED",
+      "AGENT_STEP_LIMIT",
+      "UNGROUNDED_NUMBER",
+      "NOT_FOUND",
+      "UNAUTHENTICATED",
+      "CONFLICT",
+      "INTERNAL"
+     ],
+     "title": "ErrorCode",
+     "type": "string"
+    },
+    "IssueClass": {
+     "enum": [
+      "confirmed_defect",
+      "suspected_issue"
+     ],
+     "title": "IssueClass",
+     "type": "string"
+    },
+    "Severity": {
+     "enum": [
+      "info",
+      "low",
+      "medium",
+      "high",
+      "critical"
+     ],
+     "title": "Severity",
+     "type": "string"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "format": "uuid",
+     "title": "Id",
+     "type": "string"
+    },
+    "severity": {
+     "$ref": "#/$defs/Severity"
+    },
+    "category": {
+     "title": "Category",
+     "type": "string"
+    },
+    "code": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/ErrorCode"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "issue_class": {
+     "$ref": "#/$defs/IssueClass"
+    },
+    "description": {
+     "title": "Description",
+     "type": "string"
+    },
+    "references": {
+     "items": {
+      "$ref": "#/$defs/SourceReference"
+     },
+     "title": "References",
+     "type": "array"
+    },
+    "evidence": {
+     "additionalProperties": true,
+     "title": "Evidence",
+     "type": "object"
+    },
+    "impact": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Impact"
+    },
+    "suggested_resolution": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Suggested Resolution"
+    },
+    "blocks": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Blocks",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "severity",
+    "category",
+    "issue_class",
+    "description"
+   ],
+   "title": "ValidationIssue",
+   "type": "object"
+  },
+  "CorrectionPatch": {
+   "$defs": {
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "format": "uuid",
+     "title": "Id",
+     "type": "string"
+    },
+    "project_id": {
+     "format": "uuid",
+     "title": "Project Id",
+     "type": "string"
+    },
+    "issue_id": {
+     "anyOf": [
+      {
+       "format": "uuid",
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Issue Id"
+    },
+    "reference": {
+     "$ref": "#/$defs/SourceReference"
+    },
+    "kind": {
+     "enum": [
+      "value",
+      "formula"
+     ],
+     "title": "Kind",
+     "type": "string"
+    },
+    "original": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "boolean"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Original"
+    },
+    "proposed": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "boolean"
+      }
+     ],
+     "title": "Proposed"
+    },
+    "reason": {
+     "title": "Reason",
+     "type": "string"
+    },
+    "status": {
+     "enum": [
+      "proposed",
+      "approved",
+      "rejected",
+      "reverted"
+     ],
+     "title": "Status",
+     "type": "string"
+    },
+    "applied": {
+     "default": false,
+     "title": "Applied",
+     "type": "boolean"
+    },
+    "created_by": {
+     "format": "uuid",
+     "title": "Created By",
+     "type": "string"
+    },
+    "decided_by": {
+     "anyOf": [
+      {
+       "format": "uuid",
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Decided By"
+    },
+    "created_at": {
+     "format": "date-time",
+     "title": "Created At",
+     "type": "string"
+    },
+    "decided_at": {
+     "anyOf": [
+      {
+       "format": "date-time",
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Decided At"
+    },
+    "reverted_at": {
+     "anyOf": [
+      {
+       "format": "date-time",
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Reverted At"
+    },
+    "impact": {
+     "anyOf": [
+      {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Impact"
+    }
+   },
+   "required": [
+    "id",
+    "project_id",
+    "reference",
+    "kind",
+    "original",
+    "proposed",
+    "reason",
+    "status",
+    "created_by",
+    "created_at"
+   ],
+   "title": "CorrectionPatch",
+   "type": "object"
+  },
+  "SimulationRequest": {
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "1.0",
+     "default": "1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "run_id": {
+     "format": "uuid",
+     "title": "Run Id",
+     "type": "string"
+    },
+    "project_id": {
+     "format": "uuid",
+     "title": "Project Id",
+     "type": "string"
+    },
+    "model_view": {
+     "enum": [
+      "original",
+      "corrected"
+     ],
+     "title": "Model View",
+     "type": "string"
+    },
+    "approved_patch_ids": {
+     "items": {
+      "format": "uuid",
+      "type": "string"
+     },
+     "title": "Approved Patch Ids",
+     "type": "array"
+    },
+    "input_overrides": {
+     "additionalProperties": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "string"
+       }
+      ]
+     },
+     "title": "Input Overrides",
+     "type": "object"
+    },
+    "tariff_grid": {
+     "items": {
+      "type": "number"
+     },
+     "maxItems": 200,
+     "minItems": 1,
+     "title": "Tariff Grid",
+     "type": "array"
+    },
+    "bid_capacity_mw": {
+     "exclusiveMinimum": 0,
+     "title": "Bid Capacity Mw",
+     "type": "number"
+    },
+    "target_equity_irr": {
+     "title": "Target Equity Irr",
+     "type": "number"
+    },
+    "min_dscr_covenant": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Min Dscr Covenant"
+    },
+    "competitiveness_threshold": {
+     "maximum": 1,
+     "minimum": 0,
+     "title": "Competitiveness Threshold",
+     "type": "number"
+    },
+    "tender_interpretations": {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "title": "Tender Interpretations",
+     "type": "object"
+    },
+    "comparable_filter": {
+     "additionalProperties": true,
+     "title": "Comparable Filter",
+     "type": "object"
+    }
+   },
+   "required": [
+    "run_id",
+    "project_id",
+    "model_view",
+    "tariff_grid",
+    "bid_capacity_mw",
+    "target_equity_irr",
+    "competitiveness_threshold"
+   ],
+   "title": "SimulationRequest",
+   "type": "object"
+  },
+  "SimulationResult": {
+   "$defs": {
+    "ErrorCode": {
+     "enum": [
+      "FILE_EMPTY",
+      "FILE_TOO_LARGE",
+      "FILE_TYPE_MISMATCH",
+      "FILE_CORRUPT",
+      "FILE_ENCRYPTED",
+      "ZIP_BOMB_SUSPECTED",
+      "PDF_NO_TEXT_LAYER",
+      "LIMIT_EXCEEDED",
+      "MACROS_PRESENT",
+      "EXTERNAL_REFERENCE",
+      "CIRCULAR_REFERENCE",
+      "UNSUPPORTED_FUNCTION",
+      "CALC_ERROR_VALUE",
+      "CACHE_MISMATCH",
+      "ENGINE_TIMEOUT",
+      "ENGINE_FAILURE",
+      "INPUT_NOT_EDITABLE",
+      "GOAL_SEEK_NO_SOLUTION",
+      "MAPPING_AMBIGUOUS",
+      "MAPPING_MISSING",
+      "UNIT_AMBIGUOUS",
+      "TENDER_RULE_CONFLICT",
+      "TENDER_RULE_MISSING",
+      "INTERPRETATION_REQUIRED",
+      "INSUFFICIENT_HISTORY",
+      "DATA_QUALITY_BLOCKING",
+      "LLM_UNAVAILABLE",
+      "LLM_INVALID_OUTPUT",
+      "LLM_BUDGET_EXCEEDED",
+      "AGENT_STEP_LIMIT",
+      "UNGROUNDED_NUMBER",
+      "NOT_FOUND",
+      "UNAUTHENTICATED",
+      "CONFLICT",
+      "INTERNAL"
+     ],
+     "title": "ErrorCode",
+     "type": "string"
+    },
+    "IssueClass": {
+     "enum": [
+      "confirmed_defect",
+      "suspected_issue"
+     ],
+     "title": "IssueClass",
+     "type": "string"
+    },
+    "Recommendation": {
+     "additionalProperties": false,
+     "properties": {
+      "outcome": {
+       "enum": [
+        "BID_RANGE",
+        "NO_BID",
+        "INSUFFICIENT_EVIDENCE",
+        "BLOCKED"
+       ],
+       "title": "Outcome",
+       "type": "string"
+      },
+      "walk_away_tariff": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Walk Away Tariff"
+      },
+      "range_low": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range Low"
+      },
+      "range_high": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range High"
+      },
+      "binding_constraints": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Binding Constraints",
+       "type": "array"
+      },
+      "explanation": {
+       "title": "Explanation",
+       "type": "string"
+      },
+      "what_would_need_to_change": {
+       "items": {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       "title": "What Would Need To Change",
+       "type": "array"
+      }
+     },
+     "required": [
+      "outcome",
+      "explanation"
+     ],
+     "title": "Recommendation",
+     "type": "object"
+    },
+    "ReplayDisclosure": {
+     "additionalProperties": false,
+     "properties": {
+      "statement_template": {
+       "const": "Received an allocation in {k} of {n} comparable historical auctions under the stated replay assumptions.",
+       "default": "Received an allocation in {k} of {n} comparable historical auctions under the stated replay assumptions.",
+       "title": "Statement Template",
+       "type": "string"
+      },
+      "source_synthetic": {
+       "title": "Source Synthetic",
+       "type": "boolean"
+      },
+      "n_comparable": {
+       "title": "N Comparable",
+       "type": "integer"
+      },
+      "comparability_criteria": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Comparability Criteria",
+       "type": "array"
+      },
+      "historical_rule_differences": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Historical Rule Differences",
+       "type": "array"
+      },
+      "cni_examples_present": {
+       "title": "Cni Examples Present",
+       "type": "boolean"
+      },
+      "competitor_assumption": {
+       "default": "Historical final tariffs held fixed; no e-RA response to our bid is modelled.",
+       "title": "Competitor Assumption",
+       "type": "string"
+      },
+      "tie_assumption": {
+       "title": "Tie Assumption",
+       "type": "string"
+      },
+      "partial_allocation_assumption": {
+       "title": "Partial Allocation Assumption",
+       "type": "string"
+      },
+      "timing_limitations": {
+       "title": "Timing Limitations",
+       "type": "string"
+      },
+      "interpretations_used": {
+       "additionalProperties": {
+        "type": "string"
+       },
+       "title": "Interpretations Used",
+       "type": "object"
+      }
+     },
+     "required": [
+      "source_synthetic",
+      "n_comparable",
+      "comparability_criteria",
+      "historical_rule_differences",
+      "cni_examples_present",
+      "tie_assumption",
+      "partial_allocation_assumption",
+      "timing_limitations",
+      "interpretations_used"
+     ],
+     "title": "ReplayDisclosure",
+     "type": "object"
+    },
+    "RunStatus": {
+     "enum": [
+      "pending",
+      "running",
+      "succeeded",
+      "partial",
+      "blocked",
+      "failed",
+      "cancelled"
+     ],
+     "title": "RunStatus",
+     "type": "string"
+    },
+    "Severity": {
+     "enum": [
+      "info",
+      "low",
+      "medium",
+      "high",
+      "critical"
+     ],
+     "title": "Severity",
+     "type": "string"
+    },
+    "SimulationRequest": {
+     "additionalProperties": false,
+     "properties": {
+      "schema_version": {
+       "const": "1.0",
+       "default": "1.0",
+       "title": "Schema Version",
+       "type": "string"
+      },
+      "run_id": {
+       "format": "uuid",
+       "title": "Run Id",
+       "type": "string"
+      },
+      "project_id": {
+       "format": "uuid",
+       "title": "Project Id",
+       "type": "string"
+      },
+      "model_view": {
+       "enum": [
+        "original",
+        "corrected"
+       ],
+       "title": "Model View",
+       "type": "string"
+      },
+      "approved_patch_ids": {
+       "items": {
+        "format": "uuid",
+        "type": "string"
+       },
+       "title": "Approved Patch Ids",
+       "type": "array"
+      },
+      "input_overrides": {
+       "additionalProperties": {
+        "anyOf": [
+         {
+          "type": "number"
+         },
+         {
+          "type": "string"
+         }
+        ]
+       },
+       "title": "Input Overrides",
+       "type": "object"
+      },
+      "tariff_grid": {
+       "items": {
+        "type": "number"
+       },
+       "maxItems": 200,
+       "minItems": 1,
+       "title": "Tariff Grid",
+       "type": "array"
+      },
+      "bid_capacity_mw": {
+       "exclusiveMinimum": 0,
+       "title": "Bid Capacity Mw",
+       "type": "number"
+      },
+      "target_equity_irr": {
+       "title": "Target Equity Irr",
+       "type": "number"
+      },
+      "min_dscr_covenant": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Min Dscr Covenant"
+      },
+      "competitiveness_threshold": {
+       "maximum": 1,
+       "minimum": 0,
+       "title": "Competitiveness Threshold",
+       "type": "number"
+      },
+      "tender_interpretations": {
+       "additionalProperties": {
+        "type": "string"
+       },
+       "title": "Tender Interpretations",
+       "type": "object"
+      },
+      "comparable_filter": {
+       "additionalProperties": true,
+       "title": "Comparable Filter",
+       "type": "object"
+      }
+     },
+     "required": [
+      "run_id",
+      "project_id",
+      "model_view",
+      "tariff_grid",
+      "bid_capacity_mw",
+      "target_equity_irr",
+      "competitiveness_threshold"
+     ],
+     "title": "SimulationRequest",
+     "type": "object"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    },
+    "TariffPoint": {
+     "additionalProperties": false,
+     "properties": {
+      "tariff": {
+       "title": "Tariff",
+       "type": "number"
+      },
+      "allocations_k": {
+       "title": "Allocations K",
+       "type": "integer"
+      },
+      "comparable_n": {
+       "title": "Comparable N",
+       "type": "integer"
+      },
+      "expected_mw": {
+       "title": "Expected Mw",
+       "type": "number"
+      },
+      "equity_irr": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Equity Irr"
+      },
+      "min_dscr": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Min Dscr"
+      },
+      "meets_financial_targets": {
+       "anyOf": [
+        {
+         "type": "boolean"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Meets Financial Targets"
+      }
+     },
+     "required": [
+      "tariff",
+      "allocations_k",
+      "comparable_n",
+      "expected_mw"
+     ],
+     "title": "TariffPoint",
+     "type": "object"
+    },
+    "ValidationIssue": {
+     "additionalProperties": false,
+     "properties": {
+      "id": {
+       "format": "uuid",
+       "title": "Id",
+       "type": "string"
+      },
+      "severity": {
+       "$ref": "#/$defs/Severity"
+      },
+      "category": {
+       "title": "Category",
+       "type": "string"
+      },
+      "code": {
+       "anyOf": [
+        {
+         "$ref": "#/$defs/ErrorCode"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null
+      },
+      "issue_class": {
+       "$ref": "#/$defs/IssueClass"
+      },
+      "description": {
+       "title": "Description",
+       "type": "string"
+      },
+      "references": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "References",
+       "type": "array"
+      },
+      "evidence": {
+       "additionalProperties": true,
+       "title": "Evidence",
+       "type": "object"
+      },
+      "impact": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Impact"
+      },
+      "suggested_resolution": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Suggested Resolution"
+      },
+      "blocks": {
+       "items": {
+        "type": "string"
+       },
+       "title": "Blocks",
+       "type": "array"
+      }
+     },
+     "required": [
+      "id",
+      "severity",
+      "category",
+      "issue_class",
+      "description"
+     ],
+     "title": "ValidationIssue",
+     "type": "object"
+    },
+    "Verification": {
+     "enum": [
+      "verified_against_cache",
+      "recalculated_cache_mismatch",
+      "recalculated_no_cache",
+      "user_acknowledged",
+      "not_computable"
+     ],
+     "title": "Verification",
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "1.0",
+     "default": "1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "run_id": {
+     "format": "uuid",
+     "title": "Run Id",
+     "type": "string"
+    },
+    "project_id": {
+     "format": "uuid",
+     "title": "Project Id",
+     "type": "string"
+    },
+    "status": {
+     "$ref": "#/$defs/RunStatus"
+    },
+    "engine": {
+     "title": "Engine",
+     "type": "string"
+    },
+    "input_snapshot": {
+     "$ref": "#/$defs/SimulationRequest"
+    },
+    "points": {
+     "items": {
+      "$ref": "#/$defs/TariffPoint"
+     },
+     "title": "Points",
+     "type": "array"
+    },
+    "recommendation": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Recommendation"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "disclosure": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/ReplayDisclosure"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "limitations": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Limitations",
+     "type": "array"
+    },
+    "verification": {
+     "$ref": "#/$defs/Verification"
+    },
+    "blocking_issues": {
+     "items": {
+      "$ref": "#/$defs/ValidationIssue"
+     },
+     "title": "Blocking Issues",
+     "type": "array"
+    },
+    "duration_ms": {
+     "title": "Duration Ms",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "run_id",
+    "project_id",
+    "status",
+    "engine",
+    "input_snapshot",
+    "verification",
+    "duration_ms"
+   ],
+   "title": "SimulationResult",
+   "type": "object"
+  },
+  "AgentExecution": {
+   "$defs": {
+    "RunStatus": {
+     "enum": [
+      "pending",
+      "running",
+      "succeeded",
+      "partial",
+      "blocked",
+      "failed",
+      "cancelled"
+     ],
+     "title": "RunStatus",
+     "type": "string"
+    },
+    "SourceReference": {
+     "additionalProperties": false,
+     "properties": {
+      "source_id": {
+       "format": "uuid",
+       "title": "Source Id",
+       "type": "string"
+      },
+      "ref_type": {
+       "enum": [
+        "cell",
+        "range",
+        "sheet",
+        "defined_name",
+        "pdf_page",
+        "pdf_clause",
+        "table_row",
+        "table_cell",
+        "derived"
+       ],
+       "title": "Ref Type",
+       "type": "string"
+      },
+      "sheet": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Sheet"
+      },
+      "cell": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Cell"
+      },
+      "range": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Range"
+      },
+      "page": {
+       "anyOf": [
+        {
+         "minimum": 1,
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Page"
+      },
+      "clause": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Clause"
+      },
+      "row_index": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Row Index"
+      },
+      "column": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Column"
+      },
+      "excerpt": {
+       "anyOf": [
+        {
+         "maxLength": 600,
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Excerpt"
+      },
+      "derived_from": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "Derived From",
+       "type": "array"
+      },
+      "extractor": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Extractor"
+      }
+     },
+     "required": [
+      "source_id",
+      "ref_type"
+     ],
+     "title": "SourceReference",
+     "type": "object"
+    },
+    "ToolCall": {
+     "additionalProperties": false,
+     "properties": {
+      "tool": {
+       "title": "Tool",
+       "type": "string"
+      },
+      "arguments": {
+       "additionalProperties": true,
+       "title": "Arguments",
+       "type": "object"
+      },
+      "status": {
+       "enum": [
+        "ok",
+        "rejected",
+        "error"
+       ],
+       "title": "Status",
+       "type": "string"
+      },
+      "result_summary": {
+       "additionalProperties": true,
+       "title": "Result Summary",
+       "type": "object"
+      },
+      "references": {
+       "items": {
+        "$ref": "#/$defs/SourceReference"
+       },
+       "title": "References",
+       "type": "array"
+      },
+      "error": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "title": "Error"
+      },
+      "duration_ms": {
+       "title": "Duration Ms",
+       "type": "integer"
+      }
+     },
+     "required": [
+      "tool",
+      "arguments",
+      "status",
+      "duration_ms"
+     ],
+     "title": "ToolCall",
+     "type": "object"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "1.0",
+     "default": "1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "run_id": {
+     "format": "uuid",
+     "title": "Run Id",
+     "type": "string"
+    },
+    "project_id": {
+     "format": "uuid",
+     "title": "Project Id",
+     "type": "string"
+    },
+    "user_request": {
+     "maxLength": 4000,
+     "title": "User Request",
+     "type": "string"
+    },
+    "tool_calls": {
+     "items": {
+      "$ref": "#/$defs/ToolCall"
+     },
+     "maxItems": 12,
+     "title": "Tool Calls",
+     "type": "array"
+    },
+    "answer": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Answer"
+    },
+    "references": {
+     "items": {
+      "$ref": "#/$defs/SourceReference"
+     },
+     "title": "References",
+     "type": "array"
+    },
+    "ungrounded_numbers": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Ungrounded Numbers",
+     "type": "array"
+    },
+    "status": {
+     "$ref": "#/$defs/RunStatus"
+    },
+    "model": {
+     "title": "Model",
+     "type": "string"
+    },
+    "input_tokens": {
+     "default": 0,
+     "title": "Input Tokens",
+     "type": "integer"
+    },
+    "output_tokens": {
+     "default": 0,
+     "title": "Output Tokens",
+     "type": "integer"
+    },
+    "estimated_cost_usd": {
+     "default": 0.0,
+     "title": "Estimated Cost Usd",
+     "type": "number"
+    },
+    "errors": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Errors",
+     "type": "array"
+    },
+    "duration_ms": {
+     "title": "Duration Ms",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "run_id",
+    "project_id",
+    "user_request",
+    "status",
+    "model",
+    "duration_ms"
+   ],
+   "title": "AgentExecution",
+   "type": "object"
+  },
+  "ApiError": {
+   "$defs": {
+    "ErrorCode": {
+     "enum": [
+      "FILE_EMPTY",
+      "FILE_TOO_LARGE",
+      "FILE_TYPE_MISMATCH",
+      "FILE_CORRUPT",
+      "FILE_ENCRYPTED",
+      "ZIP_BOMB_SUSPECTED",
+      "PDF_NO_TEXT_LAYER",
+      "LIMIT_EXCEEDED",
+      "MACROS_PRESENT",
+      "EXTERNAL_REFERENCE",
+      "CIRCULAR_REFERENCE",
+      "UNSUPPORTED_FUNCTION",
+      "CALC_ERROR_VALUE",
+      "CACHE_MISMATCH",
+      "ENGINE_TIMEOUT",
+      "ENGINE_FAILURE",
+      "INPUT_NOT_EDITABLE",
+      "GOAL_SEEK_NO_SOLUTION",
+      "MAPPING_AMBIGUOUS",
+      "MAPPING_MISSING",
+      "UNIT_AMBIGUOUS",
+      "TENDER_RULE_CONFLICT",
+      "TENDER_RULE_MISSING",
+      "INTERPRETATION_REQUIRED",
+      "INSUFFICIENT_HISTORY",
+      "DATA_QUALITY_BLOCKING",
+      "LLM_UNAVAILABLE",
+      "LLM_INVALID_OUTPUT",
+      "LLM_BUDGET_EXCEEDED",
+      "AGENT_STEP_LIMIT",
+      "UNGROUNDED_NUMBER",
+      "NOT_FOUND",
+      "UNAUTHENTICATED",
+      "CONFLICT",
+      "INTERNAL"
+     ],
+     "title": "ErrorCode",
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "properties": {
+    "code": {
+     "$ref": "#/$defs/ErrorCode"
+    },
+    "message": {
+     "title": "Message",
+     "type": "string"
+    },
+    "details": {
+     "additionalProperties": true,
+     "title": "Details",
+     "type": "object"
+    },
+    "request_id": {
+     "title": "Request Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "code",
+    "message",
+    "request_id"
+   ],
+   "title": "ApiError",
+   "type": "object"
+  }
+ }
+}

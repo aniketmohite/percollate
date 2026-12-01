@@ -1,0 +1,217 @@
+{
+  "model": "gpt-5.4-mini",
+  "cost_usd": 0.036541000000000004,
+  "verified": [
+    {
+      "title": "Financial closure deadline is stated relative to SCSD, but exact date depends on other clauses and extensions",
+      "type": "ambiguity",
+      "explanation": "The tender states the financial closure deadline relative to the SCSD/extended SCSD, but does not give a standalone calendar date; the actual date changes with any extension, which can affect bid planning.",
+      "quotes": [
+        {
+          "page": 28,
+          "clause": "20.6",
+          "quote": "The Projects shall achieve Financial Closure by the date as on 6 months prior to the SCSD/ extended SCSD."
+        },
+        {
+          "page": 17,
+          "clause": "9.2",
+          "quote": "The Scheduled Commencement of Supply Date (SCSD) for supplying power from the full Project capacity shall be the date as on 24 months from the Effective Date of the PPA"
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Success charges payment depends on a later clause not reproduced here, creating a deferred reference",
+      "type": "wrong_reference",
+      "explanation": "The payment timeline for the second installment is tied to Clause 20.4, but the document also says the relevant deadline can shift with holidays and later extensions. The requirement is therefore not fully self-contained in the extracted text.",
+      "quotes": [
+        {
+          "page": 25,
+          "clause": "18.1",
+          "quote": "remaining 50% amount (i.e. the 2 nd installment of the Success Charges) shall be paid prior to the deadline as per Clause 20.4 of the RfS."
+        },
+        {
+          "page": 25,
+          "clause": "18.1",
+          "quote": "In case of any of the above deadline being a holiday, the next working day in SECI will be the deadline for payment of Success Charges."
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "PPA signing deadline and penalties are tied to Clause 20.4, but that clause is externally deferred and partially missing",
+      "type": "missing_information",
+      "explanation": "The excerpt says the bidder must submit documents within 30 days of SECI's intimation and that delay charges apply, but the operative deadline is defined in Clause 20.4 and related provisions, which are only partly visible here.",
+      "quotes": [
+        {
+          "page": 28,
+          "clause": "20.4",
+          "quote": "The Bidder shall be required to submit the necessary documents, including the 2 nd instalment of Success Charges and the PBG as required prior to PPA signing, within 30 days of the above intimation issued by SECI."
+        },
+        {
+          "page": 28,
+          "clause": "20.4",
+          "quote": "In case of delay in submission of the requisite documents/2 nd instalment of Success Charges/ PBG and/or signing of PPA by the Successful Bidder, delay charges @ Rs. 1000/MW/day + applicable GST corresponding to the unsigned PPA capacity shall be levied on the Bidder on per-day basis"
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Reverse auction shortening rule is internally conditional and can change outcomes in borderline cases",
+      "type": "ambiguity",
+      "explanation": "The auction eligibility rule says the H1 bidder will be eliminated when 0.8\u00d7S exceeds 700 MW, but also says no elimination happens if multiple H1 bidders exist or if minimum shortlisted bidders would fall below 3. This makes the number of bidders eligible uncertain until after ranking and capacity checks.",
+      "quotes": [
+        {
+          "page": 50,
+          "clause": "40.2",
+          "quote": "In case more than one bidder is ranked as \"H1\" bidder, no elimination will take place at this stage."
+        },
+        {
+          "page": 50,
+          "clause": "40.2",
+          "quote": "In the contradictory scenario, no elimination will take place at this stage."
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Eligibility shortlisting example does not clearly follow the stated formula in all scenarios",
+      "type": "inconsistent_example",
+      "explanation": "The illustrative scenarios show different values for n and T, but the example formatting is hard to reconcile with the preceding formula and thresholds. The text does not clearly explain how the illustrated shortlist numbers map to the rule in every case.",
+      "quotes": [
+        {
+          "page": 50,
+          "clause": "40.2",
+          "quote": "Accordingly, the no. of bidders shortlisted for e-RA, i.e., \"n\" = \"T\""
+        },
+        {
+          "page": 50,
+          "clause": "40.2",
+          "quote": "Accordingly, the no. of bidders shortlisted for e-RA, i.e., \"n\" = \"T\"-1"
+        },
+        {
+          "page": 51,
+          "clause": "40.2",
+          "quote": "* n = T-1 as per the above formula"
+        },
+        {
+          "page": 51,
+          "clause": "40.2",
+          "quote": "* n = T as per the above formula"
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Successful bidder selection range can alter award quantity depending on tie-breaking and timestamp rules",
+      "type": "ambiguity",
+      "explanation": "The award rule allows bids within L1 + 2% to qualify, but then limits total capacity to S and uses timestamp preference in ties. This can change the final award outcome even among equal tariffs.",
+      "quotes": [
+        {
+          "page": 52,
+          "clause": "41.2",
+          "quote": "The bidders whose quoted Tariff fall within the range of (and including) the lowest tariff (L1 tariff) + 2% of the L1 tariff"
+        },
+        {
+          "page": 52,
+          "clause": "41.2",
+          "quote": "they will be considered in the chronological order of their last quoted tariff during the e-RA with preference to be given to that Bidder who has quoted his last tariff during the e-RA, earlier than others."
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Partial-capacity acceptance rule can force or permit refusal based on an unclear 50% threshold",
+      "type": "ambiguity",
+      "explanation": "The tender says the last successful bidder may refuse partial capacity if it is below 50% of the bid, but must accept it if it is at least 50%. This threshold can materially alter final award and is only partly clarified by the note on minimum 50 MW.",
+      "quotes": [
+        {
+          "page": 53,
+          "clause": "41.4",
+          "quote": "In case the partial capacity offered to the last Successful Bidder as per Cl. 41.2 above, is lower than 50% of the total quoted capacity by such Bidder, the Bidder shall have an option to refuse such offered partial capacity"
+        },
+        {
+          "page": 53,
+          "clause": "41.5",
+          "quote": "it shall be mandatory for the last Bidder to accept the partial capacity offered against its quoted capacity"
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "E-reverse auction business rules say details will be intimated later, deferring key parameters elsewhere",
+      "type": "missing_information",
+      "explanation": "The reverse-auction parameters table explicitly says the date and time will be communicated later, so the tender text here does not provide the actual auction schedule.",
+      "quotes": [
+        {
+          "page": 115,
+          "clause": "1",
+          "quote": "Date and Time of Reverse-Auction Bidding Event Eligible Bidders"
+        },
+        {
+          "page": 115,
+          "clause": "11",
+          "quote": "To be intimated Later to"
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Instruction to use non-disclosure and contact routes may conflict with earlier notice requirements if read broadly",
+      "type": "ambiguity",
+      "explanation": "The text says technical queries must be routed to SECI contacts and that no queries are entertained during reverse auction, while also requiring advance notices and acceptance responses. The boundary between permitted operational communication and prohibited queries is not fully clear.",
+      "quotes": [
+        {
+          "page": 114,
+          "clause": "11",
+          "quote": "Technical and other non-commercial queries (not impacting price) can only be routed to the SECI contact personnel indicated in the RfS document."
+        },
+        {
+          "page": 115,
+          "clause": "11",
+          "quote": "No queries shall be entertained while Reverse Auction is in progress."
+        },
+        {
+          "page": 17,
+          "clause": "9.2",
+          "quote": "In cases of early part or full commencement of supply of power, the SPD shall give fifteen (15) days advance notice to both Buying Entity and SECI regarding the advance commissioning of full or part capacity."
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    },
+    {
+      "title": "Clause references to 20.4 and 39.2 point to partially missing or external material",
+      "type": "wrong_reference",
+      "explanation": "Several provisions depend on clauses not fully present in the excerpt, making them hard to apply without the omitted sections. This is especially relevant for PPA signing and shortlist eligibility.",
+      "quotes": [
+        {
+          "page": 25,
+          "clause": "18.1",
+          "quote": "remaining 50% amount (i.e. the 2 nd installment of the Success Charges) shall be paid prior to the deadline as per Clause 20.4 of the RfS."
+        },
+        {
+          "page": 49,
+          "clause": "40.2",
+          "quote": "provided their rank is equal to or less than n th Bidder as mentioned in Clause 39.2 of the RfS"
+        }
+      ],
+      "source": "ai_review",
+      "status": "suggested"
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Reverse auction extension rule relies on a 'predefined time-duration' that is not defined in this excerpt",
+      "why": "one or more quotations not found in the document"
+    }
+  ]
+}

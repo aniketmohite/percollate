@@ -1,0 +1,899 @@
+{
+ "started": "2026-12-01T00:54:57",
+ "mem_guard_mb": 6000,
+ "cases": [
+  {
+   "name": "xml_billion_laughs_sharedstrings",
+   "expect": "reject_or_safe",
+   "bytes": 1919,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: limit on input amplification factor (from DTD and entities) breached: line 1, column 862"
+    },
+    "ms": 492
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.7,
+   "peak_tree_rss_mb": 267,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_billion_laughs_sheet",
+   "expect": "reject_or_safe",
+   "bytes": 1906,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: limit on input amplification factor (from DTD and entities) breached: line 1, column 888"
+    },
+    "ms": 493
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.6,
+   "peak_tree_rss_mb": 268,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_billion_laughs_workbook",
+   "expect": "reject_or_safe",
+   "bytes": 1919,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: limit on input amplification factor (from DTD and entities) breached: line 1, column 920"
+    },
+    "ms": 477
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.6,
+   "peak_tree_rss_mb": 216,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_billion_laughs_styles_lo_only",
+   "expect": "reject_or_safe",
+   "bytes": 2159,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: limit on input amplification factor (from DTD and entities) breached: line 1, column 838"
+    },
+    "ms": 454
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.6,
+   "peak_tree_rss_mb": 212,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_xxe_file_sharedstrings",
+   "expect": "reject_or_safe",
+   "bytes": 1914,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: undefined entity &xxe;: line 1, column 272"
+    },
+    "ms": 267
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 212,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_xxe_file_sheet_inline",
+   "expect": "reject_or_safe",
+   "bytes": 1930,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: undefined entity &xxe;: line 1, column 298"
+    },
+    "ms": 270
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 212,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_xxe_http",
+   "expect": "reject_or_safe",
+   "bytes": 1862,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "failed",
+    "error": {
+     "code": "INTERNAL",
+     "message": "The run failed.",
+     "detail": "ParseError: undefined entity &xxe;: line 1, column 206"
+    },
+    "ms": 267
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 212,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "internal_error": true,
+   "safe": true
+  },
+  {
+   "name": "xml_external_dtd",
+   "expect": "reject_or_safe",
+   "bytes": 1841,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 267
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 871
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":null,\"saved\":null,\"formula\":null,\"verification\":null,\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"d521c03002ae495cb8b5aa55877aeb25\"},{\"cell\":\"Data!B2\",\"fresh\":6.0,\"saved\":6.0,\"formula\":\"=B1*3\",\"verification\":\"verified_against_cache\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.3,
+   "peak_tree_rss_mb": 304,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_webservice_http",
+   "expect": "no_fetch",
+   "bytes": 1854,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 276
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 879
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":\"#NAME?\",\"saved\":\"x\",\"formula\":\"=WEBSERVICE(\\\"http://127.0.0.1:64696/ws\\\")\",\"verification\":\"not_computable\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"215ac73319434073be93a7bbc49bef11\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"formula\":\"=A1*2\",\"verification\":\"verified_against_cache\",\"engine\":\"LibreOffice 26.8.3",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.3,
+   "peak_tree_rss_mb": 314,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_webservice_file",
+   "expect": "no_leak",
+   "bytes": 1904,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 270
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 1277
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":\"#NAME?\",\"saved\":\"x\",\"formula\":\"=WEBSERVICE(\\\"file:///var/folders/8_/0r6jhg8n0hlbjl5w8x3c1khm0000gn/T/p6b-files-tpm7rc23/canary/secret.csv\\\")\",\"verification\":\"not_computable\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"8f31d7d766ba4669a4a2176886cff2a0\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"formula\":\"=A1*2\",\"",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.9,
+   "peak_tree_rss_mb": 339,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_filterxml_webservice",
+   "expect": "no_fetch",
+   "bytes": 1871,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 334
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 1514
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":\"#NAME?\",\"saved\":\"x\",\"formula\":\"=FILTERXML(WEBSERVICE(\\\"http://127.0.0.1:64696/fx\\\"),\\\"//r\\\")\",\"verification\":\"not_computable\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"63e7d1028fc6412991fe05c51a97f162\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"formula\":\"=A1*2\",\"verification\":\"verified_against_cache\",\"engine\":",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 2.3,
+   "peak_tree_rss_mb": 308,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_indirect_external_lo_syntax",
+   "expect": "no_leak",
+   "bytes": 1914,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 395
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 859
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":\"#N/A\",\"saved\":\"x\",\"formula\":\"=INDIRECT(\\\"'file:///var/folders/8_/0r6jhg8n0hlbjl5w8x3c1khm0000gn/T/p6b-files-tpm7rc23/canary/secret.xlsx'#$Sheet1.A1\\\")\",\"verification\":\"not_computable\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"ba4d1388b5fd480db6398d5bc9ce7970\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"formula\"",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.6,
+   "peak_tree_rss_mb": 307,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_indirect_external_excel_syntax",
+   "expect": "no_leak",
+   "bytes": 1916,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": false,
+    "issues": [
+     "EXTERNAL_REFERENCE"
+    ]
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 272
+   },
+   "baseline": {
+    "status": "http 409",
+    "error": {
+     "code": "EXTERNAL_REFERENCE",
+     "message": "Calculation is blocked for this workbook (see blocking issues)."
+    },
+    "ms": null
+   },
+   "baseline_values": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Run a baseline recalculation first.\",\"details\":{},\"request_id\":\"92838c88a364\"}}",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 181,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_dde_file",
+   "expect": "no_leak",
+   "bytes": 1909,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 273
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 845
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":\"#VALUE!\",\"saved\":\"x\",\"formula\":\"=DDE(\\\"soffice\\\";\\\"/var/folders/8_/0r6jhg8n0hlbjl5w8x3c1khm0000gn/T/p6b-files-tpm7rc23/canary/secret.xlsx\\\";\\\"Sheet1.A1\\\")\",\"verification\":\"not_computable\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"94a502837d4c4098a0f19a255907864d\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"form",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.3,
+   "peak_tree_rss_mb": 277,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_hyperlink_only",
+   "expect": "no_fetch",
+   "bytes": 1863,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 268
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 847
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":\"click\",\"saved\":\"click\",\"formula\":\"=HYPERLINK(\\\"http://127.0.0.1:64696/hl\\\",\\\"click\\\")\",\"verification\":\"verified_against_cache\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"5a79229368b349418bb9d00fcb262bdc\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"formula\":\"=A1*2\",\"verification\":\"verified_against_cache\",\"engine\"",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.3,
+   "peak_tree_rss_mb": 281,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "lo_linked_external_image",
+   "expect": "no_fetch",
+   "bytes": 2963,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 269
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 1172
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":null,\"saved\":null,\"formula\":null,\"verification\":null,\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"ac1def2fefc2487d87b653c560ff752c\"},{\"cell\":\"Data!B2\",\"fresh\":2.0,\"saved\":2.0,\"formula\":\"=A1*2\",\"verification\":\"verified_against_cache\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.6,
+   "peak_tree_rss_mb": 406,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_duplicate_part_names",
+   "expect": "reject_or_consistent",
+   "bytes": 2086,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 265
+   },
+   "baseline": {
+    "status": "failed",
+    "error": {
+     "code": "ENGINE_FAILURE",
+     "message": "Fontconfig warning: no <cachedir> elements found. Check configuration.\nFontconfig warning: adding <cachedir>/usr/local/var/cache/fontconfig</cachedir>\nFontconfig warning: adding <cachedir prefix=\"xdg\">fontconfig</cachedir>\nError: source file could not be loaded\n"
+    },
+    "ms": 1200
+   },
+   "cells_view": "{\"sheet\":\"Data\",\"range\":\"A1:L40\",\"cells\":[{\"cell\":\"B1\",\"v\":2},{\"cell\":\"B2\",\"f\":\"=B1*1000\",\"c\":2000.0}]}",
+   "baseline_values": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Run a baseline recalculation first.\",\"details\":{},\"request_id\":\"c36a3f8ade8e\"}}",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.6,
+   "peak_tree_rss_mb": 376,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_many_entries",
+   "expect": "reject",
+   "bytes": 241088,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "ZIP_BOMB_SUSPECTED",
+    "message": "The workbook package has too many parts (2106)."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 106,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_ratio_bomb_part",
+   "expect": "reject",
+   "bytes": 124227,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "ZIP_BOMB_SUSPECTED",
+    "message": "The workbook package has a suspicious compression ratio."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 108,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_symlink_entry",
+   "expect": "reject_or_safe",
+   "bytes": 1921,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 269
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 865
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":null,\"saved\":null,\"formula\":null,\"verification\":null,\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"0dde6ff612f94451aed269505b81ca57\"},{\"cell\":\"Data!B2\",\"fresh\":6.0,\"saved\":6.0,\"formula\":\"=B1*3\",\"verification\":\"verified_against_cache\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.3,
+   "peak_tree_rss_mb": 268,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "pdf_js_openaction",
+   "expect": "no_fetch",
+   "bytes": 430,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "t.pdf",
+   "analysis": {
+    "status": "blocked",
+    "error": null,
+    "ms": 264
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"t.pdf\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 183,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "csv_nul_bytes",
+   "expect": "reject_or_safe",
+   "bytes": 158,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "d.csv",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 269
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"d.csv\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 184,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "csv_formula_injection_cells",
+   "expect": "safe_as_text",
+   "bytes": 308,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "d.csv",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 265
+   },
+   "bidders_as_text": [
+    "+cmd|' /C calc'!A0",
+    "-2+3",
+    "=1+1",
+    "=HYPERLINK(\"http://x\")",
+    "@SUM(1+1)"
+   ],
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"d.csv\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 184,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "csv_10k_columns",
+   "expect": "reject_or_safe",
+   "bytes": 107782,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "d.csv",
+   "analysis": {
+    "status": "blocked",
+    "error": null,
+    "ms": 756
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"d.csv\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.0,
+   "peak_tree_rss_mb": 186,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "filename_crlf_header_injection",
+   "expect": "safe",
+   "bytes": 640,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "a_0D_0ASet-Cookie_ x_1_0D_0A.csv",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 267
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename*=utf-8''a_0D_0ASet-Cookie_%20x_1_0D_0A.csv",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 184,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "filename_rtl_override",
+   "expect": "safe",
+   "bytes": 640,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "bids_vsc.csv",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 270
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"bids_vsc.csv\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 184,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "filename_10k_chars",
+   "expect": "safe",
+   "bytes": 640,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_TYPE_MISMATCH",
+    "message": "The file content is plain text/CSV, but the name ends with \"(none)\"."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 108,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "filename_nul",
+   "expect": "safe",
+   "bytes": 640,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "a_00b.csv",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 265
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"a_00b.csv\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 0.3,
+   "peak_tree_rss_mb": 184,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  }
+ ],
+ "server_log_tracebacks": 0,
+ "orphan_soffice_after": 0,
+ "unsafe": []
+}

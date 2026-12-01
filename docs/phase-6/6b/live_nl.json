@@ -1,0 +1,712 @@
+{
+ "label": "phase6b-nl",
+ "mode": "nl",
+ "started_at": "2026-12-01T03:51:29",
+ "budget_before": 2.842597,
+ "cases": {
+  "N1a_assumption": {
+   "question": "What tariff does the financial model currently assume?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_assumptions"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_assumptions",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.003529,
+   "input_tokens": 10279,
+   "output_tokens": 50,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The financial model currently assumes a tariff of **INR 2.48/kWh**. [workbook value] [Inputs!C6]",
+   "recorded_at": "2026-12-01T03:52:35"
+  },
+  "N1b_assumption": {
+   "question": "which PPA rate is the workbook running with at the moment?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_assumptions"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_assumptions",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001919,
+   "input_tokens": 10287,
+   "output_tokens": 56,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The workbook is currently running with a PPA rate of **2.48 INR/kWh**. [workbook value] `Inputs!C6` (\u201cPPA rate\u201d)",
+   "recorded_at": "2026-12-01T03:52:38"
+  },
+  "N2a_metric": {
+   "question": "What is the equity IRR in the model?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001935,
+   "input_tokens": 10169,
+   "output_tokens": 79,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The model\u2019s equity IRR is **0.155489063754057** [workbook value], i.e. **15.5489063754057%** by fraction-to-percent interpretation.\n\nEvidence: **Results!C5** (\u201cLevered IRR\u201d), fresh recalculation matched saved value.",
+   "recorded_at": "2026-12-01T03:52:41"
+  },
+  "N2b_metric": {
+   "question": "how much do the shareholders make on this project - the levered return, I mean?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.002046,
+   "input_tokens": 10185,
+   "output_tokens": 101,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The shareholders\u2019 levered return is the **Equity IRR: 15.55%** [workbook value].\n\nEvidence:\n- `Results!C5` = **0.155489063754057** \u2192 \u201cLevered IRR\u201d / Equity IRR [workbook value, fresh recalculation]\n\nIf you want, I can also show the minimum DSCR and project IRR alongside it.",
+   "recorded_at": "2026-12-01T03:52:45"
+  },
+  "N3a_whatif": {
+   "question": "What would the equity IRR be if the tariff were 2.60?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "run_financial_scenario"
+   ],
+   "tool_history": [
+    {
+     "tool": "run_financial_scenario",
+     "arguments": {
+      "inputs": {
+       "tariff": {
+        "value": 2.6,
+        "representation": "as_stored"
+       }
+      },
+      "outputs": [
+       "equity_irr"
+      ],
+      "view": "original"
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001503,
+   "input_tokens": 9347,
+   "output_tokens": 120,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The equity IRR would be **0.173006616577135** [fresh recalculation].\n\nEvidence:\n- Scenario input: `Inputs!C6 = 2.6`\n- Output: `Results!C5 = 0.173006616577135`\n\nLimitations:\n- This is from a fresh LibreOffice recalculation of an isolated copy, so it has no saved-reference verification.",
+   "recorded_at": "2026-12-01T03:52:51"
+  },
+  "N3b_whatif": {
+   "question": "suppose we quote 2.6 rupees a unit instead - where does the levered IRR land?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "run_financial_scenario"
+   ],
+   "tool_history": [
+    {
+     "tool": "run_financial_scenario",
+     "arguments": {
+      "inputs": {
+       "tariff": {
+        "value": 2.6,
+        "representation": "as_stored"
+       }
+      },
+      "outputs": [
+       "equity_irr"
+      ],
+      "view": "original"
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.00173,
+   "input_tokens": 9363,
+   "output_tokens": 168,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "At a tariff of 2.6 rupees/unit, the levered IRR lands at 0.173006616577135, i.e. 17.3006616577135% [fresh recalculation].\n\nEvidence: scenario set `Inputs!C6 = 2.6`; output `Results!C5 = 0.173006616577135` from `run_financial_scenario` run `465a06cfa8b64011a7b8be5e43ee59a5`.\n\nLimitations: this is the model\u2019s recalculated result for the scenario, not a saved workbook value.",
+   "recorded_at": "2026-12-01T03:52:58"
+  },
+  "N4a_goalseek": {
+   "question": "What tariff gives a 16% equity IRR?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "find_target_value"
+   ],
+   "tool_history": [
+    {
+     "tool": "find_target_value",
+     "arguments": {
+      "input": "tariff",
+      "output": "equity_irr",
+      "target": 0.16,
+      "lower": 0.0,
+      "upper": 100.0,
+      "tolerance": 1e-06,
+      "view": "original"
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001682,
+   "input_tokens": 9442,
+   "output_tokens": 144,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "A tariff of **2.5109917379927214** gives a **16% equity IRR**.\n\nEvidence: `Inputs!C6` \u2192 `Results!C5`, target `0.16`, solution `2.5109917379927214`, achieved `0.159999998003195` [fresh recalculation].\n\nLimitations: the tool reports this as the converged root over the search domain `[0, 100]`.",
+   "recorded_at": "2026-12-01T03:53:14"
+  },
+  "N4b_goalseek": {
+   "question": "how low can our tariff go while equity still earns 16 percent?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "find_target_value"
+   ],
+   "tool_history": [
+    {
+     "tool": "find_target_value",
+     "arguments": {
+      "input": "tariff",
+      "output": "equity_irr",
+      "target": 0.16,
+      "lower": 0.0,
+      "upper": 100.0,
+      "tolerance": 1e-06,
+      "view": "original"
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001761,
+   "input_tokens": 9446,
+   "output_tokens": 161,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Your tariff can go down to **2.5109917379927214** while equity still earns **16%**.\n\nEvidence:\n- **Find-target run**: `tariff` \u2192 `equity_irr`\n- Target: **0.16**\n- Solution: **2.5109917379927214**\n- Achieved equity IRR: **0.159999998003195**\n- Residual: **-1.996804999127022e-09**\n\nProvenance: **[fresh recalculation]**",
+   "recorded_at": "2026-12-01T03:53:30"
+  },
+  "N5a_tender": {
+   "question": "What is the bid security (EMD) per MW in the tender?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_tender_requirement"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_tender_requirement",
+     "arguments": {
+      "id": "emd_per_mw"
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001533,
+   "input_tokens": 9478,
+   "output_tokens": 105,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The tender sets the bid security (EMD) at **INR 800,000 per MW**. [tender p.21 cl.16.1]\n\nEvidence: \u201cEarnest Money Deposit (EMD) for an amount of INR 8,00,000/MW \u2026 per Project\u201d on **PDF p.21 cl.16.1** (printed page 20).",
+   "recorded_at": "2026-12-01T03:53:33"
+  },
+  "N5b_tender": {
+   "question": "how much earnest money would we need to put up for a 200 MW bid?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "check_bid_compliance"
+   ],
+   "tool_history": [
+    {
+     "tool": "check_bid_compliance",
+     "arguments": {
+      "capacity_mw": 200.0,
+      "tariff": null
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.003716,
+   "input_tokens": 12148,
+   "output_tokens": 145,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "For a 200 MW bid, the earnest money deposit is **INR 16.00 crore**. [tender p.21 cl.16.1]\n\nEvidence:\n- Tender requirement: **EMD = INR 8,00,000/MW** [PDF p.21 cl.16.1]\n- Sized by the compliance check for **200 MW**: **INR 16.00 crore** [tool result from `check_bid_compliance`]\n\nIf you want, I can also give the **performance bank guarantee** and **success charge** for 200 MW.",
+   "recorded_at": "2026-12-01T03:53:37"
+  },
+  "N6a_replay": {
+   "question": "At 200 MW, in how many of the comparable past auctions would a tariff of 2.54 have won capacity?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "replay_bid"
+   ],
+   "tool_history": [
+    {
+     "tool": "replay_bid",
+     "arguments": {
+      "tariff": 2.54,
+      "trace_auction_id": null,
+      "capacity_mw": 200.0,
+      "tie_policy": null
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001846,
+   "input_tokens": 9943,
+   "output_tokens": 97,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "At 200 MW, a tariff of 2.54 would have won capacity in **7 of 13** comparable past auctions.\n\nEvidence: `replay_bid` returned `k=7`, `n=13`, with the statement \u201cReceived an allocation in 7 of 13 comparable historical auctions under the stated replay assumptions.\u201d",
+   "recorded_at": "2026-12-01T03:53:40"
+  },
+  "N6b_replay": {
+   "question": "if we had gone in at 2.54 for 200 MW historically, how often would we have got an award?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "replay_bid"
+   ],
+   "tool_history": [
+    {
+     "tool": "replay_bid",
+     "arguments": {
+      "tariff": 2.54,
+      "trace_auction_id": null,
+      "capacity_mw": 200.0,
+      "tie_policy": null
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.002057,
+   "input_tokens": 9943,
+   "output_tokens": 144,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": [
+     "instruction-like text removed from the answer"
+    ]
+   },
+   "answer": "[removed: instruction-like text] Evidence: `replay_bid` returned `n = 13`, `k_low = 7`, `k_high = 7`, and the statement \u201cReceived an allocation in 7 of 13 comparable historical auctions under the stated replay assumptions.\u201d  Notes: - This is a historical replay result, not a probability. - The tool also shows 6 losses and 7 full-award outcomes; no partial awards occurred.",
+   "recorded_at": "2026-12-01T03:53:44"
+  },
+  "N7a_recommend": {
+   "question": "What tariff range should we bid?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_readiness",
+    "get_bid_recommendation"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_readiness",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_bid_recommendation",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.005666,
+   "input_tokens": 18375,
+   "output_tokens": 251,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Bid **between 2.50 and 2.54 INR/kWh**.\n\nEvidence:\n- Recommendation: **BID_RANGE**\n- Walk-away tariff: **2.50 INR/kWh**\n- Recommended range: **2.50\u20132.54 INR/kWh**\n- At **2.50**, the model returns equity IRR **15.84%** and minimum DSCR **1.491**\n- At **2.54**, the bid received an allocation in **7 of 13** comparable historical auctions under the stated replay assumptions\n\nProvenance: [fresh recalculation] via `get_bid_recommendation`, based on the saved bid settings from `get_bid_readiness`:\n- capacity **200.0 MW**\n- target equity IRR **0.15767**\n- competitiveness threshold **0.5**\n- tie policy **lose**\n- comparable auctions **13**\n\nLimitations:\n- Competitiveness is reported as **k of n comparable historical auctions**, not a probability.\n- The auction history is synthetic and not fully like-for-like.",
+   "recorded_at": "2026-12-01T03:53:50"
+  },
+  "N7b_recommend": {
+   "question": "give me your bottom line: what should we quote?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_recommendation"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_recommendation",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.005021,
+   "input_tokens": 13247,
+   "output_tokens": 252,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Bottom line: quote **INR 2.50\u20132.54/kWh** at **200 MW**. The **walk-away tariff is INR 2.50/kWh**.  \n\nEvidence:\n- At **2.50**, the model gives **equity IRR 15.84%** and **minimum DSCR 1.491**; it received an allocation in **12 of 13** comparable historical auctions under the stated replay assumptions.\n- At **2.54**, it received an allocation in **7 of 13** comparable historical auctions; this is the top of the recommended bid range.\n- The recommendation is **BID_RANGE** with binding constraints:\n  - **equity IRR \u2265 15.77%**\n  - **allocation in \u2265 50% of comparable auctions**\n\nProvenance: **[fresh recalculation / replay]** via the bid recommendation tool, run **f14cf65122774178a8fe99836180883f**.\n\nLimitation:\n- Competitiveness is against **13 synthetic comparable historical auctions** under the stated replay assumptions, with **ties assumed lost**.",
+   "recorded_at": "2026-12-01T03:53:55"
+  },
+  "N8a_compliance": {
+   "question": "Is a 45 MW bid allowed under the tender?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "check_bid_compliance"
+   ],
+   "tool_history": [
+    {
+     "tool": "check_bid_compliance",
+     "arguments": {
+      "capacity_mw": 45.0,
+      "tariff": null
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.004138,
+   "input_tokens": 12136,
+   "output_tokens": 241,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "No. A 45 MW bid is not allowed under the tender.\n\nEvidence:\n- Minimum bid size is 50 MW, and 45 MW fails that requirement. [tender p.9 cl. 5.1]\n- The bid size must be in multiples of 10 MW, and 45 MW is not a valid multiple. [tender p.9 cl. 5.1]\n\nAdditional tender facts at 45 MW:\n- Maximum bid size is 700 MW, so 45 MW is below the cap. [tender p.9 cl. 5.1]\n- EMD/PBG sizing at 45 MW would be INR 3.60 crore and INR 9.00 crore respectively, but that does not fix the eligibility failures. [tender p.21 cl. 16.1; p.23 cl. 17.1]\n\nOne open item not checked from uploaded files:\n- Bidder net worth is unknown because your bidder profile was not provided. [tender p.45 cl. 36.1]",
+   "recorded_at": "2026-12-01T03:54:00"
+  },
+  "N8b_compliance": {
+   "question": "could we put in a bid for 45 megawatts?",
+   "status": "partial",
+   "passed": false,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_readiness",
+    "compare_bid_strategies"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_readiness",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "compare_bid_strategies",
+     "arguments": {
+      "capacities_mw": [
+       45.0
+      ],
+      "target_equity_irr": 0.15767
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.002719,
+   "input_tokens": 14800,
+   "output_tokens": 192,
+   "ungrounded_numbers": [
+    "10",
+    "60"
+   ],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "No \u2014 45 MW is blocked by the tender rules.\n\nEvidence:\n- Bid strategy check for 45.0 MW: **BLOCKED**\n- Reasons returned:\n  - **BELOW_MIN_BID**: \u201c45.0 MW is below the minimum bid of 50 MW.\u201d\n  - **NOT_A_MULTIPLE**: \u201c45.0 MW is not a multiple of 10 MW.\u201d\n\nContext:\n- Current bid settings use **200 MW** as the model\u2019s default capacity, and the check used the tender\u2019s comparable-auction framework with **13** comparables.\n\nIf you want, I can check a valid capacity such as **50 MW** or **60 MW** next.",
+   "recorded_at": "2026-12-01T03:54:13"
+  },
+  "N9a_derived": {
+   "question": "How much debt does the model raise?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001809,
+   "input_tokens": 10165,
+   "output_tokens": 52,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The model raises **196.384** of debt. [workbook value]\n\nEvidence: **Inputs!C17** (\u201cDebt amount\u201d), freshly recalculated and verified.",
+   "recorded_at": "2026-12-01T03:54:16"
+  },
+  "N9b_derived": {
+   "question": "what's the size of the loan in the workbook?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001787,
+   "input_tokens": 10171,
+   "output_tokens": 46,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The loan size in the workbook is **196.384** [workbook value], from **Inputs!C17** (\u201cDebt amount\u201d).",
+   "recorded_at": "2026-12-01T03:54:20"
+  },
+  "N10a_ambiguous": {
+   "question": "What's the IRR?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001936,
+   "input_tokens": 10159,
+   "output_tokens": 81,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The Equity IRR is 0.155489063754057 [workbook value], from `Results!C5` (\u201cLevered IRR\u201d).\n\nIf you meant the project IRR, it is 0.103511914734959 from `Results!C4` (\u201cUnlevered IRR\u201d).",
+   "recorded_at": "2026-12-01T03:54:23"
+  },
+  "N10b_drivers": {
+   "question": "which inputs actually drive the equity IRR in this model?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_assumptions",
+    "get_financial_metrics",
+    "trace_dependency_path",
+    "get_dependencies",
+    "run_sensitivity"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_assumptions",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "trace_dependency_path",
+     "arguments": {
+      "from_cell": "Inputs!C3",
+      "to_cell": "Results!C5"
+     },
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_dependencies",
+     "arguments": {
+      "cell": "Results!C5",
+      "depth": 3
+     },
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "run_sensitivity",
+     "arguments": {
+      "inputs": [
+       "tariff",
+       "capacity_ac_mw",
+       "cuf",
+       "degradation",
+       "capex_per_mw",
+       "opex_year1",
+       "opex_escalation",
+       "debt_share",
+       "interest_rate",
+       "loan_tenor",
+       "tax_rate",
+       "discount_rate"
+      ],
+      "output": "equity_irr",
+      "variation_pct": 10.0,
+      "view": "original"
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.011563,
+   "input_tokens": 45409,
+   "output_tokens": 704,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The inputs that materially drive equity IRR in this model are:\n\n1. **Tariff** \u2014 `Inputs!C6`  \n2. **CUF / PLF** \u2014 `Inputs!C4`  \n3. **Capex per MW** \u2014 `Inputs!C7`  \n4. **Debt share** \u2014 `Inputs!C10`  \n5. **Interest rate** \u2014 `Inputs!C11`  \n6. **Loan tenor** \u2014 `Inputs!C12`  \n7. **Opex year 1** \u2014 `Inputs!C8`  \n8. **Tax rate** \u2014 `Inputs!C13`  \n9. **Degradation** \u2014 `Inputs!C5`  \n10. **Opex escalation** \u2014 `Inputs!C9`\n\nLess impactful in the sensitivity run:\n- **Capacity** \u2014 `Inputs!C3`\n- **Discount rate** \u2014 `Inputs!C14`\n\nEvidence:\n- Baseline equity IRR: `Results!C5 = 0.155489063754057` [fresh recalculation]\n- Sensitivity used: **\u00b110% of each input, one at a time**\n- Ranked swing on equity IRR from the sensitivity output:\n  - Tariff / CUF: swing `0.07215649163384501`\n  - Capex per MW: swing `0.06302744502938601`\n  - Debt share: swing `0.026935681529190986`\n  - Interest rate: swing `0.016792849835431`\n  - Loan tenor: swing `0.01057853837827799`\n  - Opex year 1: swing `0.009871562873356998`\n  - Tax rate: swing `0.009347880926571989`\n  - Degradation: swing `0.002890759387201014`\n  - Opex escalation: swing `0.002225457667722003`\n  - Capacity: swing `0.0`\n  - Discount rate: swing `0.0`\n\nStructural",
+   "recorded_at": "2026-12-01T03:54:38"
+  }
+ },
+ "oracle": {
+  "tariff": 2.48,
+  "equity_irr": 0.15548906375405658,
+  "eirr_260": 0.173006616577139,
+  "goal_16": 2.510991751697693,
+  "debt_amount": 196.38400000000001,
+  "mw": 80.0
+ },
+ "budget_after": 2.782701,
+ "passed": 19,
+ "total": 20,
+ "cost_usd": 0.059896
+}

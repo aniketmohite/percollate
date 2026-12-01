@@ -1,0 +1,28 @@
+{
+ "cases": {
+  "s9_upload_validation_memory": {
+   "upload_mb": 20.5,
+   "concurrent_1": {
+    "http": [
+     201
+    ],
+    "seconds": 0.4,
+    "api_process_peak_mb": 700,
+    "api_process_end_mb": 700,
+    "tree_peak_mb": 700
+   },
+   "concurrent_2": {
+    "http": [
+     201,
+     201
+    ],
+    "seconds": 0.6,
+    "api_process_peak_mb": 704,
+    "api_process_end_mb": 704,
+    "tree_peak_mb": 704
+   },
+   "safe": true,
+   "case_seconds": 16.8
+  }
+ }
+}

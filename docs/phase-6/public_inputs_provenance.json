@@ -1,0 +1,45 @@
+{
+ "retrieved_at": "2026-11-30T14:46:51",
+ "storage": "tmp/phase6a/public/ (git-ignored; not redistributed)",
+ "items": [
+  {
+   "id": "PUB-T1",
+   "file": "seci_rtc_v/rfs.pdf",
+   "sha256": "ee10c8289780ffbfd7bccadf79a70acb72c4fdf21c73f4aef829227e989bdb1d",
+   "url": "https://www.seci.co.in/uploads/tenders/RfS_for_1000_MW-RTC-V-final_upload.pdf",
+   "author": "Solar Energy Corporation of India Ltd (SECI)",
+   "kind": "tender",
+   "licence": "Publicly published government procurement document; no open licence stated. Used for local testing only; not redistributed.",
+   "independence": "Independently authored by SECI. Same issuer family as the supplied tender, but a different scheme (round-the-clock supply) and document."
+  },
+  {
+   "id": "PUB-T0-duplicate",
+   "file": "seci_cni_t1/rfs.pdf",
+   "sha256": "6cd03c6c1a929403427c8a8de99bd9aa31b9af7c9d65cc49c5ee8776c8f6d779",
+   "url": "https://www.seci.co.in/uploads/tenders/RfS_for_700_MW_SPV_Projects_CnI_T1.pdf",
+   "author": "SECI",
+   "kind": "tender",
+   "note": "Byte-identical to the supplied assessment-files/tender.pdf. NOT an unfamiliar input; excluded from held-out results."
+  },
+  {
+   "id": "PUB-W1",
+   "file": "crest/crest-solar.xlsx",
+   "sha256": "9169f5cf975e798f791b08d3d55b9a91642d7719414e7f8bbc6325e6372f5f73",
+   "url": "https://www.nlr.gov/docs/libraries/analysis/nrel-crest-solar.xlsx",
+   "author": "Sustainable Energy Advantage for NREL (now NLR), CREST Solar",
+   "kind": "workbook",
+   "licence": "Publicly offered for free download on the NLR CREST page; no explicit licence text on the page. Local testing only; not redistributed.",
+   "independence": "Independently authored US cost-of-energy cash-flow model; not an Indian tender bid model."
+  },
+  {
+   "id": "PUB-W2",
+   "file": "crest/crest-wind.xlsx",
+   "sha256": "14568501ee0a2afb8647f601c89f1866e2424822b028fe6ffd98c8d5923bc339",
+   "url": "https://www.nlr.gov/docs/libraries/analysis/nrel-crest-wind.xlsx",
+   "author": "Sustainable Energy Advantage for NREL (now NLR), CREST Wind",
+   "kind": "workbook",
+   "licence": "as PUB-W1",
+   "independence": "as PUB-W1"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "H1_heldout.xlsx": "c7ba60109e246f7a8ff86eff7980613a6ec3aa6363c29ef3873acef990310740",
+ "H2_heldout.xlsx": "8dce512b2b0546bd523fb215459d0c2a3a9d851fa776454ea497ca237e4581b9",
+ "expected_sealed.json": "3848d22bb8219adb14621f8b4aed07135b0127e4bc8dc060420f9029ccf55b97",
+ "sealed_at": "2026-11-29T23:01:42",
+ "rule": "Do not open with any engine or ingestion code before Phase 6."
+}

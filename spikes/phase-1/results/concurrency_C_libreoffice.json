@@ -1,0 +1,151 @@
+{
+ "engine": "C_libreoffice",
+ "workers": 8,
+ "jobs": 10,
+ "wall_s": 7.456354624999221,
+ "all_ok": true,
+ "ownership_ok": true,
+ "source_hashes_unchanged": true,
+ "leftover_files": [],
+ "max_observed_overlap": 8,
+ "distinct_pids": 8,
+ "results": [
+  {
+   "user": "user_b",
+   "run_id": "164718139f",
+   "fixture": "W12_truncated.xlsx",
+   "pid": 27930,
+   "status": "failed",
+   "error": "not a readable xlsx package: BadZipFile",
+   "leftover": false,
+   "expected": "FAIL",
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_b",
+   "run_id": "112642ddb0",
+   "fixture": "W0_sample.xlsx",
+   "pid": 27930,
+   "status": "failed",
+   "error": "timeout after 0.05s (process group killed)",
+   "leftover": false,
+   "expected": "TIMEOUT",
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_b",
+   "run_id": "86810f292c",
+   "fixture": "W1_base.xlsx",
+   "pid": 27931,
+   "value": "0.171548594502146",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.1715485945021461,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_b",
+   "run_id": "91da9194d1",
+   "fixture": "W1_base.xlsx",
+   "pid": 27934,
+   "value": "0.0840082778079677",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.08400827780796793,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_b",
+   "run_id": "3f1dfba82d",
+   "fixture": "W1_base.xlsx",
+   "pid": 27929,
+   "value": "0.118771777178969",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.11877177717896903,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_a",
+   "run_id": "9b3b54856b",
+   "fixture": "W0_sample.xlsx",
+   "pid": 27927,
+   "value": "0.15261574344693",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.1526157434469301,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_a",
+   "run_id": "ec3c63553a",
+   "fixture": "W0_sample.xlsx",
+   "pid": 27926,
+   "value": "0.165872736811021",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.1658727368110218,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_a",
+   "run_id": "8b5d5211bb",
+   "fixture": "W0_sample.xlsx",
+   "pid": 27932,
+   "value": "0.139493635631934",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.1394936356319342,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_a",
+   "run_id": "960a9c8e46",
+   "fixture": "W0_sample.xlsx",
+   "pid": 27933,
+   "value": "0.126500637850984",
+   "engine_errors": [],
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 0.12650063785098392,
+   "ok": true,
+   "ownership_ok": true
+  },
+  {
+   "user": "user_a",
+   "run_id": "74f01f1a82",
+   "fixture": "W0_sample.xlsx",
+   "pid": 27930,
+   "value": "2.603877575455861",
+   "status": "succeeded",
+   "leftover": false,
+   "expected": 2.6038775754558654,
+   "ok": true,
+   "ownership_ok": true
+  }
+ ],
+ "shared_profile_negative_control": [
+  {
+   "rc": 0,
+   "produced": true
+  },
+  {
+   "rc": 0,
+   "produced": true
+  }
+ ]
+}

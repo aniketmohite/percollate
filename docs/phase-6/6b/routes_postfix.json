@@ -1,0 +1,723 @@
+{
+ "started": "2026-12-01T03:19:46",
+ "routes": [
+  {
+   "method": "GET",
+   "path": "/api/health",
+   "owner_status": 200,
+   "unauth": 200
+  },
+  {
+   "method": "GET",
+   "path": "/api/readiness",
+   "owner_status": 200,
+   "unauth": 200
+  },
+  {
+   "method": "POST",
+   "path": "/api/auth/register",
+   "unauth": 422,
+   "no_csrf": 403,
+   "bad_origin": 403
+  },
+  {
+   "method": "POST",
+   "path": "/api/auth/login",
+   "unauth": 422,
+   "no_csrf": 403,
+   "bad_origin": 403
+  },
+  {
+   "method": "POST",
+   "path": "/api/auth/logout",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403
+  },
+  {
+   "method": "GET",
+   "path": "/api/auth/me",
+   "owner_status": 200,
+   "unauth": 401
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects",
+   "owner_status": 200,
+   "unauth": 401
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "PATCH",
+   "path": "/api/projects/{project_id}",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/projects/{project_id}",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/sources",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/sources",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/sources/{source_id}/download",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/runs",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 422,
+   "cross_user_note": "validation before ownership (no data)",
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/runs",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/runs/{run_id}",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/runs/{run_id}/cancel",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/analysis",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/sheets",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/cells",
+   "owner_status": 404,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/dependencies",
+   "owner_status": 422,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/dependencies/path",
+   "owner_status": 422,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/issues",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/baseline",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/baseline/values",
+   "owner_status": 409,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/baseline/acknowledge",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/mappings",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/scenarios",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/scenarios/batch",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/goal-seek",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/corrections",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/corrections/{correction_id}/decision",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/compare",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/semantic",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/semantic",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/semantic/concepts/{concept_id}",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/correction-groups",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/correction-groups/{group_id}/decision",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/correction-groups/{group_id}/preview",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/workbooks/{source_id}/agent",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "mixed_ids": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/agent",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/tender/analysis",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/tender",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/tender/pages/{page}",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/tender/pages/{page}/image",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/tender/search",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/tender/decisions",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "DELETE",
+   "path": "/api/projects/{project_id}/tender/decisions/{decision_id}",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/tender/compliance",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/market/analysis",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/market",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/market/decisions",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "PUT",
+   "path": "/api/projects/{project_id}/market/comparables",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/market/records",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/market/auctions/{auction_id}",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/bid/settings",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "PUT",
+   "path": "/api/projects/{project_id}/bid/settings",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "PUT",
+   "path": "/api/projects/{project_id}/bid/profile",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/bid/readiness",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/bid/simulations",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/api/projects/{project_id}/bid/simulations/latest",
+   "owner_status": 200,
+   "unauth": 401,
+   "cross_user": 404,
+   "indistinguishable": true
+  },
+  {
+   "method": "POST",
+   "path": "/api/projects/{project_id}/bid/auction-check",
+   "unauth": 401,
+   "no_csrf": 403,
+   "bad_origin": 403,
+   "cross_user": 404,
+   "indistinguishable": true,
+   "malformed_bodies": {
+    "wrong types": 422,
+    "deep nesting": 422,
+    "huge string": 422,
+    "extra field": 422
+   }
+  }
+ ],
+ "violations": [],
+ "victim_setup": {
+  "runs": [
+   "succeeded",
+   "succeeded",
+   "succeeded"
+  ],
+  "auction_id": "Q-01"
+ },
+ "victim_state_unchanged": true,
+ "server_alive": true,
+ "server_log_tracebacks": 0,
+ "route_count": 64,
+ "violation_count": 0
+}

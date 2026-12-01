@@ -1,0 +1,48 @@
+{
+ "label": "phase6b-smoke",
+ "mode": "smoke",
+ "started_at": "2026-12-01T03:50:08",
+ "budget_before": 2.850919,
+ "cases": {
+  "N1a_assumption": {
+   "question": "What tariff does the financial model currently assume?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_assumptions"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_assumptions",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.008322,
+   "input_tokens": 10279,
+   "output_tokens": 59,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The model currently assumes a tariff of **2.48 INR/kWh**. [workbook value]\n\nEvidence: `Inputs!C6` (\u201cPPA rate\u201d), concept `tariff`.",
+   "recorded_at": "2026-12-01T03:51:24"
+  }
+ },
+ "oracle": {
+  "tariff": 2.48,
+  "equity_irr": 0.15548906375405658,
+  "eirr_260": 0.173006616577139,
+  "goal_16": 2.510991751697693,
+  "debt_amount": 196.38400000000001,
+  "mw": 80.0
+ },
+ "budget_after": 2.842597,
+ "passed": 1,
+ "total": 1,
+ "cost_usd": 0.008322
+}

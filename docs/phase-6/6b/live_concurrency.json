@@ -1,0 +1,121 @@
+{
+ "mode": "concurrency",
+ "started_at": "2026-12-01T03:54:39",
+ "budget_before": 2.782701,
+ "cases": {
+  "conc_N1a_assumption": {
+   "question": "What tariff does the financial model currently assume?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_assumptions"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_assumptions",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.002247,
+   "input_tokens": 10279,
+   "output_tokens": 53,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The financial model currently assumes a tariff of **2.48 INR/kWh** [workbook value], from **Inputs!C6** (\u201cPPA rate\u201d).",
+   "recorded_at": "2026-12-01T03:55:42"
+  },
+  "conc_N1b_assumption": {
+   "question": "which PPA rate is the workbook running with at the moment?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_assumptions"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_assumptions",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.002266,
+   "input_tokens": 10287,
+   "output_tokens": 56,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The workbook is currently running with a PPA rate of **2.48 INR/kWh**. [workbook value] `Inputs!C6` (\u201cPPA rate\u201d)",
+   "recorded_at": "2026-12-01T03:55:42"
+  },
+  "conc_N2a_metric": {
+   "question": "What is the equity IRR in the model?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001894,
+   "input_tokens": 10169,
+   "output_tokens": 70,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The model\u2019s Equity IRR is 0.155489063754057, or 15.55% [fresh recalculation].\n\nEvidence: `Results!C5` (\u201cLevered IRR\u201d), fresh value `0.155489063754057`.",
+   "recorded_at": "2026-12-01T03:55:42"
+  },
+  "conc_N2b_metric": {
+   "question": "how much do the shareholders make on this project - the levered return, I mean?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001924,
+   "input_tokens": 10185,
+   "output_tokens": 74,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The shareholders\u2019 levered return is the **Equity IRR: 15.55%**.  \nEvidence: **Results!C5** labeled **\u201cLevered IRR\u201d** with fresh value **0.155489063754057** [fresh recalculation].",
+   "recorded_at": "2026-12-01T03:55:42"
+  }
+ },
+ "wall_seconds": 10.5,
+ "budget_after": 2.77437
+}

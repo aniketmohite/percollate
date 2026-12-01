@@ -1,0 +1,22 @@
+{
+ "cases": {
+  "r11_outage_beyond_retry_window": {
+   "health_during_outage": 200,
+   "write_during_outage": {
+    "http": 500,
+    "code": "INTERNAL"
+   },
+   "status_right_after": "running",
+   "final": {
+    "status": "harness_timeout",
+    "code": null,
+    "message": null
+   },
+   "new_run_after_recovery": "succeeded",
+   "delete_project_after": 409,
+   "log_lines": [],
+   "safe": false,
+   "case_seconds": 82.3
+  }
+ }
+}

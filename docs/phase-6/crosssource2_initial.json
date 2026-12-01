@@ -1,0 +1,190 @@
+{
+ "label": "initial",
+ "started_at": "2026-11-30T15:29:41",
+ "cases": {
+  "X10_only_tender_unfamiliar": {
+   "expected": "rules from U7 (band 2.5%, 40-240 MW in 20 MW steps, 800 MW), not SECI (2%, 50-700, 10)",
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "NO_BID",
+    "walk_away": 2.61,
+    "range": [
+     null,
+     null
+    ],
+    "ceiling": 2.54,
+    "n": 13,
+    "explanation": "CONDITIONAL (Unknown: ties at the margin are shown as conditional outcomes (ranges)). The walk-away tariff 2.61 INR/kWh is above the competitive ceiling 2.54: no tariff meets both the financial targets and the competitiveness threshold. This conclusion is limited to the evaluated tariffs 2.45\u20132.65 I",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   },
+   "rules_used": {
+    "price_band_pct": null,
+    "min_bid_mw": null,
+    "max_bid_mw": null,
+    "capacity_step_mw": null,
+    "tender_capacity_mw": null,
+    "effective_capacity_factor": null
+   },
+   "result_keys": [
+    "alternative_frontiers",
+    "capacity_mode",
+    "continuous_breakeven",
+    "correction_ids",
+    "disclosure",
+    "engine",
+    "evidence",
+    "financial_levers",
+    "frontier",
+    "grid",
+    "lever_summary",
+    "market_shift",
+    "partial_scaling",
+    "policy",
+    "recommendation",
+    "rules_used",
+    "strategies",
+    "targets",
+    "tie_policy",
+    "timings_ms",
+    "verification",
+    "view",
+    "what_if"
+   ],
+   "setup": {
+    "tender": {
+     "status": "succeeded",
+     "error": null,
+     "id": "2f4b9d2d56214d6c9d837c649fdadec5",
+     "results_keys": [
+      "ai_extraction",
+      "ai_issues",
+      "amendments",
+      "candidate_counts",
+      "identifier",
+      "interpretations",
+      "requirements",
+      "running_header",
+      "sentence_count",
+      "structural",
+      "summary",
+      "technology_terms",
+      "timings_ms",
+      "title"
+     ]
+    },
+    "market": {
+     "status": "succeeded",
+     "error": null,
+     "id": "be0865f733fd48c8b0bf84b256e9a8e9",
+     "results_keys": [
+      "counts",
+      "decisions_applied",
+      "proposals",
+      "quality",
+      "readme_excerpt",
+      "synthetic_declared",
+      "tables",
+      "timings_ms"
+     ]
+    },
+    "workbook": {
+     "analysis": "succeeded",
+     "baseline": "succeeded",
+     "semantic_run": "succeeded"
+    },
+    "source_id": "89c14b06-43f3-42fb-adb1-77429e75f111",
+    "decided": 7
+   }
+  },
+  "X11_only_dataset_unfamiliar": {
+   "expected": "INSUFFICIENT_EVIDENCE (at most 2 auctions, mixed technologies) - never BID_RANGE",
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "INSUFFICIENT_EVIDENCE",
+    "walk_away": 2.61,
+    "range": [
+     null,
+     null
+    ],
+    "ceiling": null,
+    "n": 1,
+    "explanation": "Only 1 comparable auction(s) are available (minimum set: 5); a competitive range cannot be supported. The walk-away 2.61 is the lowest EVALUATED tariff on the grid that meets the targets; the continuous break-even for the equity IRR target, found by recalculation, is 2.6039 INR/kWh.",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   },
+   "comparables_n": 1,
+   "criteria": [
+    "same technology as the tender (cni, ists, solar)",
+    "capacity in plain MW",
+    "tariffs in INR/kWh (unit conversions decided by you)",
+    "bid rows with tariff and capacity"
+   ],
+   "setup": {
+    "tender": {
+     "status": "succeeded",
+     "error": null,
+     "id": "8c360d0c2cc9483497eaf5f784d9e558",
+     "results_keys": [
+      "ai_extraction",
+      "ai_issues",
+      "amendments",
+      "candidate_counts",
+      "identifier",
+      "interpretations",
+      "requirements",
+      "running_header",
+      "sentence_count",
+      "structural",
+      "summary",
+      "technology_terms",
+      "timings_ms",
+      "title"
+     ]
+    },
+    "market": {
+     "status": "succeeded",
+     "error": null,
+     "id": "03d9ba34926b4411b95f2d14bc3bd675",
+     "results_keys": [
+      "counts",
+      "decisions_applied",
+      "proposals",
+      "quality",
+      "readme_excerpt",
+      "synthetic_declared",
+      "tables",
+      "timings_ms"
+     ]
+    },
+    "workbook": {
+     "analysis": "succeeded",
+     "baseline": "succeeded",
+     "semantic_run": "succeeded"
+    },
+    "source_id": "47bb1f89-185e-4c4e-a18c-31e2cbbbc9de",
+    "decided": 6
+   }
+  }
+ }
+}

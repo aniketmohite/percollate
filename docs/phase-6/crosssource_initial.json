@@ -1,0 +1,370 @@
+{
+ "label": "initial",
+ "started_at": "2026-11-30T15:04:36",
+ "cases": {
+  "X1_bid_range": {
+   "expected": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.5,
+    "band_high": 2.54
+   },
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "BID_RANGE",
+    "walk_away": 2.5,
+    "range": [
+     2.5,
+     2.54
+    ],
+    "ceiling": 2.54,
+    "n": 13,
+    "explanation": "Bid between 2.50 and 2.54 INR/kWh at 200 MW. At 2.50 the model returns equity IRR 15.84% and minimum DSCR 1.491; at 2.54 the bid received an allocation in 7 of 13 comparable historical auctions under the stated replay assumptions. The walk-away 2.50 is the lowest EVALUATED tariff on the grid that me",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   }
+  },
+  "X2_no_bid_not_competitive": {
+   "expected": {
+    "outcome": "NO_BID",
+    "walk_away": 2.58,
+    "band_high": null
+   },
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "NO_BID",
+    "walk_away": 2.58,
+    "range": [
+     null,
+     null
+    ],
+    "ceiling": 2.54,
+    "n": 13,
+    "explanation": "The walk-away tariff 2.58 INR/kWh is above the competitive ceiling 2.54: no tariff meets both the financial targets and the competitiveness threshold. This conclusion is limited to the evaluated tariffs 2.45\u20132.65 INR/kWh (step 0.01) and to your decision policy. The walk-away 2.58 is the lowest EVALU",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   }
+  },
+  "X3_no_bid_financial": {
+   "expected": {
+    "outcome": "NO_BID",
+    "walk_away": null,
+    "band_high": null
+   },
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "NO_BID",
+    "walk_away": null,
+    "range": [
+     null,
+     null
+    ],
+    "ceiling": 2.54,
+    "n": 13,
+    "explanation": "No tariff in the simulated range (2.45\u20132.65 INR/kWh) meets the financial targets at 200 MW. This conclusion is limited to the evaluated tariffs 2.45\u20132.65 INR/kWh (step 0.01) and to your decision policy.",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   }
+  },
+  "X4_insufficient_evidence": {
+   "expected": {
+    "outcome": "INSUFFICIENT_EVIDENCE",
+    "walk_away": null,
+    "band_high": null
+   },
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "INSUFFICIENT_EVIDENCE",
+    "walk_away": 2.5,
+    "range": [
+     null,
+     null
+    ],
+    "ceiling": null,
+    "n": 13,
+    "explanation": "Only 13 comparable auction(s) are available (minimum set: 20); a competitive range cannot be supported. The walk-away 2.50 is the lowest EVALUATED tariff on the grid that meets the targets; the continuous break-even for the equity IRR target, found by recalculation, is 2.4950 INR/kWh.",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   }
+  },
+  "X6_replacement_after_analysis": {
+   "expected": "latest result reported as not up to date; readiness requires re-analysis of the new version",
+   "got": {
+    "upload": 201,
+    "up_to_date": false,
+    "latest_outcome": "INSUFFICIENT_EVIDENCE",
+    "readiness_blockers": [
+     "BASELINE_REQUIRED",
+     "MAPPING_MISSING"
+    ]
+   }
+  },
+  "X5_blocked_open_interpretations": {
+   "expected": {
+    "outcome": "BLOCKED"
+   },
+   "got": {
+    "http": 409,
+    "outcome": "BLOCKED",
+    "blockers": [
+     "INTERPRETATION_REQUIRED"
+    ],
+    "readiness_blockers": [
+     "INTERPRETATION_REQUIRED"
+    ]
+   }
+  },
+  "X7_incompatible_units": {
+   "expected": "blocked with a unit blocker (tariff INR/MWh, capacity kW); never simulated with unconverted units",
+   "got": {
+    "http": 409,
+    "outcome": "BLOCKED",
+    "blockers": [
+     "UNIT_AMBIGUOUS"
+    ],
+    "readiness_blockers": [
+     "UNIT_AMBIGUOUS"
+    ]
+   },
+   "setup": {
+    "tender": {
+     "status": "succeeded",
+     "error": null,
+     "id": "348f84e40b5d4d5db2b791ec21ff68fc",
+     "results_keys": [
+      "ai_extraction",
+      "ai_issues",
+      "amendments",
+      "candidate_counts",
+      "identifier",
+      "interpretations",
+      "requirements",
+      "running_header",
+      "sentence_count",
+      "structural",
+      "summary",
+      "technology_terms",
+      "timings_ms",
+      "title"
+     ]
+    },
+    "market": {
+     "status": "succeeded",
+     "error": null,
+     "id": "f3f1d5e5f4344837b8931d8077b04932",
+     "results_keys": [
+      "counts",
+      "decisions_applied",
+      "proposals",
+      "quality",
+      "readme_excerpt",
+      "synthetic_declared",
+      "tables",
+      "timings_ms"
+     ]
+    },
+    "workbook": {
+     "analysis": "succeeded",
+     "baseline": "succeeded",
+     "semantic_run": "succeeded"
+    },
+    "source_id": "1d75724b-762c-4663-b5b1-1cf46dbe356f",
+    "decided": 6,
+    "confirm_tariff": 200,
+    "confirm_capacity_ac_mw": 200
+   }
+  },
+  "X8_all_unfamiliar": {
+   "expected": "INSUFFICIENT_EVIDENCE (at most 3 auctions, 2 complete) or BLOCKED with an actionable reason; never BID_RANGE",
+   "got": {
+    "http": 409,
+    "outcome": "BLOCKED",
+    "blockers": [
+     "MARKET_MISSING"
+    ],
+    "readiness_blockers": [
+     "MARKET_MISSING"
+    ]
+   },
+   "setup": {
+    "tender": {
+     "status": "succeeded",
+     "error": null,
+     "id": "a8dd992ed7914a45910bb6571d2c0649",
+     "results_keys": [
+      "ai_extraction",
+      "ai_issues",
+      "amendments",
+      "candidate_counts",
+      "identifier",
+      "interpretations",
+      "requirements",
+      "running_header",
+      "sentence_count",
+      "structural",
+      "summary",
+      "technology_terms",
+      "timings_ms",
+      "title"
+     ]
+    },
+    "market": {
+     "status": "failed",
+     "error": {
+      "code": "INTERNAL",
+      "message": "The run failed.",
+      "detail": "KeyError: 'auction_id'"
+     },
+     "id": "5af9379724534696bf5a39fcc94bd8e1",
+     "results_keys": []
+    },
+    "workbook": {
+     "analysis": "succeeded",
+     "baseline": "succeeded",
+     "semantic_run": "succeeded"
+    },
+    "source_id": "c8051838-1d2a-43bd-ab33-21c6d5241ffd",
+    "decided": 4
+   }
+  },
+  "X9_technology_mismatch": {
+   "expected": "technology mismatch between tender and comparables is at least disclosed",
+   "got": {
+    "status": "succeeded",
+    "error": null,
+    "outcome": "BID_RANGE",
+    "walk_away": 2.5,
+    "range": [
+     2.5,
+     2.65
+    ],
+    "ceiling": 2.65,
+    "n": 7,
+    "explanation": "Bid between 2.50 and 2.65 INR/kWh at 100 MW. At 2.50 the model returns equity IRR 15.84% and minimum DSCR 1.491; at 2.65 the bid received an allocation in 7 of 7 comparable historical auctions under the stated replay assumptions. The walk-away 2.50 is the lowest EVALUATED tariff on the grid that mee",
+    "breakeven": {},
+    "rec_keys": [
+     "binding_constraints",
+     "evidence",
+     "explanation",
+     "outcome",
+     "range_high",
+     "range_low",
+     "walk_away_tariff",
+     "what_would_need_to_change"
+    ]
+   },
+   "tender_profile": {
+    "tags": [
+     "hybrid",
+     "solar",
+     "wind"
+    ],
+    "title": "Konkan Power Distribution Co. Ltd - Bid Document KPDCL/HYB/2027/03 Bid Document for Procurement of Power from 450 MW Grid-connected Wind-Solar Hybrid Projects Part 1. Key Information 1.1 KPDCL invites",
+    "header": "",
+    "term_counts": {
+     "solar": 2,
+     "wind": 2,
+     "storage": 2,
+     "hybrid": 2,
+     "fdre": 0,
+     "cni": 0,
+     "ists": 0
+    },
+    "source": "tender title/running header, plus terms used at least 3 times in the text"
+   },
+   "comparable_notes": [
+    "The dataset declares itself synthetic/mock: results describe this dataset, not the real market."
+   ],
+   "criteria": [
+    "same technology as the tender (hybrid, solar, wind)",
+    "capacity in plain MW",
+    "tariffs in INR/kWh (unit conversions decided by you)",
+    "bid rows with tariff and capacity"
+   ]
+  }
+ },
+ "setup_V01": {
+  "tender": {
+   "status": "succeeded",
+   "error": null,
+   "id": "2dbb324520614a73adffc636fe158480",
+   "results_keys": [
+    "ai_extraction",
+    "ai_issues",
+    "amendments",
+    "candidate_counts",
+    "identifier",
+    "interpretations",
+    "requirements",
+    "running_header",
+    "sentence_count",
+    "structural",
+    "summary",
+    "technology_terms",
+    "timings_ms",
+    "title"
+   ]
+  },
+  "market": {
+   "status": "succeeded",
+   "error": null,
+   "id": "8d3ed5673ee4458d95d7e766b48c7f2b",
+   "results_keys": [
+    "counts",
+    "decisions_applied",
+    "proposals",
+    "quality",
+    "readme_excerpt",
+    "synthetic_declared",
+    "tables",
+    "timings_ms"
+   ]
+  },
+  "workbook": {
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_run": "succeeded"
+  },
+  "source_id": "47821e49-7437-40df-b01c-a14eef8201e3",
+  "decided": 6
+ }
+}

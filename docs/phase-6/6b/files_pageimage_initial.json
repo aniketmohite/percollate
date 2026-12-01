@@ -1,0 +1,81 @@
+{
+ "started": "2026-12-01T01:07:53",
+ "mem_guard_mb": 5000,
+ "cases": [
+  {
+   "name": "pdf_page_image_huge_page",
+   "expect": "bounded",
+   "bytes": 1153,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "t.pdf",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 268,
+    "blockers": null
+   },
+   "page_image": {
+    "http": 200,
+    "bytes": 1483486,
+    "error": null,
+    "seconds": 4.2,
+    "api_peak_tree_rss_mb": 2842,
+    "api_memory_guard_tripped": false,
+    "server_alive": true
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"t.pdf\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 4.7,
+   "peak_tree_rss_mb": 2842,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "pdf_page_image_bomb_page",
+   "expect": "bounded",
+   "bytes": 1566559,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "t.pdf",
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 6215,
+    "blockers": null
+   },
+   "page_image": {
+    "http": 200,
+    "bytes": 7647,
+    "error": null,
+    "seconds": 1.0,
+    "api_peak_tree_rss_mb": 2198,
+    "api_memory_guard_tripped": false,
+    "server_alive": true
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"t.pdf\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 7.5,
+   "peak_tree_rss_mb": 2297,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  }
+ ],
+ "server_log_tracebacks": 0,
+ "orphan_soffice_after": 0,
+ "unsafe": []
+}

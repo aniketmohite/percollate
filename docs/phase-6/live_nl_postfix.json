@@ -1,0 +1,81 @@
+{
+ "label": "postfix",
+ "mode": "nl",
+ "started_at": "2026-11-30T16:47:59",
+ "budget_before": 2.854988,
+ "cases": {
+  "N6b_replay": {
+   "question": "if we had gone in at 2.54 for 200 MW historically, how often would we have got an award?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "replay_bid"
+   ],
+   "tool_history": [
+    {
+     "tool": "replay_bid",
+     "arguments": {
+      "tariff": 2.54,
+      "trace_auction_id": null,
+      "capacity_mw": 200.0,
+      "tie_policy": null
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.002278,
+   "input_tokens": 9943,
+   "output_tokens": 116,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Received an allocation in 7 of 13 comparable historical auctions under the replay assumptions. [tool result]\n\nEvidence: tariff 2.54, capacity 200 MW; `k=7`, `n=13`; 7 full wins, 6 losses. Comparable auction IDs are listed in the replay result. [fresh recalculation]\n\nLimitations: this is a historical replay under the tool\u2019s assumptions, not a probability.",
+   "recorded_at": "2026-11-30T16:48:42"
+  },
+  "N9a_derived": {
+   "question": "How much debt does the model raise?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_financial_metrics"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_financial_metrics",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.001791,
+   "input_tokens": 10165,
+   "output_tokens": 48,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The model raises **196.384** of debt. [workbook value]\n\nEvidence: `Inputs!C17` \u2014 **Debt amount**.",
+   "recorded_at": "2026-11-30T16:48:45"
+  }
+ },
+ "oracle": {
+  "tariff": 2.48,
+  "equity_irr": 0.15548906375405658,
+  "eirr_260": 0.173006616577139,
+  "goal_16": 2.510991751697693,
+  "debt_amount": 196.38400000000001,
+  "mw": 80.0
+ },
+ "budget_after": 2.850919,
+ "passed": 2,
+ "total": 2,
+ "cost_usd": 0.004069
+}

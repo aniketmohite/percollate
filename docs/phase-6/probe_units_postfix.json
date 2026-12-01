@@ -1,0 +1,64 @@
+{
+ "label": "postfix",
+ "capacity_concept_initial": {
+  "status": "needs_confirmation",
+  "reasons": [
+   "weak_evidence",
+   "implausible_value"
+  ],
+  "alternatives": [
+   "Inputs!C3"
+  ]
+ },
+ "user_confirms_capacity_cell": 200,
+ "readiness_blockers": [
+  "ELIGIBILITY_FAILED",
+  "TARGET_REQUIRED",
+  "UNIT_AMBIGUOUS"
+ ],
+ "simulation_explicit_capacity_200MW": {
+  "http": 409,
+  "outcome": "BLOCKED",
+  "blockers": [
+   "UNIT_AMBIGUOUS"
+  ],
+  "readiness_blockers": [
+   "UNIT_AMBIGUOUS"
+  ]
+ },
+ "simulation_capacity_from_model": {
+  "http": 409,
+  "outcome": "BLOCKED",
+  "blockers": [
+   "ELIGIBILITY_FAILED",
+   "UNIT_AMBIGUOUS"
+  ],
+  "readiness_blockers": [
+   "ELIGIBILITY_FAILED",
+   "UNIT_AMBIGUOUS"
+  ]
+ },
+ "usd_tariff_concept": {
+  "status": "auto_resolved",
+  "reasons": [],
+  "unit_text": "USD/kWh",
+  "units": {
+   "currency": "USD",
+   "unit": "per kWh"
+  }
+ },
+ "usd_readiness_blockers": [
+  "TARGET_REQUIRED",
+  "UNIT_AMBIGUOUS"
+ ],
+ "usd_simulation": {
+  "http": 409,
+  "outcome": "BLOCKED",
+  "blockers": [
+   "UNIT_AMBIGUOUS"
+  ],
+  "readiness_blockers": [
+   "UNIT_AMBIGUOUS"
+  ]
+ }
+}

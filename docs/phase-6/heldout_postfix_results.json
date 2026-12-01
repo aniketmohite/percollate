@@ -1,0 +1,809 @@
+{
+ "label": "POST-FIX regression on the original held-out cases (not unseen-input accuracy)",
+ "workbooks": {
+  "H1_heldout.xlsx": {
+   "semantic": {
+    "tally": {
+     "correct_auto": 14,
+     "wrong_confident": 0,
+     "acceptable_ask": 3,
+     "acceptable_abstain": 10,
+     "missed": 1,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 2,
+     "present": 18
+    },
+    "auto_resolved": 14,
+    "precision_auto": 1.0,
+    "recall": 0.8888888888888888,
+    "recall_denominator": 18,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Setup!D6",
+      "alternatives": [
+       "Setup!D6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Setup!D7",
+      "alternatives": [
+       "Setup!D7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Setup!D8",
+      "alternatives": [
+       "Setup!D8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Setup!D9",
+      "alternatives": [
+       "Setup!D9"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D9"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Setup!D10",
+      "alternatives": [
+       "Setup!D10",
+       "Annual!C4",
+       "Annual!D4",
+       "Annual!E4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D10"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Setup!D11",
+      "alternatives": [
+       "Setup!D11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Setup!D12",
+       "Setup!D19"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [
+       "Setup!D19"
+      ],
+      "confidence": null,
+      "reasons": [
+       "component_of_derived"
+      ]
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Setup!D14",
+      "alternatives": [
+       "Setup!D14"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D14"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Setup!D16",
+      "alternatives": [
+       "Setup!D16",
+       "Annual!C5",
+       "Annual!D5",
+       "Annual!E5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_life",
+      "status": "auto_resolved",
+      "selected": "Setup!D17",
+      "alternatives": [
+       "Setup!D17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Setup!D17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Profile!B2",
+       "Profile!B6"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "multiple_candidates",
+       "component_of_derived"
+      ]
+     },
+     {
+      "concept": "debt_share",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Summary!B4"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [
+       "Summary!B4"
+      ],
+      "confidence": null,
+      "reasons": [
+       "weak_evidence",
+       "calculated"
+      ]
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Summary!B3",
+      "alternatives": [
+       "Summary!B3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!B3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "missed",
+      "acceptable_auto": [
+       "Summary!B2"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Summary!B5",
+      "alternatives": [
+       "Summary!B5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!B5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "min_dscr",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "npv",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "discount_rate",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "Annual!C2",
+      "alternatives": [
+       "Annual!C2"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Annual!B2",
+       "Annual!C2",
+       "Annual!D2"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "Annual!C3",
+      "alternatives": [
+       "Annual!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Annual!B3",
+       "Annual!C3",
+       "Annual!D3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [
+       "Annual!B5",
+       "Annual!C5",
+       "Annual!D5"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "Annual!B15",
+      "alternatives": [
+       "Annual!B15"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Annual!B15",
+       "Annual!C15",
+       "Annual!D15"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "violations": []
+  },
+  "H2_heldout.xlsx": {
+   "semantic": {
+    "tally": {
+     "correct_auto": 6,
+     "wrong_confident": 0,
+     "acceptable_ask": 2,
+     "acceptable_abstain": 18,
+     "missed": 2,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 1,
+     "present": 12
+    },
+    "auto_resolved": 6,
+    "precision_auto": 1.0,
+    "recall": 0.5833333333333334,
+    "recall_denominator": 12,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "missed",
+      "acceptable_auto": [
+       "Drivers!B2"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Drivers!B3",
+      "alternatives": [
+       "Drivers!B3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Drivers!B3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Drivers!B4",
+      "alternatives": [
+       "Drivers!B4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Drivers!B4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Drivers!B7",
+      "alternatives": [
+       "Drivers!B7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Drivers!B7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Drivers!B8",
+      "alternatives": [
+       "Drivers!B8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Drivers!B8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "missed",
+      "acceptable_auto": [
+       "Drivers!B9"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [
+       "Drivers!B9"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "auto_resolved",
+      "selected": "Drivers!B11",
+      "alternatives": [
+       "Drivers!B11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Drivers!B11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [
+       "Drivers!B11"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Outputs!B1",
+      "alternatives": [
+       "Outputs!B1"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Outputs!B1"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Outputs!B2"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [
+       "Outputs!B2"
+      ],
+      "confidence": null,
+      "reasons": [
+       "generic_label"
+      ]
+     },
+     {
+      "concept": "equity_irr",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Outputs!B2"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "generic_label"
+      ]
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [
+       "calc!D2",
+       "calc!D3",
+       "calc!D4"
+      ],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "degradation",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "debt_share",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "interest_rate",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "tax_rate",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "min_dscr",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "capex_total",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "debt_amount",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "annual_generation",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "revenue",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ebitda",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "violations": []
+  }
+ }
+}

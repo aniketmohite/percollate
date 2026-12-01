@@ -1,0 +1,32 @@
+[project]
+name = "percollate-backend"
+version = "0.2.0"
+description = "Percollate bid workbench - backend"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi==0.133.0",
+  "starlette==1.3.1",                 # explicit: security floor (Phase 6B dependency audit)
+  "uvicorn==0.37.0",
+  "sqlalchemy==2.0.43",
+  "alembic==1.16.5",
+  "pydantic==2.11.9",
+  "pydantic-settings==2.11.0",
+  "python-multipart==0.0.31",
+  "openpyxl==3.1.5",
+  "httpx==0.28.1",
+  "pdfplumber==0.11.11",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.0.3",
+]
+
+[tool.uv]
+package = false
+# transitive release pins: every locked release is at least two weeks old at the time of the Phase 6B upgrade
+constraint-dependencies = ["annotated-doc==0.0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:logging"

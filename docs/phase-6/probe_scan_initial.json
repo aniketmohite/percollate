@@ -1,0 +1,384 @@
+{
+ "label": "initial",
+ "run": {
+  "status": "succeeded",
+  "error": null,
+  "id": "552d35932e244484a8345ccebab3743a",
+  "results_keys": [
+   "ai_extraction",
+   "ai_issues",
+   "amendments",
+   "candidate_counts",
+   "identifier",
+   "interpretations",
+   "requirements",
+   "running_header",
+   "sentence_count",
+   "structural",
+   "summary",
+   "technology_terms",
+   "timings_ms",
+   "title"
+  ]
+ },
+ "counts": {
+  "missing": 19
+ },
+ "page_lines": [
+  {
+   "text": "Energy Corporation of India Ltd.",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Solar",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Government of India Enterprise)",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "d da sUN FOR EVER (A Navratna",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "SECIFAECB/9064/Corrigendum/01",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Dated:",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "14th July 2026",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Sub: Corrigendum w.r.t Arranging and providing ECBs / Foreign Currency Term",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Loan Facility (Unsecured) equivalent to INR 1,000 Crore-Expression of Interest",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "(EOI).",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Ref: -SECIUFA/ECB/9064",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "With reference to the above-mentioned Expression of Interest (EOl)f or arranging and",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "providing External Commercial Borrowings (ECBs) / Foreign Currency Term Loan",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Facility (Unsecured) equivalent to INR 1,000 Crore, it is hereby informed that the due",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "date for submission of bids/documents has been extended as detailed below:",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "SL.",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Existing Provision Revised Provision",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Clause",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "No.",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Last Date for",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Submission of 15.07.2026 22.07.2026",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "1",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Bids/Documents",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "conditions of the EOl shall remain unchanged.",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "All other terms and",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "corrigendum shallf orm an integral part of the EOI.",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "This",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "For and on behalf of",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Solar Energy Corporation of India limited",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "3rfit HR GH/",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "ASHWINI KUMAR",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "DAS",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "aro GI (f) / Executive",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Director (Finance)",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "cr URA BS su",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "./ Solar Energy Corp. of India",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Ltd.",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "(MRA ROR \u0110I RA GEH)/(A",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Navratna Government of lndia",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Enterprise)",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "ED(Finance)",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "6th Floor, Plate-8, NBCC Ofice Block",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Tower-2 East Kidwai Nagar,New-",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "Delhi-23",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "qufi a4t\u0173 :6 it,d c-\u0111, eodzizi OR\u00cdGRI \u00cdO CqZ -2, Regd. Office:6th Floor, Plate-B, NBCC Office Block Tower-2,",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "yeif foGas oeR, a frt-110023 East Kidwai Nagar, New Delhi-110023",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "FHTG / Phone: (011) 24666200,$-/ Email: corporate@seci.co.in, e4\u0118e|W ebsite : www.seci.co.in",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "(An ISO 9001:2015 \"OMS\", ISO 14001:2015, \"EMS\", ISO 45001:2018, \"OH&SMS\" Certified Company)",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  },
+  {
+   "text": "gyVCIN : U40106DL2011G OI225263",
+   "ocr": false,
+   "conf": null,
+   "suspect": null,
+   "uncertain_order": false
+  }
+ ],
+ "page_meta": {
+  "page": 1,
+  "printed": null,
+  "status": "text",
+  "page_count": 1,
+  "ocr": null,
+  "layout_uncertain": false,
+  "layout_reason": null,
+  "two_column": false,
+  "note": null
+ },
+ "requirements_found": []
+}

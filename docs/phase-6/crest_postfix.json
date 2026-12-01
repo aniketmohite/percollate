@@ -1,0 +1,1824 @@
+{
+ "label": "postfix-final",
+ "code_tree": "<repo>/backend",
+ "started_at": "2026-11-30T17:10:38",
+ "workbooks": {
+  "crest-solar.xlsx": {
+   "seconds": 4.5,
+   "upload_http": 201,
+   "upload_error": null,
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "id": "4c56de8bf4dc46c8bc64fe7ecafd555f",
+    "results_keys": [
+     "blocked_operations",
+     "calc_settings",
+     "coverage",
+     "cycles",
+     "defined_names",
+     "external_links",
+     "issue_count",
+     "issues",
+     "sheets",
+     "timings_ms",
+     "totals",
+     "unsupported"
+    ]
+   },
+   "baseline_run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "479171d1dba64c77ab66869ea4f73d1f",
+    "results_keys": [
+     "counts",
+     "engine",
+     "engine_ms",
+     "issues",
+     "mismatch_count",
+     "mismatches",
+     "verification"
+    ]
+   },
+   "semantic_run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "1bd74cbf7bfd421888e1639acc7ac59d",
+    "results_keys": [
+     "ai_review",
+     "baseline_used",
+     "concepts",
+     "custom_concepts",
+     "deterministic_ms",
+     "methodology_findings",
+     "methodology_not_assessed",
+     "note_claims",
+     "note_findings",
+     "overview",
+     "sheet_roles"
+    ]
+   },
+   "sheets": 6,
+   "summary_totals": {
+    "cells": null,
+    "formulas": null,
+    "constants": null,
+    "external_links": [],
+    "functions_unsupported": null
+   },
+   "baseline": {
+    "verification": "recalculated_cache_mismatch",
+    "display_verification": "recalculated_cache_mismatch",
+    "mismatch_count": 608,
+    "checked": null,
+    "engine": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "unsupported_functions": null,
+    "errors": null
+   },
+   "blocked_operations": [
+    "scenario"
+   ],
+   "calculation": {
+    "eligible": true,
+    "engine_available": true,
+    "active_version": true
+   },
+   "concepts": {
+    "capacity_ac_mw": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G8",
+     "label": "Generator Nameplate Capacity",
+     "unit": "kW dc",
+     "value": 2000,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G8",
+       "Generator Nameplate Capacity"
+      ],
+      [
+       "Summary Results!D18",
+       "Generator Nameplate Capacity"
+      ],
+      [
+       "Summary Results!C18",
+       "Generator Nameplate Capacity"
+      ]
+     ],
+     "reasons": []
+    },
+    "tariff": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Annual Cash Flows & Returns!C7",
+       "\u00a2/kWh"
+      ],
+      [
+       "Cash Flow!F12",
+       "Tariff Rate (Fixed Portion)"
+      ],
+      [
+       "Cash Flow!G12",
+       "Tariff Rate (Fixed Portion)"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "calculated"
+     ]
+    },
+    "cuf": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G12",
+       "Net Capacity Factor, Yr 1"
+      ],
+      [
+       "Summary Results!D19",
+       "Net Capacity Factor, Yr 1"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "degradation": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G14",
+     "label": "Annual Production Degradation",
+     "unit": "%",
+     "value": 0.005,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G14",
+       "Annual Production Degradation"
+      ]
+     ],
+     "reasons": []
+    },
+    "capex_total": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G36",
+       "Insurance, Yr 1 (% of Total Cost)"
+      ],
+      [
+       "Complex Inputs!B5",
+       "Sample inputs provided on this tab are illustrative only, all inputs must be provided and validated by the user."
+      ]
+     ],
+     "reasons": [
+      "cell Inputs!G36 also matches insurance"
+     ]
+    },
+    "opex_year1": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G31",
+       "Fixed O&M Expense, Yr 1"
+      ],
+      [
+       "Inputs!G32",
+       "Variable O&M Expense, Yr 1"
+      ],
+      [
+       "Inputs!Q65",
+       "# of months of O&M Expense"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates",
+      "competing_versions"
+     ]
+    },
+    "opex_escalation": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G33",
+       "O&M Cost Inflation, initial period"
+      ],
+      [
+       "Inputs!G35",
+       "O&M Cost Inflation, thereafter"
+      ],
+      [
+       "Cash Flow!G26",
+       "Operating Expense Inflation Factor"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "insurance": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G36",
+       "Insurance, Yr 1 (% of Total Cost)"
+      ],
+      [
+       "Inputs!G37",
+       "Insurance, Yr 1 ($) (Provided for reference)"
+      ]
+     ],
+     "reasons": [
+      "cell Inputs!G36 also matches capex_total"
+     ]
+    },
+    "project_life": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G15",
+     "label": "Project Useful Life",
+     "unit": "years",
+     "value": 25,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G15",
+       "Project Useful Life"
+      ],
+      [
+       "Summary Results!D21",
+       "Project Useful Life"
+      ],
+      [
+       "Summary Results!B22",
+       "Project Useful Life"
+      ]
+     ],
+     "reasons": []
+    },
+    "interest_rate": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G47",
+       "Interest Rate (Annual)"
+      ],
+      [
+       "Inputs!G53",
+       "Interest Rate on Term Debt"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates",
+      "competing_versions"
+     ]
+    },
+    "loan_tenor": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G52",
+     "label": "Debt Term",
+     "unit": "years",
+     "value": 18,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G52",
+       "Debt Term"
+      ],
+      [
+       "Summary Results!B34",
+       "Debt Term"
+      ],
+      [
+       "Summary Results!B35",
+       "Debt Term"
+      ]
+     ],
+     "reasons": []
+    },
+    "tax_rate": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G74",
+       "Federal Income Tax Rate"
+      ],
+      [
+       "Inputs!G76",
+       "State Income Tax Rate"
+      ],
+      [
+       "Inputs!G78",
+       "Effective Income Tax Rate"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates",
+      "competing_versions",
+      "component_of_derived"
+     ]
+    },
+    "discount_rate": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G63",
+       "Weighted Average Cost of Capital (WACC)"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "calculated"
+     ]
+    },
+    "revenue": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!G15",
+       "Revenue from Tariff"
+      ],
+      [
+       "Cash Flow!G17",
+       "Market Revenue"
+      ],
+      [
+       "Cash Flow!G23",
+       "Project Revenue, All Sources"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "ebitda": {
+     "status": "auto_resolved",
+     "cell": "Cash Flow!G39",
+     "label": "EBITDA (Operating Income)",
+     "unit": null,
+     "value": 2917589.53992377,
+     "formula": "=G23+G35",
+     "alternatives": [
+      [
+       "Cash Flow!G39",
+       "EBITDA (Operating Income)"
+      ]
+     ],
+     "reasons": []
+    },
+    "equity_cash_flow": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!G49",
+       "Pre-Tax Cash Flow to Equity"
+      ],
+      [
+       "Cash Flow!G53",
+       "Pre-Tax Cash Flow to Equity"
+      ],
+      [
+       "Cash Flow!F54",
+       "Net Pre-Tax Cash Flow to Equity"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "equity_irr": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!D70",
+       "Pre-Tax (Cash-only) Equity IRR (over defined Useful Life)"
+      ],
+      [
+       "Cash Flow!D71",
+       "After Tax Equity IRR (over defined Useful Life)"
+      ],
+      [
+       "Cash Flow!B72",
+       "After Tax Equity IRR (over defined Useful Life)"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "min_dscr": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!F56",
+       "Actual Minimum DSCR, occurs in \u2192"
+      ],
+      [
+       "Inputs!G56",
+       "Actual Minimum DSCR, occurs in \u2192"
+      ],
+      [
+       "Summary Results!D10",
+       "Does modeled project meet minimum DSCR requirements?"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "unexpected_function"
+     ]
+    },
+    "avg_dscr": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G59",
+       "Actual Average DSCR"
+      ],
+      [
+       "Summary Results!D11",
+       "Does modeled project meet average DSCR requirements?"
+      ],
+      [
+       "Inputs!G60",
+       "Average DSCR Check Cell (If \"Fail,\" read note ==>)"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "unexpected_function"
+     ]
+    },
+    "npv": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!K204",
+       "NPV"
+      ],
+      [
+       "Cash Flow!O204",
+       "NPV"
+      ],
+      [
+       "Cash Flow!G205",
+       "NPV"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "unexpected_function"
+     ]
+    }
+   },
+   "issues": [
+    {
+     "severity": "high",
+     "issue_class": "confirmed_defect",
+     "category": "model_health.circular_reference",
+     "description": "Circular reference across 105 cells and iterative calculation is off."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "SUM range $G$20:$G$24 stops before 1 adjacent populated cell(s) (G25)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "SUM range 'Complex Inputs'!$C$116:$C$119 stops before 1 adjacent populated cell(s) (C120)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:H54 stops before 28 adjacent populated cell(s) (I54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:H54 stops before 28 adjacent populated cell(s) (I54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:I54 stops before 27 adjacent populated cell(s) (J54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:I54 stops before 27 adjacent populated cell(s) (J54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:J54 stops before 26 adjacent populated cell(s) (K54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:J54 stops before 26 adjacent populated cell(s) (K54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:K54 stops before 25 adjacent populated cell(s) (L54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:K54 stops before 25 adjacent populated cell(s) (L54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:L54 stops before 24 adjacent populated cell(s) (M54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:L54 stops before 24 adjacent populated cell(s) (M54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:M54 stops before 23 adjacent populated cell(s) (N54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:M54 stops before 23 adjacent populated cell(s) (N54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:N54 stops before 22 adjacent populated cell(s) (O54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:N54 stops before 22 adjacent populated cell(s) (O54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:O54 stops before 21 adjacent populated cell(s) (P54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:O54 stops before 21 adjacent populated cell(s) (P54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:P54 stops before 20 adjacent populated cell(s) (Q54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:P54 stops before 20 adjacent populated cell(s) (Q54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Q54 stops before 19 adjacent populated cell(s) (R54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Q54 stops before 19 adjacent populated cell(s) (R54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:R54 stops before 18 adjacent populated cell(s) (S54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:R54 stops before 18 adjacent populated cell(s) (S54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:S54 stops before 17 adjacent populated cell(s) (T54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:S54 stops before 17 adjacent populated cell(s) (T54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:T54 stops before 16 adjacent populated cell(s) (U54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:T54 stops before 16 adjacent populated cell(s) (U54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:U54 stops before 15 adjacent populated cell(s) (V54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:U54 stops before 15 adjacent populated cell(s) (V54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:V54 stops before 14 adjacent populated cell(s) (W54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:V54 stops before 14 adjacent populated cell(s) (W54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:W54 stops before 13 adjacent populated cell(s) (X54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:W54 stops before 13 adjacent populated cell(s) (X54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:X54 stops before 12 adjacent populated cell(s) (Y54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:X54 stops before 12 adjacent populated cell(s) (Y54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Y54 stops before 11 adjacent populated cell(s) (Z54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Y54 stops before 11 adjacent populated cell(s) (Z54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Z54 stops before 10 adjacent populated cell(s) (AA54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Z54 stops before 10 adjacent populated cell(s) (AA54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AA54 stops before 9 adjacent populated cell(s) (AB54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AA54 stops before 9 adjacent populated cell(s) (AB54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AB54 stops before 8 adjacent populated cell(s) (AC54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AB54 stops before 8 adjacent populated cell(s) (AC54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AC54 stops before 7 adjacent populated cell(s) (AD54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AC54 stops before 7 adjacent populated cell(s) (AD54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AD54 stops before 6 adjacent populated cell(s) (AE54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AD54 stops before 6 adjacent populated cell(s) (AE54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AE54 stops before 5 adjacent populated cell(s) (AF54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AE54 stops before 5 adjacent populated cell(s) (AF54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AF54 stops before 4 adjacent populated cell(s) (AG54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AF54 stops before 4 adjacent populated cell(s) (AG54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AG54 stops before 3 adjacent populated cell(s) (AH54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AG54 stops before 3 adjacent populated cell(s) (AH54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AH54 stops before 2 adjacent populated cell(s) (AI54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AH54 stops before 2 adjacent populated cell(s) (AI54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AI54 stops before 1 adjacent populated cell(s) (AJ54)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AI54 stops before 1 adjacent populated cell(s) (AJ54)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F67:H67 stops before 28 adjacent populated cell(s) (I67\u2026)."
+    }
+   ],
+   "issue_total": 309
+  },
+  "crest-wind.xlsx": {
+   "seconds": 4.3,
+   "upload_http": 201,
+   "upload_error": null,
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "id": "99d5fc4bb45448938e7e212bfbe888c2",
+    "results_keys": [
+     "blocked_operations",
+     "calc_settings",
+     "coverage",
+     "cycles",
+     "defined_names",
+     "external_links",
+     "issue_count",
+     "issues",
+     "sheets",
+     "timings_ms",
+     "totals",
+     "unsupported"
+    ]
+   },
+   "baseline_run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "dabb92c6cd564f459564a2e6aa8a8123",
+    "results_keys": [
+     "counts",
+     "engine",
+     "engine_ms",
+     "issues",
+     "mismatch_count",
+     "mismatches",
+     "verification"
+    ]
+   },
+   "semantic_run": {
+    "status": "succeeded",
+    "error": null,
+    "id": "f88ff2028b3f449ba22ac90a3595b67f",
+    "results_keys": [
+     "ai_review",
+     "baseline_used",
+     "concepts",
+     "custom_concepts",
+     "deterministic_ms",
+     "methodology_findings",
+     "methodology_not_assessed",
+     "note_claims",
+     "note_findings",
+     "overview",
+     "sheet_roles"
+    ]
+   },
+   "sheets": 6,
+   "summary_totals": {
+    "cells": null,
+    "formulas": null,
+    "constants": null,
+    "external_links": [],
+    "functions_unsupported": null
+   },
+   "baseline": {
+    "verification": "recalculated_cache_mismatch",
+    "display_verification": "recalculated_cache_mismatch",
+    "mismatch_count": 594,
+    "checked": null,
+    "engine": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "unsupported_functions": null,
+    "errors": null
+   },
+   "blocked_operations": [
+    "scenario"
+   ],
+   "calculation": {
+    "eligible": true,
+    "engine_available": true,
+    "active_version": true
+   },
+   "concepts": {
+    "capacity_ac_mw": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G7",
+     "label": "Generator Nameplate Capacity",
+     "unit": "kW",
+     "value": 10000,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G7",
+       "Generator Nameplate Capacity"
+      ],
+      [
+       "Summary Results!D18",
+       "Generator Nameplate Capacity"
+      ],
+      [
+       "Summary Results!C18",
+       "Generator Nameplate Capacity"
+      ]
+     ],
+     "reasons": []
+    },
+    "tariff": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Annual Cash Flows & Returns!C7",
+       "\u00a2/kWh"
+      ],
+      [
+       "Cash Flow!F12",
+       "Tariff Rate (Fixed Portion)"
+      ],
+      [
+       "Cash Flow!G12",
+       "Tariff Rate (Fixed Portion)"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "calculated"
+     ]
+    },
+    "cuf": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G8",
+     "label": "Net Capacity Factor, Yr 1",
+     "unit": "%",
+     "value": 0.32,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G8",
+       "Net Capacity Factor, Yr 1"
+      ],
+      [
+       "Summary Results!D19",
+       "Net Capacity Factor, Yr 1"
+      ]
+     ],
+     "reasons": []
+    },
+    "degradation": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G10",
+     "label": "Annual Production Degradation",
+     "unit": "%",
+     "value": 0.005,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G10",
+       "Annual Production Degradation"
+      ]
+     ],
+     "reasons": []
+    },
+    "capex_total": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G32",
+       "Insurance, Yr 1 (% of Total Cost)"
+      ],
+      [
+       "Complex Inputs!B5",
+       "Sample inputs provided on this tab are illustrative only, all inputs must be provided and validated by the user."
+      ]
+     ],
+     "reasons": [
+      "cell Inputs!G32 also matches insurance"
+     ]
+    },
+    "opex_year1": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G27",
+       "Fixed O&M Expense, Yr 1"
+      ],
+      [
+       "Inputs!G28",
+       "Variable O&M Expense, Yr 1"
+      ],
+      [
+       "Inputs!Q68",
+       "# of months of O&M Expense"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates",
+      "competing_versions",
+      "component_of_derived"
+     ]
+    },
+    "opex_escalation": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G29",
+       "O&M Cost Inflation, initial period"
+      ],
+      [
+       "Inputs!G31",
+       "O&M Cost Inflation, thereafter"
+      ],
+      [
+       "Cash Flow!G26",
+       "Operating Expense Inflation Factor"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "insurance": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G32",
+       "Insurance, Yr 1 (% of Total Cost)"
+      ],
+      [
+       "Inputs!G33",
+       "Insurance, Yr 1 ($) (Provided for reference)"
+      ]
+     ],
+     "reasons": [
+      "cell Inputs!G32 also matches capex_total"
+     ]
+    },
+    "project_life": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G11",
+     "label": "Project Useful Life",
+     "unit": "years",
+     "value": 20,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G11",
+       "Project Useful Life"
+      ],
+      [
+       "Summary Results!D21",
+       "Project Useful Life"
+      ],
+      [
+       "Cash Flow!B175",
+       "Carry-Forward Scenario:"
+      ]
+     ],
+     "reasons": []
+    },
+    "interest_rate": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G43",
+       "Interest Rate (Annual)"
+      ],
+      [
+       "Inputs!G49",
+       "Interest Rate on Term Debt"
+      ],
+      [
+       "Summary Results!D34",
+       "Interest Rate on Term Debt"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates",
+      "competing_versions"
+     ]
+    },
+    "loan_tenor": {
+     "status": "auto_resolved",
+     "cell": "Inputs!G48",
+     "label": "Debt Term",
+     "unit": "years",
+     "value": 15,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G48",
+       "Debt Term"
+      ],
+      [
+       "Summary Results!D33",
+       "Debt Term"
+      ]
+     ],
+     "reasons": []
+    },
+    "tax_rate": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G70",
+       "Federal Income Tax Rate"
+      ],
+      [
+       "Inputs!G72",
+       "State Income Tax Rate"
+      ],
+      [
+       "Inputs!G74",
+       "Effective Income Tax Rate"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates",
+      "competing_versions",
+      "component_of_derived"
+     ]
+    },
+    "discount_rate": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G59",
+       "Weighted Average Cost of Capital (WACC)"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "calculated"
+     ]
+    },
+    "revenue": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!G15",
+       "Revenue from Tariff"
+      ],
+      [
+       "Cash Flow!G17",
+       "Market Revenue"
+      ],
+      [
+       "Cash Flow!G23",
+       "Project Revenue, All Sources"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "ebitda": {
+     "status": "auto_resolved",
+     "cell": "Cash Flow!G39",
+     "label": "EBITDA (Operating Income)",
+     "unit": null,
+     "value": 1821030.619319343,
+     "formula": "=G23+G35",
+     "alternatives": [
+      [
+       "Cash Flow!G39",
+       "EBITDA (Operating Income)"
+      ]
+     ],
+     "reasons": []
+    },
+    "equity_cash_flow": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!G49",
+       "Pre-Tax Cash Flow to Equity"
+      ],
+      [
+       "Cash Flow!G53",
+       "Pre-Tax Cash Flow to Equity"
+      ],
+      [
+       "Cash Flow!F54",
+       "Net Pre-Tax Cash Flow to Equity"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "equity_irr": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!D70",
+       "Pre-Tax (Cash-only) Equity IRR (over defined Useful Life)"
+      ],
+      [
+       "Cash Flow!D71",
+       "After Tax Equity IRR (over defined Useful Life)"
+      ],
+      [
+       "Cash Flow!B72",
+       "After Tax Equity IRR (over defined Useful Life)"
+      ]
+     ],
+     "reasons": [
+      "multiple_candidates"
+     ]
+    },
+    "min_dscr": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!F52",
+       "Actual Minimum DSCR, occurs in \u2192"
+      ],
+      [
+       "Inputs!G52",
+       "Actual Minimum DSCR, occurs in \u2192"
+      ],
+      [
+       "Summary Results!D10",
+       "Does modeled project meet minimum DSCR requirements?"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "unexpected_function"
+     ]
+    },
+    "avg_dscr": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Inputs!G55",
+       "Actual Average DSCR"
+      ],
+      [
+       "Summary Results!D11",
+       "Does modeled project meet average DSCR requirements?"
+      ],
+      [
+       "Inputs!G56",
+       "Average DSCR Check Cell (If \"Fail,\" read note ==>)"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "unexpected_function"
+     ]
+    },
+    "npv": {
+     "status": "needs_confirmation",
+     "cell": null,
+     "label": null,
+     "unit": null,
+     "value": null,
+     "formula": null,
+     "alternatives": [
+      [
+       "Cash Flow!K213",
+       "NPV"
+      ],
+      [
+       "Cash Flow!O213",
+       "NPV"
+      ],
+      [
+       "Cash Flow!G214",
+       "NPV"
+      ]
+     ],
+     "reasons": [
+      "weak_evidence",
+      "multiple_candidates",
+      "unexpected_function"
+     ]
+    }
+   },
+   "issues": [
+    {
+     "severity": "high",
+     "issue_class": "confirmed_defect",
+     "category": "model_health.circular_reference",
+     "description": "Circular reference across 105 cells and iterative calculation is off."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "SUM range $G$16:$G$20 stops before 1 adjacent populated cell(s) (G21)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "SUM range 'Complex Inputs'!$C$116:$C$119 stops before 1 adjacent populated cell(s) (C120)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:H54 stops before 28 adjacent populated cell(s) (I54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:H54 stops before 28 adjacent populated cell(s) (I54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:I54 stops before 27 adjacent populated cell(s) (J54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:I54 stops before 27 adjacent populated cell(s) (J54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:J54 stops before 26 adjacent populated cell(s) (K54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:J54 stops before 26 adjacent populated cell(s) (K54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:K54 stops before 25 adjacent populated cell(s) (L54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:K54 stops before 25 adjacent populated cell(s) (L54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:L54 stops before 24 adjacent populated cell(s) (M54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:L54 stops before 24 adjacent populated cell(s) (M54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:M54 stops before 23 adjacent populated cell(s) (N54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:M54 stops before 23 adjacent populated cell(s) (N54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:N54 stops before 22 adjacent populated cell(s) (O54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:N54 stops before 22 adjacent populated cell(s) (O54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:O54 stops before 21 adjacent populated cell(s) (P54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:O54 stops before 21 adjacent populated cell(s) (P54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:P54 stops before 20 adjacent populated cell(s) (Q54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:P54 stops before 20 adjacent populated cell(s) (Q54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Q54 stops before 19 adjacent populated cell(s) (R54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Q54 stops before 19 adjacent populated cell(s) (R54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:R54 stops before 18 adjacent populated cell(s) (S54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:R54 stops before 18 adjacent populated cell(s) (S54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:S54 stops before 17 adjacent populated cell(s) (T54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:S54 stops before 17 adjacent populated cell(s) (T54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:T54 stops before 16 adjacent populated cell(s) (U54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:T54 stops before 16 adjacent populated cell(s) (U54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:U54 stops before 15 adjacent populated cell(s) (V54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:U54 stops before 15 adjacent populated cell(s) (V54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:V54 stops before 14 adjacent populated cell(s) (W54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:V54 stops before 14 adjacent populated cell(s) (W54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:W54 stops before 13 adjacent populated cell(s) (X54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:W54 stops before 13 adjacent populated cell(s) (X54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:X54 stops before 12 adjacent populated cell(s) (Y54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:X54 stops before 12 adjacent populated cell(s) (Y54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Y54 stops before 11 adjacent populated cell(s) (Z54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Y54 stops before 11 adjacent populated cell(s) (Z54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Z54 stops before 10 adjacent populated cell(s) (AA54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:Z54 stops before 10 adjacent populated cell(s) (AA54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AA54 stops before 9 adjacent populated cell(s) (AB54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AA54 stops before 9 adjacent populated cell(s) (AB54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AB54 stops before 8 adjacent populated cell(s) (AC54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AB54 stops before 8 adjacent populated cell(s) (AC54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AC54 stops before 7 adjacent populated cell(s) (AD54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AC54 stops before 7 adjacent populated cell(s) (AD54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AD54 stops before 6 adjacent populated cell(s) (AE54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AD54 stops before 6 adjacent populated cell(s) (AE54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AE54 stops before 5 adjacent populated cell(s) (AF54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AE54 stops before 5 adjacent populated cell(s) (AF54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AF54 stops before 4 adjacent populated cell(s) (AG54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AF54 stops before 4 adjacent populated cell(s) (AG54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AG54 stops before 3 adjacent populated cell(s) (AH54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AG54 stops before 3 adjacent populated cell(s) (AH54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AH54 stops before 2 adjacent populated cell(s) (AI54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AH54 stops before 2 adjacent populated cell(s) (AI54\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AI54 stops before 1 adjacent populated cell(s) (AJ54)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F54:AI54 stops before 1 adjacent populated cell(s) (AJ54)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "IRR range $F67:H67 stops before 28 adjacent populated cell(s) (I67\u2026)."
+    }
+   ],
+   "issue_total": 174
+  }
+ }
+}

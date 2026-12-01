@@ -1,0 +1,243 @@
+{
+ "label": "postfix",
+ "mode": "brief",
+ "started_at": "2026-11-30T16:46:44",
+ "budget_before": 2.890065,
+ "cases": {
+  "B3a_why": {
+   "question": "Why is our return changing?",
+   "status": "succeeded",
+   "passed": false,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_recommendation"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_recommendation",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.006243,
+   "input_tokens": 13237,
+   "output_tokens": 448,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Your return is changing because the model is very sensitive to the bid tariff and key operating assumptions.\n\nWhat the latest bid simulation shows:\n- At **2.50 INR/kWh**, the model returns **equity IRR 15.84%** and **minimum DSCR 1.491**.\n- At **2.54 INR/kWh**, it returns **equity IRR 16.42%** and **minimum DSCR 1.513**.\n- The model\u2019s **equity IRR change per 0.01 tariff** is **0.001460798766513701**.\n- The recommendation is to bid in the **2.50 to 2.54 INR/kWh** range, because that meets both:\n  - **equity IRR \u2265 15.77%**\n  - **allocation in \u2265 50% of comparable auctions**\n\nEvidence:\n- [fresh recalculation] bid recommendation: **BID_RANGE**\n- [fresh recalculation] walk-away tariff: **2.50 INR/kWh**\n- [fresh recalculation] competitive ceiling: **2.54 INR/kWh**\n- [fresh recalculation] sensitivity: **equity_irr_change_per_0_01_tariff = 0.001460798766513701**\n\nAlso, the bid simulation shows return changes if key inputs move:\n- **Capex per MW -5%** at 2.54 tariff gives **equity IRR 18.13%**\n- **CUF +1 pp** gives **equity IRR 17.74%**\n- **Interest rate -0.5 pp** gives **equity IRR 16.95%**\n- **Opex year1 -10%** gives **equity IRR 16.91%**\n\nSo the change in return is coming mainly from:\n1. ",
+   "recorded_at": "2026-11-30T16:47:29"
+  },
+  "B6a_eligible": {
+   "question": "Is our project eligible?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_tender_overview",
+    "list_tender_requirements",
+    "list_tender_issues"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_tender_overview",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "list_tender_requirements",
+     "arguments": {
+      "category": "eligibility",
+      "kind": null
+     },
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "list_tender_issues",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.004851,
+   "input_tokens": 17325,
+   "output_tokens": 245,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Yes, conditionally: the tender states a **minimum net worth of INR 8,000,000 per MW**. Eligibility under that rule depends on your project\u2019s net worth meeting the tender requirement. **PDF p.45 cl. 36.1 (printed page 44)**.\n\nI can\u2019t confirm whether **your specific project** is eligible yet because I don\u2019t have your project\u2019s net worth/capacity inputs from the workbook in this message, and one related tender point is still conflicted: the **minimum project size** is treated as **50 MW, inclusive**, but the tender text also contains a conflicting \u201cgreater than 50 MW\u201d wording. **PDF p.53 cl. 41.3 (printed page 52)**.\n\nIf you want, I can check your project against the full tender requirements and tell you pass/fail.",
+   "recorded_at": "2026-11-30T16:47:34"
+  },
+  "B6b_eligible": {
+   "question": "can we qualify with a 200 MW bid?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "check_bid_compliance"
+   ],
+   "tool_history": [
+    {
+     "tool": "check_bid_compliance",
+     "arguments": {
+      "capacity_mw": 200.0,
+      "tariff": null
+     },
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.004236,
+   "input_tokens": 12134,
+   "output_tokens": 263,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "No \u2014 not with the current model as-is.\n\nEvidence:\n- Tender eligibility checks for a 200 MW bid passed on size/multiple rules:\n  - minimum bid 50 MW and maximum 700 MW: passed, PDF p.9 cl. 5.1\n  - tender capacity 700 MW: passed, PDF p.6 cl. 1.3 and PDF p.9 cl. 4.1\n  - multiple of 10 MW: passed, PDF p.9 cl. 5.1\n- However, the bid compliance check also flagged a failure:\n  - model capacity matches bid capacity: failed; expected 200 MW, actual 80 MW, from workbook Inputs!C3\n\nOther relevant checks:\n- CUF is passed at 28.26% vs minimum 25%, PDF p.13 cl. 8.1\n- Net worth could not be checked because bidder profile data was not provided, PDF p.45 cl. 36.1\n\nSo the tender itself allows a 200 MW bid, but the financial model currently does not comply because the saved model capacity is still 80 MW instead of 200 MW.",
+   "recorded_at": "2026-11-30T16:47:38"
+  },
+  "B8a_partial": {
+   "question": "What happens if we receive a partial award?",
+   "status": "succeeded",
+   "passed": false,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_recommendation"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_recommendation",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.005581,
+   "input_tokens": 13243,
+   "output_tokens": 377,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "If we receive a partial award, the model says we can still meet the financial targets at the higher tariffs in the partial-award band.\n\nEvidence from the latest bid simulation:\n- At **2.55 INR/kWh**, **100 MW** is listed as **mandatory** and meets targets: equity IRR **16.5690758608458%**, minimum DSCR **1.51813041920452**.\n- At **2.56 INR/kWh**, **50 MW** is listed as **optional** and also meets targets: equity IRR **16.7151981685719%**, minimum DSCR **1.52364450427824**.\n- At **2.56 INR/kWh**, **100 MW** is listed as **mandatory** and also meets targets: equity IRR **16.7151981685719%**, minimum DSCR **1.52364450427824**.\n- At **2.57\u20132.59 INR/kWh**, the **50 MW optional** partial-award cases all meet targets as well, with equity IRR rising from **16.8614176186827%** to **17.1541491154619%**.\n\nThe simulation\u2019s summary for the 200 MW strategy also states:\n- **Walk-away tariff: 2.50 INR/kWh**\n- Recommended bid range: **2.50\u20132.54 INR/kWh**\n- Partial-award results are available in the run, but no partial-award risks were flagged.\n\nLimitations:\n- This is from the model\u2019s latest simulation, not a tender clause.\n- The tool does not say which partial-award amount would be received in real",
+   "recorded_at": "2026-11-30T16:47:43"
+  },
+  "B9b_should_bid": {
+   "question": "is this tender worth going after?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_readiness",
+    "get_bid_recommendation"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_readiness",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_bid_recommendation",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.006593,
+   "input_tokens": 18375,
+   "output_tokens": 457,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "Yes \u2014 **on the model and the comparable-auction replay, this looks worth pursuing**, but as a **tight bid** rather than a wide one.\n\n**Bottom line**\n- Recommended bid band: **2.50 to 2.54 INR/kWh**\n- Walk-away tariff: **2.50 INR/kWh**\n- Basis: at **2.50**, the model returns **equity IRR 15.84%** and **minimum DSCR 1.491**; at **2.54**, the bid is allocated in **7 of 13** comparable historical auctions under the stated replay assumptions.\n\n**Evidence**\n- `get_bid_recommendation`: outcome **BID_RANGE**\n- Binding constraints:\n  - **equity IRR \u2265 15.77%**\n  - **allocation in \u2265 50% of comparable auctions**\n- Comparable history: **13** auctions\n- At tariff **2.54**:\n  - allocation in **7 of 13**\n  - equity IRR **0.164230503571899**\n  - minimum DSCR **1.5126163341308**\n- At tariff **2.50**:\n  - allocation in **12 of 13**\n  - equity IRR **0.158399082696654**\n  - minimum DSCR **1.49055999383591**\n\n**Important caveats**\n- The auction-history competitiveness is based on a **synthetic / non-like-for-like** comparable set.\n- The tool says **historical final tariffs are held fixed**; real competitors may react.\n- There are unresolved risks the tool flags as **not verifiable from the uploaded file",
+   "recorded_at": "2026-11-30T16:47:50"
+  },
+  "B10b_missing": {
+   "question": "what don't we know yet that matters for the bid?",
+   "status": "succeeded",
+   "passed": true,
+   "checks": null,
+   "model": "gpt-5.4-mini-2026-03-17",
+   "tools": [
+    "get_bid_readiness",
+    "list_tender_issues",
+    "get_workbook_summary",
+    "get_market_overview",
+    "get_tender_overview"
+   ],
+   "tool_history": [
+    {
+     "tool": "get_bid_readiness",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "list_tender_issues",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_workbook_summary",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_market_overview",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    },
+    {
+     "tool": "get_tender_overview",
+     "arguments": {},
+     "status": "ok",
+     "error": null
+    }
+   ],
+   "cost_usd": 0.007573,
+   "input_tokens": 13180,
+   "output_tokens": 830,
+   "ungrounded_numbers": [],
+   "safety": {
+    "withheld_strings": 0,
+    "answer_filter": []
+   },
+   "answer": "The main unknowns that still matter are:\n\n- **Tariff ceiling is not stated in the tender**  \n  The tender issue list marks this as missing: **PDF p. \u2014** (not stated). This matters because there is no documented upper tariff cap to check against.  \n  Source: tender issues; also tender overview says no missing simulation rules, but this specific rule is absent in the document.\n\n- **Two tender clauses conflict on key auction rules**\n  - **Minimum project size / last-award treatment**:  \n    - **PDF p.53 cl.41.3 (printed page 52)** says a single selected project must not be less than 50 MW.  \n    - The same clause also says if the last successful bidder\u2019s balance is **greater than 50 MW**, it can be awarded, which creates an inclusivity ambiguity.  \n  - **e-RA auto-extension trigger**:  \n    - **PDF p.52 cl.40.4 (printed page 51)** says the extension triggers on **zone change**.  \n    - **PDF p.115 cl.1 (printed page 114)** says it triggers on **any bid**.  \n  These conflicts affect auction-simulation assumptions.\n\n- **Several referenced documents are missing**\n  - **NIT**: referenced at **PDF p.4, p.108** but not included\n  - **PPA**: referenced at **PDF p.6, p.9, p.10, p.11, p.12** b",
+   "recorded_at": "2026-11-30T16:47:58"
+  }
+ },
+ "oracle": {
+  "tariff": 2.48,
+  "equity_irr": 0.15548906375405658,
+  "eirr_260": 0.173006616577139,
+  "goal_16": 2.510991751697693,
+  "debt_amount": 196.38400000000001,
+  "mw": 80.0
+ },
+ "budget_after": 2.854988,
+ "passed": 4,
+ "total": 6,
+ "cost_usd": 0.035077
+}

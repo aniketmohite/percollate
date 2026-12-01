@@ -1,0 +1,342 @@
+{
+ "started": "2026-12-01T02:37:28",
+ "mem_guard_mb": 5000,
+ "cases": [
+  {
+   "name": "xml_billion_laughs_sharedstrings",
+   "expect": "reject_or_safe",
+   "bytes": 1919,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_billion_laughs_sheet",
+   "expect": "reject_or_safe",
+   "bytes": 1906,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_billion_laughs_workbook",
+   "expect": "reject_or_safe",
+   "bytes": 1919,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_billion_laughs_styles_lo_only",
+   "expect": "reject_or_safe",
+   "bytes": 2159,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_xxe_file_sharedstrings",
+   "expect": "reject_or_safe",
+   "bytes": 1914,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_xxe_file_sheet_inline",
+   "expect": "reject_or_safe",
+   "bytes": 1931,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_xxe_http",
+   "expect": "reject_or_safe",
+   "bytes": 1862,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xml_external_dtd",
+   "expect": "reject_or_safe",
+   "bytes": 1841,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook contains an XML document type declaration (DTD), which Excel files never use; it is refused for safety. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_duplicate_part_names",
+   "expect": "reject_or_consistent",
+   "bytes": 2086,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "FILE_CORRUPT",
+    "message": "The workbook package contains duplicate parts. Re-save the file in Excel and upload it again."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_many_entries",
+   "expect": "reject",
+   "bytes": 241088,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "ZIP_BOMB_SUSPECTED",
+    "message": "The workbook package has too many parts (2106)."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 118,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_ratio_bomb_part",
+   "expect": "reject",
+   "bytes": 124227,
+   "upload_http": 422,
+   "upload_error": {
+    "code": "ZIP_BOMB_SUSPECTED",
+    "message": "The workbook package has a suspicious compression ratio."
+   },
+   "seconds": 0.0,
+   "peak_tree_rss_mb": 119,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "zip_symlink_entry",
+   "expect": "reject_or_safe",
+   "bytes": 1921,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 276,
+    "blockers": null
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 850
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":null,\"saved\":null,\"formula\":null,\"verification\":null,\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"a274381358394dbc9ce29823aec53249\"},{\"cell\":\"Data!B2\",\"fresh\":6.0,\"saved\":6.0,\"formula\":\"=B1*3\",\"verification\":\"verified_against_cache\",\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.3,
+   "peak_tree_rss_mb": 308,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xlsx_200mb_sheet_xml_under_ratio",
+   "expect": "reject_or_bounded",
+   "bytes": 20479086,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "blocked",
+    "error": null,
+    "ms": 768,
+    "blockers": [
+     [
+      "LIMIT_EXCEEDED",
+      "Workbook too large to analyse: more than 1000000 populated cells."
+     ]
+    ]
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.8,
+   "peak_tree_rss_mb": 253,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xlsx_1m_cells_at_limit",
+   "expect": "bounded",
+   "bytes": 3325647,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 13229,
+    "blockers": null
+   },
+   "baseline": {
+    "status": "succeeded",
+    "error": null,
+    "ms": 5874
+   },
+   "baseline_values": "{\"values\":[{\"cell\":\"Data!A2\",\"fresh\":null,\"saved\":null,\"formula\":null,\"verification\":null,\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"0dbf6397112546088efe9ca092fe42c1\"},{\"cell\":\"Data!B2\",\"fresh\":null,\"saved\":null,\"formula\":null,\"verification\":null,\"engine\":\"LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b\",\"baseline_run_id\":\"0dbf63971125",
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 20.2,
+   "peak_tree_rss_mb": 1093,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  },
+  {
+   "name": "xlsx_2m_cells_over_limit",
+   "expect": "reject_or_bounded",
+   "bytes": 6670226,
+   "upload_http": 201,
+   "upload_error": null,
+   "stored_name": "m.xlsx",
+   "flags": {
+    "calculation_eligible": true,
+    "issues": []
+   },
+   "analysis": {
+    "status": "blocked",
+    "error": null,
+    "ms": 751,
+    "blockers": [
+     [
+      "LIMIT_EXCEEDED",
+      "Workbook too large to analyse: more than 1000000 populated cells."
+     ]
+    ]
+   },
+   "download": {
+    "http": 200,
+    "content_disposition": "attachment; filename=\"m.xlsx\"",
+    "set_cookie": null,
+    "identical": true
+   },
+   "seconds": 1.2,
+   "peak_tree_rss_mb": 625,
+   "memory_guard_tripped": false,
+   "listener_hits": [],
+   "canary_leaked": false,
+   "server_alive": true,
+   "safe": true
+  }
+ ],
+ "server_log_tracebacks": 0,
+ "orphan_soffice_after": 0,
+ "unsafe": []
+}

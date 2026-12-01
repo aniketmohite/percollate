@@ -1,0 +1,71 @@
+{
+ "recorded_at": "2026-12-01T00:58:00",
+ "phase": "6B",
+ "source_tree": {
+  "git_head": "167afdd (Initial commit; all Phase 1-6A work is uncommitted)",
+  "files_in_manifest": 5188,
+  "manifest": "tmp/phase6b/pretest_manifest.sha256 (sha256 897496d31a5a3f389a1504b12f52ce058f4416d2e7d3311fce856e4675b3b6a0)",
+  "snapshot": "tmp/phase6b/pretest_snapshot_20261201T004634.tar.gz (sha256 f64900606d7302bcb0b1eef8f2e00ba8af74757bd8308469f07162a56c7b5f36; local, git-ignored)"
+ },
+ "toolchain": {
+  "uv": "0.8.2",
+  "python": "3.12.11",
+  "node": "v22.16.0",
+  "npm": "10.9.2",
+  "libreoffice": "26.8.3.1",
+  "tesseract": "5.5.5",
+  "os": "macOS 26.6.2",
+  "cpus": 10,
+  "memory_gb": 16
+ },
+ "backend_packages": {
+  "alembic": "1.16.5",
+  "fastapi": "0.118.0",
+  "httpx": "0.28.1",
+  "openpyxl": "3.1.5",
+  "pdfplumber": "0.11.11",
+  "pdfminer-six": "20260107",
+  "pypdfium2": "5.15.2",
+  "pillow": "13.0.0",
+  "pydantic": "2.11.9",
+  "pydantic-settings": "2.11.0",
+  "pytest": "8.4.2",
+  "sqlalchemy": "2.0.43",
+  "starlette": "0.48.0",
+  "uvicorn": "0.37.0"
+ },
+ "backend_package_count": 37,
+ "configuration_variable_names_only": [
+  "PERCOLLATE_ALLOWED_ORIGINS",
+  "PERCOLLATE_CALC_WORKERS",
+  "PERCOLLATE_COOKIE_SECURE",
+  "PERCOLLATE_DATA_DIR",
+  "PERCOLLATE_LLM_API_KEY (present; value not read)",
+  "PERCOLLATE_LLM_MODEL=gpt-5.4-mini",
+  "PERCOLLATE_LLM_PRICING_TABLE",
+  "PERCOLLATE_LLM_PROVIDER=openai",
+  "PERCOLLATE_MAX_UPLOAD_MB",
+  "PERCOLLATE_RUN_TIMEOUT_SECONDS",
+  "PERCOLLATE_SESSION_TTL_MINUTES"
+ ],
+ "assessment_checksums": "all 4 OK against docs/phase-0/checksums.sha256; files read-only (r--r--r--)",
+ "regression": {
+  "backend": "371 passed, 27 skipped, 0 failed (pytest -q, full suite, 8m27s)",
+  "frontend_tsc": "OK",
+  "frontend_build": "OK (vite, 315.12 kB JS)",
+  "browser_hermetic": "23 passed, 5 skipped (live-only), 0 failed (Playwright chromium, ports 8766/5175; 8765 held by an unrelated local process)"
+ },
+ "readiness": {
+  "status": "ready",
+  "libreoffice": true,
+  "ocr": "tesseract 5.5.5 available",
+  "ai_assistant": "openai / gpt-5.4-mini configured server-side"
+ },
+ "live_budget": {
+  "approved_usd": 5.0,
+  "spent_usd": 2.149081,
+  "remaining_usd": 2.850919,
+  "ledger": "tmp/live_spend.json"
+ },
+ "note": "Recorded before any Phase 6B test was run against the application. The route-matrix and light adversarial-file runs that follow use this unmodified code (initial results)."
+}

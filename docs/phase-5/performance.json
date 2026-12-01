@@ -1,0 +1,56 @@
+{
+  "tender_parse_128_pages": {
+    "seconds_untraced": 4.4,
+    "seconds_with_tracemalloc": 23.5,
+    "peak_python_mb": 16,
+    "note": "Re-measured after releasing each PDF page once processed (before: 633 MB peak). Identical output (128 pages, 313 clauses, 173 tables)."
+  },
+  "tender_deterministic_extraction": {
+    "seconds": 0.2945,
+    "peak_python_mb": 1.1
+  },
+  "market_ingest_supplied_316_bids": {
+    "seconds": 0.202,
+    "peak_python_mb": 2.1
+  },
+  "market_ingest_50000_bid_rows_csv": {
+    "seconds": 6.5324,
+    "peak_python_mb": 170.2
+  },
+  "auction_allocation_13_bids": {
+    "seconds": 0.0004,
+    "peak_python_mb": 0.0
+  },
+  "historical_replay_one_tariff_13_auctions": {
+    "seconds": 0.0118,
+    "peak_python_mb": 0.1
+  },
+  "tender_analysis_run_api": {
+    "seconds": 6.2
+  },
+  "market_analysis_run_api": {
+    "seconds": 0.43
+  },
+  "bid_simulation_21_tariffs_one_capacity": {
+    "seconds": 5.72,
+    "libreoffice_recalculations": 34,
+    "timings_ms": {
+      "replay": 12,
+      "financial": 5326,
+      "total": 5339
+    },
+    "result_json_kb": 147.7
+  },
+  "bid_simulation_21_tariffs_three_capacities": {
+    "seconds": 11.22,
+    "libreoffice_recalculations": 75,
+    "timings_ms": {
+      "replay": 35,
+      "financial": 10638,
+      "total": 10674
+    },
+    "result_json_kb": 177.8
+  },
+  "process_max_rss_mb": 1429.6,
+  "machine_note": "Measured on the development Mac; LibreOffice headless; 2 calculation worker slots."
+}

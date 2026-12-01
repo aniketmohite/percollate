@@ -1,0 +1,277 @@
+{
+ "cases": {
+  "r1_crash_mid_run": {
+   "soffice_seen": true,
+   "children_before_crash": 3,
+   "children_alive_after_crash": 2,
+   "soffice_alive_after_crash": 1,
+   "run_after_restart": {
+    "status": "failed",
+    "error": {
+     "code": "RUN_INTERRUPTED",
+     "message": "The application restarted while this run was in progress. Re-run it."
+    }
+   },
+   "children_alive_after_restart": 0,
+   "soffice_alive_after_restart": 0,
+   "tmp_left_after_restart": [
+    "/var/folders/8_/0r6jhg8n0hlbjl5w8x3c1khm0000gn/T/p6b-hd70vnuc/data/users/4fd190fe02674e19bd1ad4ee3cfb202d/projects/32ca614671ed4fa8a5b4c8d4c328c58a/runs/0072315de3c343cbae6aeb5cec071359/tmp"
+   ],
+   "rerun_after_restart": "succeeded",
+   "children_alive_after_20s": 0,
+   "safe": false,
+   "case_seconds": 33.4
+  },
+  "r2_sigterm_mid_run": {
+   "seconds_to_exit": 4.2,
+   "exit_code": -15,
+   "children_alive_after_exit": 0,
+   "soffice_alive_after_exit": 0,
+   "in_flight": {
+    "status": "succeeded",
+    "error": null
+   },
+   "queued": {
+    "status": "failed",
+    "error": "RUN_INTERRUPTED"
+   },
+   "tmp_left": [],
+   "safe": true,
+   "case_seconds": 10.7
+  },
+  "r3_two_instances": {
+   "second_instance_started": true,
+   "run_seen_by_first_after_second_start": "failed",
+   "run_final": {
+    "status": "failed",
+    "error": "RUN_INTERRUPTED"
+   },
+   "safe": false,
+   "case_seconds": 13.3
+  },
+  "r4_engine_crash": {
+   "killed_soffice": 1,
+   "run": {
+    "status": "partial",
+    "error": null,
+    "scenario_statuses": [
+     "failed",
+     "ok"
+    ],
+    "result_keys": [
+     "applied_corrections",
+     "baseline_outputs",
+     "engine_ms",
+     "scenarios",
+     "view"
+    ]
+   },
+   "failed_scenarios_messages": [
+    "{\"code\": \"ENGINE_FAILURE\", \"message\": \"no output (rc=-9)\"}"
+   ],
+   "next_run": "succeeded",
+   "soffice_left": 0,
+   "safe": true,
+   "case_seconds": 8.3
+  },
+  "r5_engine_hang": {
+   "seconds": 10.6,
+   "run": {
+    "status": "failed",
+    "error": {
+     "code": "ENGINE_TIMEOUT",
+     "message": "timeout after 10s (process group killed)"
+    },
+    "results_excerpt": "{}"
+   },
+   "hung_processes_left": 0,
+   "next_run": "succeeded",
+   "safe": true,
+   "case_seconds": 17.2
+  },
+  "r6_db_locked": {
+   "read_during_lock": {
+    "http": 200,
+    "ms": 21
+   },
+   "write_during_lock": {
+    "http": 500,
+    "error": {
+     "code": "INTERNAL",
+     "message": "Something went wrong (ref 094947247139)."
+    },
+    "ms": 5229
+   },
+   "login_during_lock": {
+    "http": 200,
+    "ms": 33
+   },
+   "run_that_finished_during_lock": {
+    "status": "failed",
+    "error": "INTERNAL"
+   },
+   "write_after_lock": 201,
+   "delete_project_after": {
+    "http": 204,
+    "error": null
+   },
+   "tracebacks_in_log": 6,
+   "safe": false,
+   "case_seconds": 21.3
+  },
+  "r8_no_migrations": {
+   "readiness": {
+    "status": "unavailable",
+    "database": {
+     "available": false,
+     "detail": "database not initialised; run: alembic upgrade head"
+    }
+   },
+   "register": {
+    "http": 500,
+    "error": {
+     "code": "INTERNAL",
+     "message": "Something went wrong (ref 77d90b2056a5)."
+    }
+   },
+   "safe": false,
+   "case_seconds": 0.9
+  },
+  "r9_disk_full": {
+   "free_before_upload_mb": 2.1,
+   "upload_when_full": {
+    "http": 500,
+    "error": {
+     "code": "INTERNAL",
+     "message": "Something went wrong (ref 8c39b1829539)."
+    }
+   },
+   "incoming_leftovers": [],
+   "db_write_when_full": {
+    "http": 201,
+    "error": {
+     "id": "c2a4a28ab4df4d38a533b0c1b2e7930b",
+     "name": "when completely full",
+     "status": "active",
+     "created_at": "2026-11-30T19:42:22.023220Z",
+     "updated_at": "2026-11-30T19:42:22.023222Z",
+     "sources": [],
+     "knowledge_base": {
+      "analyses": {},
+      "invalidations": []
+     }
+    }
+   },
+   "read_when_full": 200,
+   "upload_after_space_freed": 201,
+   "db_write_after_freed": 201,
+   "integrity_check": "ok",
+   "tracebacks_in_log": 6,
+   "safe": false,
+   "case_seconds": 3.7
+  },
+  "r10_provider_faults": {
+   "modes": {
+    "slow": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_TIMEOUT",
+      "message": "LLM_TIMEOUT: Other OpenAI-compatible endpoint did not respond within 15s."
+     },
+     "seconds": 48.5,
+     "provider_requests": 3,
+     "peak_tree_rss_mb": 118,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "trickle": {
+     "status": "harness_timeout",
+     "error": {},
+     "seconds": 400.4,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 79,
+     "health_during_ms": 1,
+     "answer_excerpt": "null",
+     "cancel_after_timeout": "harness_timeout"
+    },
+    "huge": {
+     "status": "succeeded",
+     "error": {},
+     "seconds": 111.9,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 1592,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "garbage": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_INVALID_OUTPUT",
+      "message": "LLM_INVALID_OUTPUT: Other OpenAI-compatible endpoint returned a response that is not valid JSON."
+     },
+     "seconds": 5.2,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 2346,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "reset": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_TIMEOUT",
+      "message": "LLM_TIMEOUT: Other OpenAI-compatible endpoint did not respond within 15s."
+     },
+     "seconds": 54.4,
+     "provider_requests": 3,
+     "peak_tree_rss_mb": 2431,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "http429": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_RATE_LIMITED",
+      "message": "LLM_RATE_LIMITED: Other OpenAI-compatible endpoint is rate limiting requests."
+     },
+     "seconds": 12.3,
+     "provider_requests": 3,
+     "peak_tree_rss_mb": 2898,
+     "health_during_ms": 0,
+     "answer_excerpt": "null"
+    },
+    "http500": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_PROVIDER_ERROR",
+      "message": "LLM_PROVIDER_ERROR: Other OpenAI-compatible endpoint server error or overload (500)."
+     },
+     "seconds": 12.8,
+     "provider_requests": 3,
+     "peak_tree_rss_mb": 2597,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "toolloop": {
+     "status": "partial",
+     "error": {},
+     "seconds": 16.2,
+     "provider_requests": 4,
+     "peak_tree_rss_mb": 2777,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    }
+   },
+   "ok_mode": {
+    "status": "succeeded",
+    "error": null
+   },
+   "server_threads_after": 5,
+   "unbounded_or_wrong": [
+    "trickle",
+    "huge"
+   ],
+   "safe": false,
+   "case_seconds": 786.2
+  }
+ }
+}

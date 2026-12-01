@@ -1,0 +1,1041 @@
+{
+ "W1_base.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "Results!B10": 0.11004770653681317,
+   "Results!B11": 0.09338428769553297,
+   "Results!B12": 0.09991340968204854,
+   "Results!B13": -0.3391075396122005,
+   "Results!B14": -82.48183432819353,
+   "Results!B15": 1.042498687220793,
+   "Results!B16": 1.2169387666891354,
+   "Results!B17": 54149,
+   "Results!B18": 90.46889999999999,
+   "Results!B19": "OK",
+   "Results!B4": 615.0,
+   "Results!B7": 58.92177932216881
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Assumptions!F4": 2.8
+    },
+    "expected": {
+     "Results!B10": 0.15388050491414462,
+     "Results!B11": 0.12573618813025889,
+     "Results!B12": 0.11374589204898589,
+     "Results!B13": 54.84837012681362,
+     "Results!B14": -34.67079042204264,
+     "Results!B15": 1.1492357594806082,
+     "Results!B16": 1.3267293342706243,
+     "Results!B17": 54149,
+     "Results!B18": 99.3384
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Assumptions!K4": 0.085
+    },
+    "expected": {
+     "Results!B10": 0.1248616064352227,
+     "Results!B11": 0.10448158162039867,
+     "Results!B12": 0.09807076305284912,
+     "Results!B13": -7.562794651010449,
+     "Results!B14": -88.74087218562534,
+     "Results!B15": 1.1024737945966605,
+     "Results!B16": 1.2757420497370384,
+     "Results!B17": 54149,
+     "Results!B18": 90.46889999999999
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Assumptions!P4": "P90"
+    },
+    "expected": {
+     "Results!B10": 0.07748121253164497,
+     "Results!B11": 0.06764083182071834,
+     "Results!B12": 0.08915146446642719,
+     "Results!B13": -43.106488206924155,
+     "Results!B14": -121.99867517184634,
+     "Results!B15": 0.9637160706806862,
+     "Results!B16": 1.1344131817694911,
+     "Results!B17": 54149,
+     "Results!B18": 85.945455
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Assumptions!F4",
+   "output": "Results!B10",
+   "target": 0.14,
+   "expected": 2.7211496935884183,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Assumptions!B4",
+   "cuf": "Assumptions!C4",
+   "degradation_pct": "Assumptions!D4",
+   "hours": "Assumptions!E4",
+   "tariff": "Assumptions!F4",
+   "capex_cr_per_mw": "Assumptions!G4",
+   "opex_lakh_per_mw": "Assumptions!H4",
+   "opex_esc": "Assumptions!I4",
+   "debt_share": "Assumptions!J4",
+   "interest": "Assumptions!K4",
+   "tenor": "Assumptions!L4",
+   "tax": "Assumptions!M4",
+   "life": "Assumptions!N4",
+   "disc": "Assumptions!O4",
+   "case": "Assumptions!P4",
+   "cod": "Assumptions!Q4",
+   "fin_close": "Assumptions!R4"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "642a82ae3eab11c23a37b87be25a901bd79f0d503c085cf2886be3a5a20d46ef"
+ },
+ "W1_renamed.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "KPI Summary!B10": 0.11004770653681317,
+   "KPI Summary!B11": 0.09338428769553297,
+   "KPI Summary!B12": 0.09991340968204854,
+   "KPI Summary!B13": -0.3391075396122005,
+   "KPI Summary!B14": -82.48183432819353,
+   "KPI Summary!B15": 1.042498687220793,
+   "KPI Summary!B16": 1.2169387666891354,
+   "KPI Summary!B17": 54149,
+   "KPI Summary!B18": 90.46889999999999,
+   "KPI Summary!B19": "OK",
+   "KPI Summary!B4": 615.0,
+   "KPI Summary!B7": 58.92177932216881
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Inputs & Drivers!F4": 2.8
+    },
+    "expected": {
+     "KPI Summary!B10": 0.15388050491414462,
+     "KPI Summary!B11": 0.12573618813025889,
+     "KPI Summary!B12": 0.11374589204898589,
+     "KPI Summary!B13": 54.84837012681362,
+     "KPI Summary!B14": -34.67079042204264,
+     "KPI Summary!B15": 1.1492357594806082,
+     "KPI Summary!B16": 1.3267293342706243,
+     "KPI Summary!B17": 54149,
+     "KPI Summary!B18": 99.3384
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Inputs & Drivers!K4": 0.085
+    },
+    "expected": {
+     "KPI Summary!B10": 0.1248616064352227,
+     "KPI Summary!B11": 0.10448158162039867,
+     "KPI Summary!B12": 0.09807076305284912,
+     "KPI Summary!B13": -7.562794651010449,
+     "KPI Summary!B14": -88.74087218562534,
+     "KPI Summary!B15": 1.1024737945966605,
+     "KPI Summary!B16": 1.2757420497370384,
+     "KPI Summary!B17": 54149,
+     "KPI Summary!B18": 90.46889999999999
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Inputs & Drivers!P4": "P90"
+    },
+    "expected": {
+     "KPI Summary!B10": 0.07748121253164497,
+     "KPI Summary!B11": 0.06764083182071834,
+     "KPI Summary!B12": 0.08915146446642719,
+     "KPI Summary!B13": -43.106488206924155,
+     "KPI Summary!B14": -121.99867517184634,
+     "KPI Summary!B15": 0.9637160706806862,
+     "KPI Summary!B16": 1.1344131817694911,
+     "KPI Summary!B17": 54149,
+     "KPI Summary!B18": 85.945455
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Inputs & Drivers!F4",
+   "output": "KPI Summary!B10",
+   "target": 0.14,
+   "expected": 2.7211496935884183,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Inputs & Drivers!B4",
+   "cuf": "Inputs & Drivers!C4",
+   "degradation_pct": "Inputs & Drivers!D4",
+   "hours": "Inputs & Drivers!E4",
+   "tariff": "Inputs & Drivers!F4",
+   "capex_cr_per_mw": "Inputs & Drivers!G4",
+   "opex_lakh_per_mw": "Inputs & Drivers!H4",
+   "opex_esc": "Inputs & Drivers!I4",
+   "debt_share": "Inputs & Drivers!J4",
+   "interest": "Inputs & Drivers!K4",
+   "tenor": "Inputs & Drivers!L4",
+   "tax": "Inputs & Drivers!M4",
+   "life": "Inputs & Drivers!N4",
+   "disc": "Inputs & Drivers!O4",
+   "case": "Inputs & Drivers!P4",
+   "cod": "Inputs & Drivers!Q4",
+   "fin_close": "Inputs & Drivers!R4"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "3391ba5bb3db524d4b8b3a35705bafb0f3e61872ce6465def55ac9e88964e090"
+ },
+ "W1_reordered.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "Results!B10": 0.11004770653681317,
+   "Results!B11": 0.09338428769553297,
+   "Results!B12": 0.09991340968204854,
+   "Results!B13": -0.3391075396122005,
+   "Results!B14": -82.48183432819353,
+   "Results!B15": 1.042498687220793,
+   "Results!B16": 1.2169387666891354,
+   "Results!B17": 54149,
+   "Results!B18": 90.46889999999999,
+   "Results!B19": "OK",
+   "Results!B4": 615.0,
+   "Results!B7": 58.92177932216881
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Assumptions!F4": 2.8
+    },
+    "expected": {
+     "Results!B10": 0.15388050491414462,
+     "Results!B11": 0.12573618813025889,
+     "Results!B12": 0.11374589204898589,
+     "Results!B13": 54.84837012681362,
+     "Results!B14": -34.67079042204264,
+     "Results!B15": 1.1492357594806082,
+     "Results!B16": 1.3267293342706243,
+     "Results!B17": 54149,
+     "Results!B18": 99.3384
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Assumptions!K4": 0.085
+    },
+    "expected": {
+     "Results!B10": 0.1248616064352227,
+     "Results!B11": 0.10448158162039867,
+     "Results!B12": 0.09807076305284912,
+     "Results!B13": -7.562794651010449,
+     "Results!B14": -88.74087218562534,
+     "Results!B15": 1.1024737945966605,
+     "Results!B16": 1.2757420497370384,
+     "Results!B17": 54149,
+     "Results!B18": 90.46889999999999
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Assumptions!P4": "P90"
+    },
+    "expected": {
+     "Results!B10": 0.07748121253164497,
+     "Results!B11": 0.06764083182071834,
+     "Results!B12": 0.08915146446642719,
+     "Results!B13": -43.106488206924155,
+     "Results!B14": -121.99867517184634,
+     "Results!B15": 0.9637160706806862,
+     "Results!B16": 1.1344131817694911,
+     "Results!B17": 54149,
+     "Results!B18": 85.945455
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Assumptions!F4",
+   "output": "Results!B10",
+   "target": 0.14,
+   "expected": 2.7211496935884183,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Assumptions!B4",
+   "cuf": "Assumptions!C4",
+   "degradation_pct": "Assumptions!D4",
+   "hours": "Assumptions!E4",
+   "tariff": "Assumptions!F4",
+   "capex_cr_per_mw": "Assumptions!G4",
+   "opex_lakh_per_mw": "Assumptions!H4",
+   "opex_esc": "Assumptions!I4",
+   "debt_share": "Assumptions!J4",
+   "interest": "Assumptions!K4",
+   "tenor": "Assumptions!L4",
+   "tax": "Assumptions!M4",
+   "life": "Assumptions!N4",
+   "disc": "Assumptions!O4",
+   "case": "Assumptions!P4",
+   "cod": "Assumptions!Q4",
+   "fin_close": "Assumptions!R4"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "dd39e3da81c1774bec0a146b2b5e36c033475f1a30ccdab2684a7498f4d9ca9b"
+ },
+ "W1_relocated.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "Results!B10": 0.11004770653681317,
+   "Results!B11": 0.09338428769553297,
+   "Results!B12": 0.09991340968204854,
+   "Results!B13": -0.3391075396122005,
+   "Results!B14": -82.48183432819353,
+   "Results!B15": 1.042498687220793,
+   "Results!B16": 1.2169387666891354,
+   "Results!B17": 54149,
+   "Results!B18": 90.46889999999999,
+   "Results!B19": "OK",
+   "Results!B4": 615.0,
+   "Results!B7": 58.92177932216881
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Assumptions!I10": 2.8
+    },
+    "expected": {
+     "Results!B10": 0.15388050491414462,
+     "Results!B11": 0.12573618813025889,
+     "Results!B12": 0.11374589204898589,
+     "Results!B13": 54.84837012681362,
+     "Results!B14": -34.67079042204264,
+     "Results!B15": 1.1492357594806082,
+     "Results!B16": 1.3267293342706243,
+     "Results!B17": 54149,
+     "Results!B18": 99.3384
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Assumptions!N10": 0.085
+    },
+    "expected": {
+     "Results!B10": 0.1248616064352227,
+     "Results!B11": 0.10448158162039867,
+     "Results!B12": 0.09807076305284912,
+     "Results!B13": -7.562794651010449,
+     "Results!B14": -88.74087218562534,
+     "Results!B15": 1.1024737945966605,
+     "Results!B16": 1.2757420497370384,
+     "Results!B17": 54149,
+     "Results!B18": 90.46889999999999
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Assumptions!S10": "P90"
+    },
+    "expected": {
+     "Results!B10": 0.07748121253164497,
+     "Results!B11": 0.06764083182071834,
+     "Results!B12": 0.08915146446642719,
+     "Results!B13": -43.106488206924155,
+     "Results!B14": -121.99867517184634,
+     "Results!B15": 0.9637160706806862,
+     "Results!B16": 1.1344131817694911,
+     "Results!B17": 54149,
+     "Results!B18": 85.945455
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Assumptions!I10",
+   "output": "Results!B10",
+   "target": 0.14,
+   "expected": 2.7211496935884183,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Assumptions!E10",
+   "cuf": "Assumptions!F10",
+   "degradation_pct": "Assumptions!G10",
+   "hours": "Assumptions!H10",
+   "tariff": "Assumptions!I10",
+   "capex_cr_per_mw": "Assumptions!J10",
+   "opex_lakh_per_mw": "Assumptions!K10",
+   "opex_esc": "Assumptions!L10",
+   "debt_share": "Assumptions!M10",
+   "interest": "Assumptions!N10",
+   "tenor": "Assumptions!O10",
+   "tax": "Assumptions!P10",
+   "life": "Assumptions!Q10",
+   "disc": "Assumptions!R10",
+   "case": "Assumptions!S10",
+   "cod": "Assumptions!T10",
+   "fin_close": "Assumptions!U10"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "0b34df98996889d4949787f0a6e1b4e0f9e070f57477c735678b36217855181c"
+ },
+ "W1_extra_hidden.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "Results!B10": 0.11004770653681317,
+   "Results!B11": 0.09338428769553297,
+   "Results!B12": 0.09991340968204854,
+   "Results!B13": -0.3391075396122005,
+   "Results!B14": -82.48183432819353,
+   "Results!B15": 1.042498687220793,
+   "Results!B16": 1.2169387666891354,
+   "Results!B17": 54149,
+   "Results!B18": 90.46889999999999,
+   "Results!B19": "OK",
+   "Results!B4": 615.0,
+   "Results!B7": 58.92177932216881
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Assumptions!F4": 2.8
+    },
+    "expected": {
+     "Results!B10": 0.15388050491414462,
+     "Results!B11": 0.12573618813025889,
+     "Results!B12": 0.11374589204898589,
+     "Results!B13": 54.84837012681362,
+     "Results!B14": -34.67079042204264,
+     "Results!B15": 1.1492357594806082,
+     "Results!B16": 1.3267293342706243,
+     "Results!B17": 54149,
+     "Results!B18": 99.3384
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Assumptions!K4": 0.085
+    },
+    "expected": {
+     "Results!B10": 0.1248616064352227,
+     "Results!B11": 0.10448158162039867,
+     "Results!B12": 0.09807076305284912,
+     "Results!B13": -7.562794651010449,
+     "Results!B14": -88.74087218562534,
+     "Results!B15": 1.1024737945966605,
+     "Results!B16": 1.2757420497370384,
+     "Results!B17": 54149,
+     "Results!B18": 90.46889999999999
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Assumptions!P4": "P90"
+    },
+    "expected": {
+     "Results!B10": 0.07748121253164497,
+     "Results!B11": 0.06764083182071834,
+     "Results!B12": 0.08915146446642719,
+     "Results!B13": -43.106488206924155,
+     "Results!B14": -121.99867517184634,
+     "Results!B15": 0.9637160706806862,
+     "Results!B16": 1.1344131817694911,
+     "Results!B17": 54149,
+     "Results!B18": 85.945455
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Assumptions!F4",
+   "output": "Results!B10",
+   "target": 0.14,
+   "expected": 2.7211496935884183,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Assumptions!B4",
+   "cuf": "Assumptions!C4",
+   "degradation_pct": "Assumptions!D4",
+   "hours": "Assumptions!E4",
+   "tariff": "Assumptions!F4",
+   "capex_cr_per_mw": "Assumptions!G4",
+   "opex_lakh_per_mw": "Assumptions!H4",
+   "opex_esc": "Assumptions!I4",
+   "debt_share": "Assumptions!J4",
+   "interest": "Assumptions!K4",
+   "tenor": "Assumptions!L4",
+   "tax": "Assumptions!M4",
+   "life": "Assumptions!N4",
+   "disc": "Assumptions!O4",
+   "case": "Assumptions!P4",
+   "cod": "Assumptions!Q4",
+   "fin_close": "Assumptions!R4"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "b0b999c41b2edba2454eae8ea72dcd817c8f26e143c85e6212521b02bc19e7bd"
+ },
+ "W1_named_ranges.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "Results!B10": 0.11004770653681317,
+   "Results!B11": 0.09338428769553297,
+   "Results!B12": 0.09991340968204854,
+   "Results!B13": -0.3391075396122005,
+   "Results!B14": -82.48183432819353,
+   "Results!B15": 1.042498687220793,
+   "Results!B16": 1.2169387666891354,
+   "Results!B17": 54149,
+   "Results!B18": 90.46889999999999,
+   "Results!B19": "OK",
+   "Results!B4": 615.0,
+   "Results!B7": 58.92177932216881
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Assumptions!F4": 2.8
+    },
+    "expected": {
+     "Results!B10": 0.15388050491414462,
+     "Results!B11": 0.12573618813025889,
+     "Results!B12": 0.11374589204898589,
+     "Results!B13": 54.84837012681362,
+     "Results!B14": -34.67079042204264,
+     "Results!B15": 1.1492357594806082,
+     "Results!B16": 1.3267293342706243,
+     "Results!B17": 54149,
+     "Results!B18": 99.3384
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Assumptions!K4": 0.085
+    },
+    "expected": {
+     "Results!B10": 0.1248616064352227,
+     "Results!B11": 0.10448158162039867,
+     "Results!B12": 0.09807076305284912,
+     "Results!B13": -7.562794651010449,
+     "Results!B14": -88.74087218562534,
+     "Results!B15": 1.1024737945966605,
+     "Results!B16": 1.2757420497370384,
+     "Results!B17": 54149,
+     "Results!B18": 90.46889999999999
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Assumptions!P4": "P90"
+    },
+    "expected": {
+     "Results!B10": 0.07748121253164497,
+     "Results!B11": 0.06764083182071834,
+     "Results!B12": 0.08915146446642719,
+     "Results!B13": -43.106488206924155,
+     "Results!B14": -121.99867517184634,
+     "Results!B15": 0.9637160706806862,
+     "Results!B16": 1.1344131817694911,
+     "Results!B17": 54149,
+     "Results!B18": 85.945455
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Assumptions!F4",
+   "output": "Results!B10",
+   "target": 0.14,
+   "expected": 2.7211496935884183,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Assumptions!B4",
+   "cuf": "Assumptions!C4",
+   "degradation_pct": "Assumptions!D4",
+   "hours": "Assumptions!E4",
+   "tariff": "Assumptions!F4",
+   "capex_cr_per_mw": "Assumptions!G4",
+   "opex_lakh_per_mw": "Assumptions!H4",
+   "opex_esc": "Assumptions!I4",
+   "debt_share": "Assumptions!J4",
+   "interest": "Assumptions!K4",
+   "tenor": "Assumptions!L4",
+   "tax": "Assumptions!M4",
+   "life": "Assumptions!N4",
+   "disc": "Assumptions!O4",
+   "case": "Assumptions!P4",
+   "cod": "Assumptions!Q4",
+   "fin_close": "Assumptions!R4"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "b43b24490bbbb33f5841dc57c7be743ef4e3cff35f0da7aa00649c4b9c506c2e"
+ },
+ "W1_alt_inputs.xlsx": {
+  "kind": "independent_pf",
+  "outputs": {
+   "Results!B10": 0.12785877026318715,
+   "Results!B11": 0.10677982411304876,
+   "Results!B12": 0.10101131343963787,
+   "Results!B13": 2.4591084217445314,
+   "Results!B14": -48.66227444506884,
+   "Results!B15": 1.1043658442703042,
+   "Results!B16": 1.2770481942743126,
+   "Results!B17": 54149,
+   "Results!B18": 56.622888,
+   "Results!B19": "OK",
+   "Results!B4": 380.06999999999994,
+   "Results!B7": 34.94683351223221
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.80",
+    "overrides": {
+     "Assumptions!F4": 2.8
+    },
+    "expected": {
+     "Results!B10": 0.12785877026318715,
+     "Results!B11": 0.10677982411304876,
+     "Results!B12": 0.10101131343963787,
+     "Results!B13": 2.4591084217445314,
+     "Results!B14": -48.66227444506884,
+     "Results!B15": 1.1043658442703042,
+     "Results!B16": 1.2770481942743126,
+     "Results!B17": 54149,
+     "Results!B18": 56.622888
+    }
+   },
+   {
+    "id": "interest_8.5",
+    "overrides": {
+     "Assumptions!K4": 0.085
+    },
+    "expected": {
+     "Results!B10": 0.1323010855026453,
+     "Results!B11": 0.11003419934551772,
+     "Results!B12": 0.10046404884574989,
+     "Results!B13": 1.1287307108643176,
+     "Results!B14": -49.81499547249456,
+     "Results!B15": 1.123333848128175,
+     "Results!B16": 1.2956191131034507,
+     "Results!B17": 54149,
+     "Results!B18": 56.622888
+    }
+   },
+   {
+    "id": "case_P90_text",
+    "overrides": {
+     "Assumptions!P4": "P90"
+    },
+    "expected": {
+     "Results!B10": 0.12785877026318715,
+     "Results!B11": 0.10677982411304876,
+     "Results!B12": 0.10101131343963787,
+     "Results!B13": 2.4591084217445314,
+     "Results!B14": -48.66227444506884,
+     "Results!B15": 1.1043658442703042,
+     "Results!B16": 1.2770481942743126,
+     "Results!B17": 54149,
+     "Results!B18": 56.622888
+    }
+   }
+  ],
+  "goal_seek": {
+   "input": "Assumptions!F4",
+   "output": "Results!B10",
+   "target": 0.14,
+   "expected": 2.8748348093009284,
+   "tol": 5e-05
+  },
+  "inputs": {
+   "capacity_mw": "Assumptions!B4",
+   "cuf": "Assumptions!C4",
+   "degradation_pct": "Assumptions!D4",
+   "hours": "Assumptions!E4",
+   "tariff": "Assumptions!F4",
+   "capex_cr_per_mw": "Assumptions!G4",
+   "opex_lakh_per_mw": "Assumptions!H4",
+   "opex_esc": "Assumptions!I4",
+   "debt_share": "Assumptions!J4",
+   "interest": "Assumptions!K4",
+   "tenor": "Assumptions!L4",
+   "tax": "Assumptions!M4",
+   "life": "Assumptions!N4",
+   "disc": "Assumptions!O4",
+   "case": "Assumptions!P4",
+   "cod": "Assumptions!Q4",
+   "fin_close": "Assumptions!R4"
+  },
+  "truth": "fixtures/reference.py::w1 (independent Python)",
+  "sha256": "1bc7c76c46c71727b6357b63ada280eb58d204f37d2243e8f11378a18272c666"
+ },
+ "W2_functions.xlsx": {
+  "kind": "functions",
+  "outputs": {
+   "Fn!B1": -1037.032089,
+   "Fn!B2": 1188.443412,
+   "Fn!B3": -0.021244848,
+   "Fn!B4": 0.086630948,
+   "Fn!B5": 0.373362535,
+   "Fn!B6": 2086.647602,
+   "Fn!B7": 40602,
+   "Fn!B8": 40602,
+   "Fn!B9": 2028,
+   "Fn!B10": 45716,
+   "Fn!B11": 365,
+   "Fn!B12": 0.4972677595628415,
+   "Fn!B13": 20,
+   "Fn!B14": 20,
+   "Fn!B15": 6,
+   "Fn!B16": 300,
+   "Fn!B17": 2,
+   "Fn!B18": 1,
+   "Fn!B19": 30,
+   "Fn!B20": "yes",
+   "Fn!B21": "b",
+   "Fn!B22": 50,
+   "Fn!B23": 20,
+   "Fn!B24": 2,
+   "Fn!B25": 140,
+   "Fn!B26": 2.68,
+   "Fn!B27": 2.67,
+   "Fn!B28": 3,
+   "Fn!B29": -1,
+   "Fn!B30": false,
+   "Fn!B31": 10,
+   "Fn!B32": 4
+  },
+  "truth": "Microsoft documentation examples + hand derivation",
+  "labels": {
+   "Fn!B1": "PMT",
+   "Fn!B2": "NPV",
+   "Fn!B3": "IRR5",
+   "Fn!B4": "IRR6",
+   "Fn!B5": "XIRR",
+   "Fn!B6": "XNPV",
+   "Fn!B7": "EDATE",
+   "Fn!B8": "EOMONTH",
+   "Fn!B9": "YEAR",
+   "Fn!B10": "DATEADD",
+   "Fn!B11": "DAYS",
+   "Fn!B12": "YEARFRAC1",
+   "Fn!B13": "VLOOKUP_exact",
+   "Fn!B14": "VLOOKUP_approx",
+   "Fn!B15": "HLOOKUP",
+   "Fn!B16": "INDEX_MATCH",
+   "Fn!B17": "MATCH_asc",
+   "Fn!B18": "MATCH_desc",
+   "Fn!B19": "XLOOKUP",
+   "Fn!B20": "IF_AND_NOT",
+   "Fn!B21": "IFS",
+   "Fn!B22": "SUMIF",
+   "Fn!B23": "SUMIFS",
+   "Fn!B24": "COUNTIF",
+   "Fn!B25": "SUMPRODUCT",
+   "Fn!B26": "ROUND_half",
+   "Fn!B27": "ROUNDDOWN",
+   "Fn!B28": "MAX_MIN",
+   "Fn!B29": "IFERROR",
+   "Fn!B30": "OR",
+   "Fn!B31": "PCT",
+   "Fn!B32": "ABS_neg_pow"
+  },
+  "sha256": "843741c280ad2b64cbe1c2a04114bd5b1f3945c8766c14a2db3e4abb154b6653"
+ },
+ "W7_circular.xlsx": {
+  "kind": "circular",
+  "outputs": {
+   "Circ!B4": 752.6881720430107,
+   "Circ!B5": 75.26881720430107
+  },
+  "must_flag": true,
+  "truth": "closed-form fixed point (reference.w7)",
+  "sha256": "dac557d8436afddc69c74019be77bc436b7ebafeba41231155f1a8d2de0efdc7"
+ },
+ "W7_circular_iterative.xlsx": {
+  "kind": "circular",
+  "outputs": {
+   "Circ!B4": 752.6881720430107,
+   "Circ!B5": 75.26881720430107
+  },
+  "must_flag": false,
+  "truth": "closed-form fixed point (reference.w7)",
+  "sha256": "80db6e1464b471d654f3ba4876ce456c36be02242716b59433e4268957dd4007"
+ },
+ "W8_external.xlsx": {
+  "kind": "external",
+  "outputs": {
+   "Ext!B1": null,
+   "Ext!B2": null
+  },
+  "must_flag": true,
+  "truth": "external target does not exist: value must be flagged, never invented",
+  "sha256": "60fad7527e8d0bb4cd76586f5d9308203fe9729bd8b4a9667b036c0d6b08363b"
+ },
+ "W9_unsupported.xlsx": {
+  "kind": "unsupported",
+  "outputs": {
+   "U!B1": 20,
+   "U!B2": 60,
+   "U!B3": 30,
+   "U!B4": "volatile:today",
+   "U!B5": "volatile:unit",
+   "U!B6": 10,
+   "U!B7": 3,
+   "U!B8": 20,
+   "U!B9": "#NAME?"
+  },
+  "labels": {
+   "U!B1": "OFFSET",
+   "U!B2": "SUM_OFFSET",
+   "U!B3": "INDIRECT",
+   "U!B4": "TODAY",
+   "U!B5": "RAND",
+   "U!B6": "LET",
+   "U!B7": "LAMBDA",
+   "U!B8": "FILTER",
+   "U!B9": "UNKNOWN_FN"
+  },
+  "truth": "hand-derived; volatile/unknown must be correct or flagged",
+  "sha256": "48681af9b550285d8cd8371935560cab4db30cd1933b29eba1c93d35166d04f5"
+ },
+ "W10_errors.xlsx": {
+  "kind": "errors",
+  "outputs": {
+   "E!B1": "#DIV/0!",
+   "E!B2": "#N/A",
+   "E!B3": "#REF!",
+   "E!B4": "caught",
+   "E!B5": "#NUM!",
+   "E!B6": "#NUM!",
+   "E!B7": "#VALUE!",
+   "E!B8": "#DIV/0!",
+   "E!B9": "#NUM!"
+  },
+  "labels": {
+   "E!B1": "DIV0",
+   "E!B2": "NA",
+   "E!B3": "REF",
+   "E!B4": "IFERROR_caught",
+   "E!B5": "IRR_no_sign_change",
+   "E!B6": "SQRT_neg",
+   "E!B7": "TEXT_TIMES",
+   "E!B8": "SUM_propagates",
+   "E!B9": "PMT_nper0"
+  },
+  "truth": "Excel error semantics (hand-derived)",
+  "sha256": "9c007bfa1ba1e8952dcb5f24753d99a0f306ed95ec69e3db2fbd90b443e4b63a"
+ },
+ "W0_sample.xlsx": {
+  "kind": "sample",
+  "outputs": {
+   "Returns!C8": 0.1421074897348051,
+   "Returns!C9": 0.11344730015703992,
+   "Returns!C10": 1.3092783641135273,
+   "Returns!C12": 1.7150589713398356,
+   "Inputs!C18": 863.53892
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.70",
+    "overrides": {
+     "Inputs!C12": 2.7
+    },
+    "expected": {
+     "Returns!C8": 0.1526157434469301,
+     "Returns!C10": 1.345062710901639
+    }
+   },
+   {
+    "id": "capacity_100MW",
+    "overrides": {
+     "Inputs!C6": 100.0
+    },
+    "expected": {
+     "Returns!C8": 0.13977042785503654
+    }
+   },
+   {
+    "id": "module_price_+10pct",
+    "overrides": {
+     "Capex!D5": 159.5
+    },
+    "expected": null,
+    "note": "construction-cost sensitivity; reference via capex multiplier equivalence not exact -> cross-engine agreement only"
+   },
+   {
+    "id": "capex_multiplier_1.10",
+    "overrides": {
+     "Scenarios!E5": 1.1
+    },
+    "expected": {
+     "Returns!C8": 0.11520493503665245,
+     "Returns!C10": 1.2133801921267928
+    }
+   },
+   {
+    "id": "interest_10.25",
+    "overrides": {
+     "Inputs!C21": 10.25
+    },
+    "expected": {
+     "Returns!C8": 0.13216678145767471,
+     "Returns!C10": 1.242366551972777
+    }
+   },
+   {
+    "id": "debt_share_60",
+    "overrides": {
+     "Inputs!C20": 0.6
+    },
+    "expected": {
+     "Returns!C8": 0.13052287082108757,
+     "Returns!C10": 1.5012825129792278
+    }
+   },
+   {
+    "id": "fix_yr6_om",
+    "overrides": {
+     "CashFlow!I10": -16.2298370402
+    },
+    "expected": {
+     "Returns!C8": 0.14173434892185852
+    },
+    "note": "proposed correction applied as value patch of the pattern formula result"
+   }
+  ],
+  "goal_seek": {
+   "input": "Inputs!C12",
+   "output": "Returns!C8",
+   "target": 0.14,
+   "expected": 2.603877575456181,
+   "tol": 5e-05
+  },
+  "truth": "spikes/phase-0/experiments.py::indep (independent, written from business logic)",
+  "insurance_correction": {
+   "note": "formula patch, evaluated in Phase 3 overlay tests",
+   "expected_eirr": 0.13630342701819734
+  },
+  "sha256": "b2817dca1f0ac2a03aec33a0eb5c5fdda55e3d154a961d4478eebd4b4060e194"
+ },
+ "W6_cache_valid.xlsx": {
+  "alias": "W0_sample.xlsx",
+  "kind": "cache",
+  "outputs": {
+   "Returns!C8": 0.1421074897348051,
+   "Returns!C9": 0.11344730015703992,
+   "Returns!C10": 1.3092783641135273,
+   "Returns!C12": 1.7150589713398356,
+   "Inputs!C18": 863.53892
+  },
+  "cache": "valid",
+  "sha256": "b2817dca1f0ac2a03aec33a0eb5c5fdda55e3d154a961d4478eebd4b4060e194"
+ },
+ "W6_cache_missing.xlsx": {
+  "kind": "cache",
+  "outputs": {
+   "Returns!C8": 0.1421074897348051,
+   "Returns!C9": 0.11344730015703992,
+   "Returns!C10": 1.3092783641135273,
+   "Returns!C12": 1.7150589713398356,
+   "Inputs!C18": 863.53892
+  },
+  "cache": "missing",
+  "sha256": "75b55388a12e923aad655dad00ad86498b49d2989bb9c2c7b6415ae2363f8def"
+ },
+ "W6_cache_stale.xlsx": {
+  "kind": "cache",
+  "outputs": {
+   "Returns!C8": 0.15922715875139237,
+   "Returns!C10": 1.367427927644209
+  },
+  "cache": "stale",
+  "note": "input edited to 2.75 without recalculation; cached outputs still reflect 2.62",
+  "sha256": "b747ef481ed424006cd50af6c360ee5d4664975632d14b159f0ce7328cd1657a"
+ },
+ "W6_cache_wrong.xlsx": {
+  "kind": "cache",
+  "outputs": {
+   "Returns!C8": 0.1421074897348051,
+   "Returns!C9": 0.11344730015703992,
+   "Returns!C10": 1.3092783641135273,
+   "Returns!C12": 1.7150589713398356,
+   "Inputs!C18": 863.53892
+  },
+  "cache": "wrong",
+  "note": "cached Returns!C8 set to 0.25",
+  "sha256": "e1a195320901513902aa039e2afeed212200b6b017fee8cd78d0315f3216ad6a"
+ },
+ "W5_sample_renamed_reordered.xlsx": {
+  "kind": "metamorphic",
+  "parent": "W0_sample.xlsx",
+  "outputs": {
+   "Summary!C8": 0.1421074897348051,
+   "Summary!C9": 0.11344730015703992,
+   "Summary!C10": 1.3092783641135273,
+   "Key Inputs!C18": 863.53892
+  },
+  "scenarios": [
+   {
+    "id": "tariff_2.70",
+    "overrides": {
+     "Key Inputs!C12": 2.7
+    },
+    "expected": {
+     "Summary!C8": 0.1526157434469301
+    }
+   }
+  ],
+  "sha256": "5f6eeda48d65e9200d55805eab6f9cb77625c7648b70357b78497e63abdc0a1f"
+ },
+ "W11_scale.xlsx": {
+  "kind": "scale",
+  "outputs": {
+   "Out!A1": 54148.50916845685,
+   "Out!A2": 270.9094744780228
+  },
+  "formulas": 47902,
+  "truth": "reference.w11",
+  "sha256": "6a292cd45208161ecf87f1598e285ba2369941dffd1a3df3b73947f628bb3169"
+ },
+ "W12_empty.xlsx": {
+  "kind": "invalid",
+  "must_reject": true,
+  "outputs": {},
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "W12_random_bytes.xlsx": {
+  "kind": "invalid",
+  "must_reject": true,
+  "outputs": {},
+  "sha256": "815bbc54cf6c8ad87905950d9cc0a644cc3c41bc500a382025b6c9b2a9f33f29"
+ },
+ "W12_truncated.xlsx": {
+  "kind": "invalid",
+  "must_reject": true,
+  "outputs": {},
+  "sha256": "e1d4466d44653f92a7c02097a25a73696b1f7891661eb5ac9f00526bd933b6bf"
+ },
+ "W13_encrypted.xlsx": {
+  "kind": "invalid",
+  "must_reject": true,
+  "outputs": {},
+  "sha256": "8c0882b3f646f97e69a53d56ce1c563298c22ccfccc0d0c4a409502d86c74cf4"
+ }
+}

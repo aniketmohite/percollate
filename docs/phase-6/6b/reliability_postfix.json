@@ -1,0 +1,303 @@
+{
+ "cases": {
+  "r1_crash_mid_run": {
+   "soffice_seen": true,
+   "children_before_crash": 3,
+   "children_alive_after_crash": 0,
+   "soffice_alive_after_crash": 0,
+   "run_after_restart": {
+    "status": "failed",
+    "error": {
+     "code": "RUN_INTERRUPTED",
+     "message": "The application restarted while this run was in progress. Re-run it."
+    }
+   },
+   "children_alive_after_restart": 0,
+   "soffice_alive_after_restart": 0,
+   "tmp_left_after_restart": [],
+   "rerun_after_restart": "succeeded",
+   "children_alive_after_20s": 0,
+   "safe": true,
+   "case_seconds": 33.7
+  },
+  "r2_sigterm_mid_run": {
+   "seconds_to_exit": 3.9,
+   "exit_code": -15,
+   "children_alive_after_exit": 0,
+   "soffice_alive_after_exit": 0,
+   "in_flight": {
+    "status": "succeeded",
+    "error": null
+   },
+   "queued": {
+    "status": "failed",
+    "error": "RUN_INTERRUPTED"
+   },
+   "tmp_left": [],
+   "safe": true,
+   "case_seconds": 10.1
+  },
+  "r3_two_instances": {
+   "second_instance_started": false,
+   "second_instance_message": "DataDirInUse(f'Another Percollate server (pid {other or \"?\"}) is already using the data directory {data_dir}. '\napp.core.datadir.DataDirInUse: Another Percollate server (pid 6467) is already using the data directory /var/folders/8_/0r6jhg8n0hlbjl5w8x3c1khm0000gn/T/p6b-oecc3yrp/data. Stop it first, or set PERCOLLATE_DATA_DIR to a different directory.\n\nERROR:    Application startup failed. Exiting.\n",
+   "run_seen_by_first_after_second_start": "running",
+   "run_final": {
+    "status": "succeeded",
+    "error": null
+   },
+   "safe": true,
+   "case_seconds": 13.6
+  },
+  "r4_engine_crash": {
+   "killed_soffice": 1,
+   "run": {
+    "status": "partial",
+    "error": null,
+    "scenario_statuses": [
+     "failed",
+     "ok"
+    ],
+    "result_keys": [
+     "applied_corrections",
+     "baseline_outputs",
+     "engine_ms",
+     "scenarios",
+     "view"
+    ]
+   },
+   "failed_scenarios_messages": [
+    "{\"code\": \"ENGINE_FAILURE\", \"message\": \"LibreOffice stopped without producing a result (exit code -9).\"}"
+   ],
+   "next_run": "succeeded",
+   "soffice_left": 0,
+   "safe": true,
+   "case_seconds": 8.1
+  },
+  "r5_engine_hang": {
+   "seconds": 10.6,
+   "run": {
+    "status": "failed",
+    "error": {
+     "code": "ENGINE_TIMEOUT",
+     "message": "The calculation did not finish within 10 s; the engine was stopped."
+    },
+    "results_excerpt": "{}"
+   },
+   "hung_processes_left": 0,
+   "next_run": "succeeded",
+   "safe": true,
+   "case_seconds": 17.6
+  },
+  "r6_db_locked": {
+   "read_during_lock": {
+    "http": 200,
+    "ms": 2
+   },
+   "write_during_lock": {
+    "http": 503,
+    "error": {
+     "code": "STORAGE_UNAVAILABLE",
+     "message": "The database is temporarily busy. Nothing was saved; please retry in a moment."
+    },
+    "ms": 5204
+   },
+   "login_during_lock": {
+    "http": 200,
+    "ms": 49
+   },
+   "run_that_finished_during_lock": {
+    "status": "succeeded",
+    "error": null
+   },
+   "write_after_lock": 201,
+   "delete_project_after": {
+    "http": 204,
+    "error": null
+   },
+   "tracebacks_in_log": 0,
+   "safe": true,
+   "case_seconds": 21.4
+  },
+  "r8_no_migrations": {
+   "readiness": {
+    "status": "unavailable",
+    "database": {
+     "available": false,
+     "detail": "database not initialised; run: alembic upgrade head"
+    }
+   },
+   "register": {
+    "http": 503,
+    "error": {
+     "code": "STORAGE_UNAVAILABLE",
+     "message": "The database is not initialised. The administrator must run \"uv run alembic upgrade head\" in backend/ and restart the server."
+    }
+   },
+   "safe": true,
+   "case_seconds": 0.9
+  },
+  "r9_disk_full": {
+   "free_before_upload_mb": 2.1,
+   "upload_when_full": {
+    "http": 507,
+    "error": {
+     "code": "STORAGE_FULL",
+     "message": "The server has run out of storage space. Nothing was saved; ask the administrator to free disk space, then retry."
+    }
+   },
+   "incoming_leftovers": [],
+   "db_write_when_full": {
+    "http": 507,
+    "error": {
+     "code": "STORAGE_FULL",
+     "message": "The server has run out of storage space. Nothing was saved; free disk space, then retry."
+    }
+   },
+   "read_when_full": 200,
+   "upload_after_space_freed": 201,
+   "db_write_after_freed": 201,
+   "integrity_check": "ok",
+   "tracebacks_in_log": 0,
+   "safe": true,
+   "case_seconds": 3.7
+  },
+  "r10_provider_faults": {
+   "modes": {
+    "slow": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_TIMEOUT",
+      "message": "LLM_TIMEOUT: Other OpenAI-compatible endpoint did not respond within 13.9964s."
+     },
+     "seconds": 30.3,
+     "provider_requests": 2,
+     "peak_tree_rss_mb": 112,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "trickle": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_TIMEOUT",
+      "message": "LLM_TIMEOUT: Other OpenAI-compatible endpoint did not finish its response within 12.9648s."
+     },
+     "seconds": 31.4,
+     "provider_requests": 2,
+     "peak_tree_rss_mb": 80,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "huge": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_INVALID_OUTPUT",
+      "message": "LLM_INVALID_OUTPUT: Other OpenAI-compatible endpoint sent a response larger than 16 MB; it was refused."
+     },
+     "seconds": 0.4,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 75,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "garbage": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_INVALID_OUTPUT",
+      "message": "LLM_INVALID_OUTPUT: Other OpenAI-compatible endpoint returned a response that is not valid JSON."
+     },
+     "seconds": 0.4,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 101,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "reset": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_LOCAL_UNAVAILABLE",
+      "message": "LLM_LOCAL_UNAVAILABLE: No model server answered at http://127.0.0.1:58023/v1. Is Other OpenAI-compatible endpoint running?"
+     },
+     "seconds": 0.3,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 101,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "cut": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_LOCAL_UNAVAILABLE",
+      "message": "LLM_LOCAL_UNAVAILABLE: No model server answered at http://127.0.0.1:58023/v1. Is Other OpenAI-compatible endpoint running?"
+     },
+     "seconds": 0.3,
+     "provider_requests": 1,
+     "peak_tree_rss_mb": 101,
+     "health_during_ms": 0,
+     "answer_excerpt": "null"
+    },
+    "http429": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_RATE_LIMITED",
+      "message": "LLM_RATE_LIMITED: Other OpenAI-compatible endpoint is rate limiting requests."
+     },
+     "seconds": 2.5,
+     "provider_requests": 3,
+     "peak_tree_rss_mb": 101,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "http500": {
+     "status": "failed",
+     "error": {
+      "code": "LLM_PROVIDER_ERROR",
+      "message": "LLM_PROVIDER_ERROR: Other OpenAI-compatible endpoint server error or overload (500)."
+     },
+     "seconds": 3.2,
+     "provider_requests": 3,
+     "peak_tree_rss_mb": 81,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    },
+    "toolloop": {
+     "status": "partial",
+     "error": {},
+     "seconds": 0.4,
+     "provider_requests": 4,
+     "peak_tree_rss_mb": 81,
+     "health_during_ms": 1,
+     "answer_excerpt": "null"
+    }
+   },
+   "ok_mode": {
+    "status": "succeeded",
+    "error": null
+   },
+   "server_threads_after": 5,
+   "unbounded_or_wrong": [],
+   "safe": true,
+   "case_seconds": 73.4
+  },
+  "r11_outage_beyond_retry_window": {
+   "health_during_outage": 200,
+   "write_during_outage": {
+    "http": 503,
+    "code": "STORAGE_UNAVAILABLE"
+   },
+   "status_right_after": "running",
+   "final": {
+    "status": "failed",
+    "code": "RUN_INTERRUPTED",
+    "message": "The result of this run could not be recorded (for example while storage was unavailable), so it is not reported. Re-run it."
+   },
+   "new_run_after_recovery": "succeeded",
+   "delete_project_after": 204,
+   "log_lines": [
+    "2026-12-01 03:24:57,014 ERROR percollate.runs run 26f714ac4284402c8d2c4d4d76457946 could not be marked failed; the lost-run check will mark it interrupted",
+    "2026-12-01 03:25:12,832 WARNING percollate.runs marked 1 lost runs as interrupted"
+   ],
+   "safe": true,
+   "case_seconds": 34.8
+  }
+ }
+}

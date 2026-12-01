@@ -1,0 +1,3422 @@
+{
+ "label": "initial",
+ "started_at": "2026-11-30T14:58:26",
+ "workbooks": {
+  "V01_rows_timeline_alt_terms": {
+   "seconds": 3.2,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 24,
+     "wrong_confident": 0,
+     "acceptable_ask": 0,
+     "acceptable_abstain": 4,
+     "missed": 0,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 0,
+     "present": 24
+    },
+    "auto_resolved": 24,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 24,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C3",
+      "alternatives": [
+       "Inputs!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Inputs!C4",
+      "alternatives": [
+       "Inputs!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C5",
+      "alternatives": [
+       "Inputs!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Inputs!C6",
+      "alternatives": [
+       "Inputs!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C7",
+      "alternatives": [
+       "Inputs!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Inputs!C8",
+      "alternatives": [
+       "Inputs!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C9",
+      "alternatives": [
+       "Inputs!C9"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C9"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Inputs!C10",
+      "alternatives": [
+       "Inputs!C10"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C10"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C11",
+      "alternatives": [
+       "Inputs!C11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Inputs!C12",
+      "alternatives": [
+       "Inputs!C12"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C13",
+      "alternatives": [
+       "Inputs!C13"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C13"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C14",
+      "alternatives": [
+       "Inputs!C14"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C14"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Inputs!C16",
+      "alternatives": [
+       "Inputs!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Inputs!C17",
+      "alternatives": [
+       "Inputs!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D5",
+      "alternatives": [
+       "CashFlow!D5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!D10",
+       "CashFlow!D11",
+       "CashFlow!D12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "CashFlow!E5",
+      "alternatives": [
+       "CashFlow!E5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!E10",
+       "CashFlow!E11",
+       "CashFlow!E12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "CashFlow!G5",
+      "alternatives": [
+       "CashFlow!G5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!G10",
+       "CashFlow!G11",
+       "CashFlow!G12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!O4",
+      "alternatives": [
+       "CashFlow!O4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!O10",
+       "CashFlow!O11",
+       "CashFlow!O12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!P4",
+      "alternatives": [
+       "CashFlow!P4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!P10",
+       "CashFlow!P11",
+       "CashFlow!P12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C4",
+      "alternatives": [
+       "Results!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C5",
+      "alternatives": [
+       "Results!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C6",
+      "alternatives": [
+       "Results!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C7",
+      "alternatives": [
+       "Results!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Results!C8",
+      "alternatives": [
+       "Results!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Results!C4",
+     "oracle": 0.1035119147349658,
+     "app": 0.103511914734959,
+     "rel_err": 6.555997206115745e-14
+    },
+    "equity_irr": {
+     "cell": "Results!C5",
+     "oracle": 0.15548906375405658,
+     "app": 0.155489063754057,
+     "rel_err": 2.6775750279966034e-15
+    },
+    "min_dscr": {
+     "cell": "Results!C6",
+     "oracle": 1.4795318236884687,
+     "app": 1.47953182368847,
+     "rel_err": 9.00465679899232e-16
+    },
+    "avg_dscr": {
+     "cell": "Results!C7",
+     "oracle": 1.8415233731129572,
+     "app": 1.84152337311296,
+     "rel_err": 1.567495643102189e-15
+    },
+    "npv": {
+     "cell": "Results!C8",
+     "oracle": 13.85768861300977,
+     "app": 13.8576886130098,
+     "rel_err": 2.1791560709088194e-15
+    }
+   },
+   "tariff_mapping_before_scenario": "editable",
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 2.728,
+    "equity_irr": {
+     "oracle": 0.1918471728838379,
+     "app": 0.191847172883838,
+     "rel_err": 5.787017905639864e-16
+    },
+    "project_irr": {
+     "oracle": 0.11834677488240242,
+     "app": 0.118346774882402,
+     "rel_err": 3.517912800311895e-15
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range CashFlow!R5:R22 stops before 7 adjacent populated cell(s) (R23\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "methodology.project_cf_financing",
+     "description": "Project (unlevered) cash flow depends on financing assumptions (Debt share (gearing)). A project IRR is normally independent of how the project is financed."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "methodology.equity_debt_service",
+     "description": "Equity cash flow does not depend on the interest rate: debt service may be missing."
+    }
+   ]
+  },
+  "V02_split_named_xirr_annuity": {
+   "seconds": 3.2,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 24,
+     "wrong_confident": 0,
+     "acceptable_ask": 0,
+     "acceptable_abstain": 4,
+     "missed": 0,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 0,
+     "present": 24
+    },
+    "auto_resolved": 24,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 24,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C3",
+      "alternatives": [
+       "Inputs!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Inputs!C4",
+      "alternatives": [
+       "Inputs!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C5",
+      "alternatives": [
+       "Inputs!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Inputs!C6",
+      "alternatives": [
+       "Inputs!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C7",
+      "alternatives": [
+       "Inputs!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Inputs!C8",
+      "alternatives": [
+       "Inputs!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C9",
+      "alternatives": [
+       "Inputs!C9"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C9"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Financing!C3",
+      "alternatives": [
+       "Financing!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Financing!C3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Financing!C4",
+      "alternatives": [
+       "Financing!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Financing!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Financing!C5",
+      "alternatives": [
+       "Financing!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Financing!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Financing!C6",
+      "alternatives": [
+       "Financing!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Financing!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Financing!C7",
+      "alternatives": [
+       "Financing!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Financing!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Inputs!C11",
+      "alternatives": [
+       "Inputs!C11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Inputs!C12",
+      "alternatives": [
+       "Inputs!C12"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D5",
+      "alternatives": [
+       "CashFlow!D5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA5",
+       "CashFlow!AB5",
+       "CashFlow!AC5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D6",
+      "alternatives": [
+       "CashFlow!D6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA6",
+       "CashFlow!AB6",
+       "CashFlow!AC6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D8",
+      "alternatives": [
+       "CashFlow!D8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA8",
+       "CashFlow!AB8",
+       "CashFlow!AC8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C16",
+      "alternatives": [
+       "CashFlow!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA16",
+       "CashFlow!AB16",
+       "CashFlow!AC16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C17",
+      "alternatives": [
+       "CashFlow!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA17",
+       "CashFlow!AB17",
+       "CashFlow!AC17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C4",
+      "alternatives": [
+       "Results!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C5",
+      "alternatives": [
+       "Results!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C6",
+      "alternatives": [
+       "Results!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C7",
+      "alternatives": [
+       "Results!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Results!C8",
+      "alternatives": [
+       "Results!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Results!C4",
+     "oracle": 0.054749420404265225,
+     "app": 0.0547494204042653,
+     "rel_err": 1.3941304287676665e-15
+    },
+    "equity_irr": {
+     "cell": "Results!C5",
+     "oracle": 0.054677388570854135,
+     "app": 0.0546773885708541,
+     "rel_err": 6.345304782538587e-16
+    },
+    "min_dscr": {
+     "cell": "Results!C6",
+     "oracle": 0.8450156392064323,
+     "app": 0.845015639206432,
+     "rel_err": 3.9415472558630444e-16
+    },
+    "avg_dscr": {
+     "cell": "Results!C7",
+     "oracle": 0.9749675503540794,
+     "app": 0.974967550354079,
+     "rel_err": 4.554912721851948e-16
+    },
+    "npv": {
+     "cell": "Results!C8",
+     "oracle": -75.98705771937463,
+     "app": -75.9870577193746,
+     "rel_err": 3.740335562849046e-16
+    }
+   },
+   "tariff_mapping_before_scenario": "editable",
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 2.86,
+    "equity_irr": {
+     "oracle": 0.07073284655640888,
+     "app": 0.0707328465564087,
+     "rel_err": 2.550600608978905e-15
+    },
+    "project_irr": {
+     "oracle": 0.0648808717531858,
+     "app": 0.0648808717531858,
+     "rel_err": 0.0
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range CashFlow!D19:O19 stops before 18 adjacent populated cell(s) (P19\u2026)."
+    }
+   ]
+  },
+  "V03_horizontal_mwh_kw_wholepct": {
+   "seconds": 3.3,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 22,
+     "wrong_confident": 0,
+     "acceptable_ask": 0,
+     "acceptable_abstain": 4,
+     "missed": 0,
+     "unnecessary_ask": 2,
+     "ask_offering_correct": 2,
+     "present": 24
+    },
+    "auto_resolved": 22,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 24,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Inputs!B4"
+      ],
+      "outcome": "unnecessary_ask",
+      "acceptable_auto": [
+       "Inputs!B4"
+      ],
+      "confidence": null,
+      "reasons": [
+       "weak_evidence",
+       "implausible_value"
+      ]
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Inputs!C4",
+      "alternatives": [
+       "Inputs!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Inputs!D4",
+      "alternatives": [
+       "Inputs!D4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!D4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Inputs!E4"
+      ],
+      "outcome": "unnecessary_ask",
+      "acceptable_auto": [
+       "Inputs!E4"
+      ],
+      "confidence": null,
+      "reasons": [
+       "weak_evidence",
+       "implausible_value"
+      ]
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!F4",
+      "alternatives": [
+       "Inputs!F4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!F4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Inputs!G4",
+      "alternatives": [
+       "Inputs!G4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Inputs!H4",
+      "alternatives": [
+       "Inputs!H4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!H4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Inputs!I4",
+      "alternatives": [
+       "Inputs!I4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!I4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!J4",
+      "alternatives": [
+       "Inputs!J4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!J4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Inputs!K4",
+      "alternatives": [
+       "Inputs!K4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!K4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!L4",
+      "alternatives": [
+       "Inputs!L4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!L4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!M4",
+      "alternatives": [
+       "Inputs!M4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!M4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Inputs!C7",
+      "alternatives": [
+       "Inputs!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Inputs!C8",
+      "alternatives": [
+       "Inputs!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D5",
+      "alternatives": [
+       "CashFlow!D5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA5",
+       "CashFlow!AB5",
+       "CashFlow!AC5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D6",
+      "alternatives": [
+       "CashFlow!D6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA6",
+       "CashFlow!AB6",
+       "CashFlow!AC6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D8",
+      "alternatives": [
+       "CashFlow!D8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA8",
+       "CashFlow!AB8",
+       "CashFlow!AC8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C16",
+      "alternatives": [
+       "CashFlow!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA16",
+       "CashFlow!AB16",
+       "CashFlow!AC16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C17",
+      "alternatives": [
+       "CashFlow!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA17",
+       "CashFlow!AB17",
+       "CashFlow!AC17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C4",
+      "alternatives": [
+       "Results!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C5",
+      "alternatives": [
+       "Results!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C6",
+      "alternatives": [
+       "Results!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C7",
+      "alternatives": [
+       "Results!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Results!C8",
+      "alternatives": [
+       "Results!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Results!C4",
+     "oracle": 0.14182380903248581,
+     "app": 0.141823809032486,
+     "rel_err": 1.3699323874801518e-15
+    },
+    "equity_irr": {
+     "cell": "Results!C5",
+     "oracle": 0.23660988883070921,
+     "app": 0.236609888830705,
+     "rel_err": 1.7830393794716317e-14
+    },
+    "min_dscr": {
+     "cell": "Results!C6",
+     "oracle": 1.2609521744211374,
+     "app": 1.26095217442114,
+     "rel_err": 2.113113655816152e-15
+    },
+    "avg_dscr": {
+     "cell": "Results!C7",
+     "oracle": 1.557124122059964,
+     "app": 1.55712412205996,
+     "rel_err": 2.5667850314739706e-15
+    },
+    "npv": {
+     "cell": "Results!C8",
+     "oracle": 120.04510475113409,
+     "app": 120.045104751134,
+     "rel_err": 7.102757623309625e-16
+    }
+   },
+   "tariff_mapping_before_scenario": "not_editable",
+   "explicit_user_mapping": 200,
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 3.85,
+    "equity_irr": {
+     "oracle": 0.2892906316669689,
+     "app": 0.289290631666969,
+     "rel_err": 3.8377427510450607e-16
+    },
+    "project_irr": {
+     "oracle": 0.15822353332293282,
+     "app": 0.158223533322933,
+     "rel_err": 1.2279401504254125e-15
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range CashFlow!D19:O19 stops before 18 adjacent populated cell(s) (P19\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.units_percent",
+     "description": "\"O&M escalation\" stores 3.8 as a whole-number percentage (consumers divide by 100)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.units_percent",
+     "description": "\"Interest rate\" stores 8.91 as a whole-number percentage (consumers divide by 100)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.units_percent",
+     "description": "\"Tax rate\" stores 25.17 as a whole-number percentage (consumers divide by 100)."
+    }
+   ]
+  },
+  "V04_offset_title_quarterly": {
+   "seconds": 3.2,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 22,
+     "wrong_confident": 0,
+     "acceptable_ask": 0,
+     "acceptable_abstain": 4,
+     "missed": 0,
+     "unnecessary_ask": 2,
+     "ask_offering_correct": 2,
+     "present": 24
+    },
+    "auto_resolved": 22,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 24,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!G13",
+      "alternatives": [
+       "Inputs!G13"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G13"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Inputs!G14",
+      "alternatives": [
+       "Inputs!G14"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G14"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Inputs!G15",
+      "alternatives": [
+       "Inputs!G15"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G15"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Inputs!G16",
+      "alternatives": [
+       "Inputs!G16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!G17",
+      "alternatives": [
+       "Inputs!G17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Inputs!G18",
+      "alternatives": [
+       "Inputs!G18"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G18"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Inputs!G19",
+      "alternatives": [
+       "Inputs!G19"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G19"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Inputs!G21",
+      "alternatives": [
+       "Inputs!G21"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G21"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!G22",
+      "alternatives": [
+       "Inputs!G22"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G22"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Inputs!G23",
+      "alternatives": [
+       "Inputs!G23"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G23"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!G24",
+      "alternatives": [
+       "Inputs!G24"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G24"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!G25",
+      "alternatives": [
+       "Inputs!G25"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G25"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Inputs!G27",
+      "alternatives": [
+       "Inputs!G27"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G27"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Inputs!G28",
+      "alternatives": [
+       "Inputs!G28"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!G28"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "CashFlow!D5",
+       "Quarterly!C2",
+       "Quarterly!C3",
+       "Quarterly!C4"
+      ],
+      "outcome": "unnecessary_ask",
+      "acceptable_auto": [
+       "CashFlow!AA5",
+       "CashFlow!AB5",
+       "CashFlow!AC5"
+      ],
+      "confidence": null,
+      "reasons": [
+       "multiple_candidates"
+      ]
+     },
+     {
+      "concept": "revenue",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "CashFlow!D6",
+       "Quarterly!D2"
+      ],
+      "outcome": "unnecessary_ask",
+      "acceptable_auto": [
+       "CashFlow!AA6",
+       "CashFlow!AB6",
+       "CashFlow!AC6"
+      ],
+      "confidence": null,
+      "reasons": [
+       "multiple_candidates"
+      ]
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D8",
+      "alternatives": [
+       "CashFlow!D8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA8",
+       "CashFlow!AB8",
+       "CashFlow!AC8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C16",
+      "alternatives": [
+       "CashFlow!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA16",
+       "CashFlow!AB16",
+       "CashFlow!AC16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C17",
+      "alternatives": [
+       "CashFlow!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA17",
+       "CashFlow!AB17",
+       "CashFlow!AC17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C4",
+      "alternatives": [
+       "Results!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C5",
+      "alternatives": [
+       "Results!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C6",
+      "alternatives": [
+       "Results!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C7",
+      "alternatives": [
+       "Results!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Results!C8",
+      "alternatives": [
+       "Results!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Results!C4",
+     "oracle": 0.12697171060917778,
+     "app": 0.126971710609139,
+     "rel_err": 3.0537935536194067e-13
+    },
+    "equity_irr": {
+     "cell": "Results!C5",
+     "oracle": 0.15658819907947097,
+     "app": 0.15658819907947,
+     "rel_err": 6.203820928127466e-15
+    },
+    "min_dscr": {
+     "cell": "Results!C6",
+     "oracle": 1.1608673080014955,
+     "app": 1.1608673080015,
+     "rel_err": 3.8254950138495115e-15
+    },
+    "avg_dscr": {
+     "cell": "Results!C7",
+     "oracle": 1.4160707458759307,
+     "app": 1.41607074587593,
+     "rel_err": 4.704099824921158e-16
+    },
+    "npv": {
+     "cell": "Results!C8",
+     "oracle": 59.08074774415053,
+     "app": 59.0807477441505,
+     "rel_err": 4.810654996020761e-16
+    }
+   },
+   "tariff_mapping_before_scenario": "editable",
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 3.267,
+    "equity_irr": {
+     "oracle": 0.1843407656251984,
+     "app": 0.184340765625198,
+     "rel_err": 2.2585000817503552e-15
+    },
+    "project_irr": {
+     "oracle": 0.14185001515240148,
+     "app": 0.141850015152402,
+     "rel_err": 3.717700954281649e-15
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range CashFlow!D19:M19 stops before 20 adjacent populated cell(s) (N19\u2026)."
+    }
+   ]
+  },
+  "V05_decoys_hidden_comments": {
+   "seconds": 3.8,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 25,
+     "wrong_confident": 0,
+     "acceptable_ask": 0,
+     "acceptable_abstain": 3,
+     "missed": 0,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 0,
+     "present": 25
+    },
+    "auto_resolved": 25,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 25,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C3",
+      "alternatives": [
+       "Inputs!C3",
+       "Old assumptions (2024)!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Inputs!C4",
+      "alternatives": [
+       "Inputs!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C5",
+      "alternatives": [
+       "Inputs!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Inputs!C6",
+      "alternatives": [
+       "Inputs!C6",
+       "Old assumptions (2024)!C2"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C7",
+      "alternatives": [
+       "Inputs!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Inputs!C8",
+      "alternatives": [
+       "Inputs!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C9",
+      "alternatives": [
+       "Inputs!C9"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C9"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Inputs!C10",
+      "alternatives": [
+       "Inputs!C10"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C10"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C11",
+      "alternatives": [
+       "Inputs!C11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Inputs!C12",
+      "alternatives": [
+       "Inputs!C12"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C13",
+      "alternatives": [
+       "Inputs!C13"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C13"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C14",
+      "alternatives": [
+       "Inputs!C14"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C14"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Inputs!C16",
+      "alternatives": [
+       "Inputs!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Inputs!C17",
+      "alternatives": [
+       "Inputs!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "target_return",
+      "status": "auto_resolved",
+      "selected": "Inputs!C19",
+      "alternatives": [
+       "Inputs!C19"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C19"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D5",
+      "alternatives": [
+       "CashFlow!D5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!C5",
+       "CashFlow!D5",
+       "CashFlow!E5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D6",
+      "alternatives": [
+       "CashFlow!D6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!C6",
+       "CashFlow!D6",
+       "CashFlow!E6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D8",
+      "alternatives": [
+       "CashFlow!D8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!C8",
+       "CashFlow!D8",
+       "CashFlow!E8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C16",
+      "alternatives": [
+       "CashFlow!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!C16",
+       "CashFlow!D16",
+       "CashFlow!E16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C17",
+      "alternatives": [
+       "CashFlow!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!C17",
+       "CashFlow!D17",
+       "CashFlow!E17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C4",
+      "alternatives": [
+       "Results!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Results!C5",
+      "alternatives": [
+       "Results!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C6",
+      "alternatives": [
+       "Results!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C7",
+      "alternatives": [
+       "Results!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Results!C8",
+      "alternatives": [
+       "Results!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Results!C4",
+     "oracle": 0.07256667793849514,
+     "app": 0.0725666779384403,
+     "rel_err": 7.557879039600981e-13
+    },
+    "equity_irr": {
+     "cell": "Results!C5",
+     "oracle": 0.08133494581680834,
+     "app": 0.0813349458168006,
+     "rel_err": 9.503821182057293e-14
+    },
+    "min_dscr": {
+     "cell": "Results!C6",
+     "oracle": 0.921209076973577,
+     "app": 0.921209076973577,
+     "rel_err": 0.0
+    },
+    "avg_dscr": {
+     "cell": "Results!C7",
+     "oracle": 1.0939462170607734,
+     "app": 1.09394621706077,
+     "rel_err": 3.044636950090972e-15
+    },
+    "npv": {
+     "cell": "Results!C8",
+     "oracle": -312.8447802427505,
+     "app": -312.844780242751,
+     "rel_err": 1.6352862571346261e-15
+    }
+   },
+   "tariff_mapping_before_scenario": "editable",
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 3.553,
+    "equity_irr": {
+     "oracle": 0.10745852332128802,
+     "app": 0.107458523321288,
+     "rel_err": 2.5829105740307903e-16
+    },
+    "project_irr": {
+     "oracle": 0.08483441800088676,
+     "app": 0.0848344180008867,
+     "rel_err": 6.543470508712346e-16
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range CashFlow!D19:O19 stops before 8 adjacent populated cell(s) (P19\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.disconnected_assumption",
+     "description": "\"Target equity IRR\" (0.15) is not used by any formula, so changing it has no effect."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.disconnected_assumption",
+     "description": "\"Ceiling tariff (tender)\" (3.1 INR/kWh) is not used by any formula, so changing it has no effect."
+    },
+    {
+     "severity": "low",
+     "issue_class": "suspected_issue",
+     "category": "model_health.competing_assumption",
+     "description": "Hidden sheet \"Old assumptions (2024)\" holds \"Levelised tariff\" = 3.553, while visible \"Levelised tariff\" = 3.23; the hidden value is not used."
+    },
+    {
+     "severity": "low",
+     "issue_class": "suspected_issue",
+     "category": "model_health.competing_assumption",
+     "description": "Hidden sheet \"Old assumptions (2024)\" holds \"Capacity (MW)\" = 375, while visible \"Capacity (MW)\" = 250; the hidden value is not used."
+    }
+   ]
+  },
+  "V06_generic_irr_dup_tariff": {
+   "seconds": 3.2,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 21,
+     "wrong_confident": 0,
+     "acceptable_ask": 3,
+     "acceptable_abstain": 4,
+     "missed": 0,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 0,
+     "present": 21
+    },
+    "auto_resolved": 21,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 21,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C3",
+      "alternatives": [
+       "Inputs!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Inputs!C4",
+      "alternatives": [
+       "Inputs!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C5",
+      "alternatives": [
+       "Inputs!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Inputs!C6",
+       "Inputs!C21"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "multiple_candidates"
+      ]
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Inputs!C8",
+      "alternatives": [
+       "Inputs!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Inputs!C9",
+      "alternatives": [
+       "Inputs!C9"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C9"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Inputs!C10",
+      "alternatives": [
+       "Inputs!C10"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C10"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Inputs!C11",
+      "alternatives": [
+       "Inputs!C11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C13",
+      "alternatives": [
+       "Inputs!C13"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C13"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Inputs!C14",
+      "alternatives": [
+       "Inputs!C14"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C14"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C15",
+      "alternatives": [
+       "Inputs!C15"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C15"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Inputs!C16",
+      "alternatives": [
+       "Inputs!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Inputs!C18",
+      "alternatives": [
+       "Inputs!C18"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C18"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Inputs!C19",
+      "alternatives": [
+       "Inputs!C19"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Inputs!C19"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D5",
+      "alternatives": [
+       "CashFlow!D5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA5",
+       "CashFlow!AB5",
+       "CashFlow!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D6",
+      "alternatives": [
+       "CashFlow!D6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA6",
+       "CashFlow!AB6",
+       "CashFlow!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "CashFlow!D8",
+      "alternatives": [
+       "CashFlow!D8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA8",
+       "CashFlow!AB8",
+       "CashFlow!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C16",
+      "alternatives": [
+       "CashFlow!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA16",
+       "CashFlow!AB16",
+       "CashFlow!C16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "CashFlow!C17",
+      "alternatives": [
+       "CashFlow!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "CashFlow!AA17",
+       "CashFlow!AB17",
+       "CashFlow!C17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Results!C4",
+       "Results!C5"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "multiple_candidates",
+       "generic_label"
+      ]
+     },
+     {
+      "concept": "equity_irr",
+      "status": "needs_confirmation",
+      "selected": null,
+      "alternatives": [
+       "Results!C4",
+       "Results!C5"
+      ],
+      "outcome": "acceptable_ask",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "multiple_candidates",
+       "generic_label"
+      ]
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C6",
+      "alternatives": [
+       "Results!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Results!C7",
+      "alternatives": [
+       "Results!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Results!C8",
+      "alternatives": [
+       "Results!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Results!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Results!C4",
+     "oracle": 0.1402181049442467,
+     "app": 0.140218104944247,
+     "rel_err": 2.177403067124003e-15
+    },
+    "equity_irr": {
+     "cell": "Results!C5",
+     "oracle": 0.2177129444903031,
+     "app": 0.217712944490303,
+     "rel_err": 3.824610752558878e-16
+    },
+    "min_dscr": {
+     "cell": "Results!C6",
+     "oracle": 1.2351753194145025,
+     "app": 1.2351753194145,
+     "rel_err": 1.9774445099284634e-15
+    },
+    "avg_dscr": {
+     "cell": "Results!C7",
+     "oracle": 1.457944614829541,
+     "app": 1.45794461482954,
+     "rel_err": 6.091990125454585e-16
+    },
+    "npv": {
+     "cell": "Results!C8",
+     "oracle": 168.69482194993645,
+     "app": 168.694821949936,
+     "rel_err": 2.695680552787918e-15
+    }
+   },
+   "tariff_mapping_before_scenario": "not_editable",
+   "explicit_user_mapping": 200,
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 2.981,
+    "equity_irr": {
+     "oracle": 0.26285679611146573,
+     "app": 0.258555460756697,
+     "rel_err": 0.016363797392344115
+    },
+    "project_irr": {
+     "oracle": 0.15733106796669138,
+     "app": 0.153831902766271,
+     "rel_err": 0.02224077701653422
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range CashFlow!D19:M19 stops before 15 adjacent populated cell(s) (N19\u2026)."
+    }
+   ]
+  },
+  "V07_reordered_sheets_rows_annuity": {
+   "seconds": 3.2,
+   "analysis": "succeeded",
+   "baseline": "succeeded",
+   "semantic_status": "succeeded",
+   "semantic": {
+    "tally": {
+     "correct_auto": 24,
+     "wrong_confident": 0,
+     "acceptable_ask": 0,
+     "acceptable_abstain": 4,
+     "missed": 0,
+     "unnecessary_ask": 0,
+     "ask_offering_correct": 0,
+     "present": 24
+    },
+    "auto_resolved": 24,
+    "precision_auto": 1.0,
+    "recall": 1.0,
+    "recall_denominator": 24,
+    "rows": [
+     {
+      "concept": "capacity_ac_mw",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C3",
+      "alternatives": [
+       "Assumptions!C3"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C3"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "cuf",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C4",
+      "alternatives": [
+       "Assumptions!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "degradation",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C5",
+      "alternatives": [
+       "Assumptions!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tariff",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C6",
+      "alternatives": [
+       "Assumptions!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_per_mw",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C7",
+      "alternatives": [
+       "Assumptions!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_year1",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C8",
+      "alternatives": [
+       "Assumptions!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "opex_escalation",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C9",
+      "alternatives": [
+       "Assumptions!C9"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C9"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_share",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C10",
+      "alternatives": [
+       "Assumptions!C10"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C10"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "interest_rate",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C11",
+      "alternatives": [
+       "Assumptions!C11"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C11"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "loan_tenor",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C12",
+      "alternatives": [
+       "Assumptions!C12"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "tax_rate",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C13",
+      "alternatives": [
+       "Assumptions!C13"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C13"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "discount_rate",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C14",
+      "alternatives": [
+       "Assumptions!C14"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C14"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "capex_total",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C16",
+      "alternatives": [
+       "Assumptions!C16"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C16"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "debt_amount",
+      "status": "auto_resolved",
+      "selected": "Assumptions!C17",
+      "alternatives": [
+       "Assumptions!C17"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Assumptions!C17"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "annual_generation",
+      "status": "auto_resolved",
+      "selected": "Ops & Finance!D5",
+      "alternatives": [
+       "Ops & Finance!D5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Ops & Finance!D10",
+       "Ops & Finance!D11",
+       "Ops & Finance!D12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "revenue",
+      "status": "auto_resolved",
+      "selected": "Ops & Finance!E5",
+      "alternatives": [
+       "Ops & Finance!E5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Ops & Finance!E10",
+       "Ops & Finance!E11",
+       "Ops & Finance!E12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "ebitda",
+      "status": "auto_resolved",
+      "selected": "Ops & Finance!G5",
+      "alternatives": [
+       "Ops & Finance!G5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Ops & Finance!G10",
+       "Ops & Finance!G11",
+       "Ops & Finance!G12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_cash_flow",
+      "status": "auto_resolved",
+      "selected": "Ops & Finance!O4",
+      "alternatives": [
+       "Ops & Finance!O4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Ops & Finance!O10",
+       "Ops & Finance!O11",
+       "Ops & Finance!O12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_cash_flow",
+      "status": "auto_resolved",
+      "selected": "Ops & Finance!P4",
+      "alternatives": [
+       "Ops & Finance!P4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Ops & Finance!P10",
+       "Ops & Finance!P11",
+       "Ops & Finance!P12"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "project_irr",
+      "status": "auto_resolved",
+      "selected": "Summary!C4",
+      "alternatives": [
+       "Summary!C4"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!C4"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "equity_irr",
+      "status": "auto_resolved",
+      "selected": "Summary!C5",
+      "alternatives": [
+       "Summary!C5"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!C5"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "min_dscr",
+      "status": "auto_resolved",
+      "selected": "Summary!C6",
+      "alternatives": [
+       "Summary!C6"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!C6"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "avg_dscr",
+      "status": "auto_resolved",
+      "selected": "Summary!C7",
+      "alternatives": [
+       "Summary!C7"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!C7"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "npv",
+      "status": "auto_resolved",
+      "selected": "Summary!C8",
+      "alternatives": [
+       "Summary!C8"
+      ],
+      "outcome": "correct_auto",
+      "acceptable_auto": [
+       "Summary!C8"
+      ],
+      "confidence": null,
+      "reasons": []
+     },
+     {
+      "concept": "insurance",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "ppa_term",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "project_life",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     },
+     {
+      "concept": "target_return",
+      "status": "not_found",
+      "selected": null,
+      "alternatives": [],
+      "outcome": "acceptable_abstain",
+      "acceptable_auto": [],
+      "confidence": null,
+      "reasons": [
+       "no cell with sufficient evidence"
+      ]
+     }
+    ]
+   },
+   "editable_input_violations": [],
+   "financial": {
+    "project_irr": {
+     "cell": "Summary!C4",
+     "oracle": 0.09057143173073212,
+     "app": 0.0905714317307323,
+     "rel_err": 1.991922155298909e-15
+    },
+    "equity_irr": {
+     "cell": "Summary!C5",
+     "oracle": 0.11932760774624696,
+     "app": 0.11932760774624,
+     "rel_err": 5.826624553221816e-14
+    },
+    "min_dscr": {
+     "cell": "Summary!C6",
+     "oracle": 0.8881303160260922,
+     "app": 0.888130316026093,
+     "rel_err": 1.0000541628555686e-15
+    },
+    "avg_dscr": {
+     "cell": "Summary!C7",
+     "oracle": 0.9914470687378847,
+     "app": 0.991447068737885,
+     "rel_err": 3.359401806609224e-16
+    },
+    "npv": {
+     "cell": "Summary!C8",
+     "oracle": 36.16206858166629,
+     "app": 36.1620685816663,
+     "rel_err": 1.9648840999110774e-16
+    }
+   },
+   "tariff_mapping_before_scenario": "editable",
+   "scenario_tariff_plus_10pct": {
+    "status": "succeeded",
+    "error": null,
+    "tariff": 2.706,
+    "equity_irr": {
+     "oracle": 0.14690386693189572,
+     "app": 0.146903866931896,
+     "rel_err": 1.889369980199114e-15
+    },
+    "project_irr": {
+     "oracle": 0.1028508364947397,
+     "app": 0.102850836494738,
+     "rel_err": 1.646160760821772e-14
+    }
+   },
+   "issues": [
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "model_health.calculation_range",
+     "description": "AVERAGE range 'Ops & Finance'!R5:R14 stops before 15 adjacent populated cell(s) (R15\u2026)."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "methodology.project_cf_financing",
+     "description": "Project (unlevered) cash flow depends on financing assumptions (Debt share (gearing)). A project IRR is normally independent of how the project is financed."
+    },
+    {
+     "severity": "medium",
+     "issue_class": "suspected_issue",
+     "category": "methodology.equity_debt_service",
+     "description": "Equity cash flow does not depend on the interest rate: debt service may be missing."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1339 @@
+{
+  "baseline_14pct": {
+    "outcome": "NO_BID",
+    "walk_away": 2.61,
+    "range": [
+      null,
+      null
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.6039,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.14,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "target_12_5pct": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.49,
+    "range": [
+      2.49,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4884,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "threshold_30pct": {
+    "outcome": "NO_BID",
+    "walk_away": 2.61,
+    "range": [
+      null,
+      null
+    ],
+    "ceiling": 2.56,
+    "breakeven": 2.6039,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.3,
+      "min_comparables": 5,
+      "target_equity_irr": 0.14,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "threshold_90pct": {
+    "outcome": "NO_BID",
+    "walk_away": 2.61,
+    "range": [
+      null,
+      null
+    ],
+    "ceiling": 2.51,
+    "breakeven": 2.6039,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.9,
+      "min_comparables": 5,
+      "target_equity_irr": 0.14,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "min_comparables_20": {
+    "outcome": "INSUFFICIENT_EVIDENCE",
+    "walk_away": 2.61,
+    "range": [
+      null,
+      null
+    ],
+    "ceiling": null,
+    "breakeven": 2.6039,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 20,
+      "target_equity_irr": 0.14,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "step_0_05": {
+    "outcome": "NO_BID",
+    "walk_away": 2.65,
+    "range": [
+      null,
+      null
+    ],
+    "ceiling": 2.5,
+    "breakeven": 2.6039,
+    "n": 13,
+    "scaling": {
+      "evaluated": 1,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.23,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.23 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.14,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.05,
+        "points": 5
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "full_allocation_only": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.49,
+    "range": [
+      2.49,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4884,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "full",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "ties_conditional": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.49,
+    "range": [
+      2.49,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4884,
+    "n": 13,
+    "scaling": {
+      "evaluated": 7,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.6936,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "conditional",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "refuse_optional_partials": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.49,
+    "range": [
+      2.49,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4884,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "refuse_if_below_target",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "mandatory_partials_must_meet": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.49,
+    "range": [
+      2.49,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4884,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.692,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135582541842861,
+          "irr_partial": 0.128696241228717,
+          "gap_pp": -0.6886300614143998,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136884958698076,
+          "irr_partial": 0.129981803525172,
+          "gap_pp": -0.6903155172903991,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.138188653883325,
+          "irr_partial": 0.131268857599948,
+          "gap_pp": -0.6919796283376994,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": true,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "no_partial_awards": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.49,
+    "range": [
+      2.49,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4884,
+    "n": 13,
+    "scaling": {
+      "evaluated": 0,
+      "note": "No partial awards occurred in the replay."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {},
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "three_comparables_excluded": {
+    "outcome": "NO_BID",
+    "walk_away": 2.61,
+    "range": [
+      null,
+      null
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.6039,
+    "n": 10,
+    "scaling": {
+      "evaluated": 3,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.6869,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132981508131277,
+          "irr_partial": 0.130681376597261,
+          "gap_pp": -0.2300131534015981,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.127412160059086,
+          "gap_pp": -0.6869234614830994,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.134281394673917,
+          "irr_partial": 0.131975767743044,
+          "gap_pp": -0.2305626930872995,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": true,
+      "note": "Equity IRR changes by up to 0.69 pp at partial capacity: the model has costs or items that do not scale with MW (see Model health)."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.14,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "original",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {
+        "categories": null,
+        "date_from": null,
+        "date_to": null,
+        "exclude_undersubscribed": false,
+        "exclude_ids": [
+          "MOCK-2023-002",
+          "MOCK-2023-005",
+          "MOCK-2023-008"
+        ]
+      },
+      "comparable_auctions": [
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  },
+  "corrected_model": {
+    "outcome": "BID_RANGE",
+    "walk_away": 2.5,
+    "range": [
+      2.5,
+      2.54
+    ],
+    "ceiling": 2.54,
+    "breakeven": 2.4912,
+    "n": 13,
+    "scaling": {
+      "evaluated": 6,
+      "unevaluated": [],
+      "max_irr_gap_pp": 0.0,
+      "examples": [
+        {
+          "tariff": 2.55,
+          "mw": 100.0,
+          "irr_full": 0.132614119351535,
+          "irr_partial": 0.132614119351535,
+          "gap_pp": 0.0,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 50.0,
+          "irr_full": 0.133913148783572,
+          "irr_partial": 0.133913148783572,
+          "gap_pp": 0.0,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.56,
+          "mw": 100.0,
+          "irr_full": 0.133913148783572,
+          "irr_partial": 0.133913148783572,
+          "gap_pp": 0.0,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.57,
+          "mw": 50.0,
+          "irr_full": 0.135213450488324,
+          "irr_partial": 0.135213450488324,
+          "gap_pp": 0.0,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.58,
+          "mw": 50.0,
+          "irr_full": 0.136515033618399,
+          "irr_partial": 0.136515033618399,
+          "gap_pp": 0.0,
+          "npv_full": null,
+          "npv_partial": null
+        },
+        {
+          "tariff": 2.59,
+          "mw": 50.0,
+          "irr_full": 0.137817906908058,
+          "irr_partial": 0.137817906908058,
+          "gap_pp": 0.0,
+          "npv_full": null,
+          "npv_partial": null
+        }
+      ],
+      "capacity_supported": true,
+      "fixed_or_non_scaling_items": false,
+      "note": "Equity IRR is unchanged at partial capacity: costs scale with MW in this model."
+    },
+    "policy": {
+      "competitiveness_threshold": 0.5,
+      "min_comparables": 5,
+      "target_equity_irr": 0.125,
+      "min_dscr_covenant": null,
+      "allocation_counts_as": "any",
+      "min_allocation_share": 0.5,
+      "optional_partial_policy": "accept",
+      "partial_feasibility_required": false,
+      "tie_policy": "lose",
+      "capacity_mode": "historical",
+      "market_shift": 0.0,
+      "view": "corrected",
+      "tariff_grid": {
+        "from": 2.45,
+        "to": 2.65,
+        "step": 0.01,
+        "points": 21
+      },
+      "comparable_filter": {
+        "categories": null,
+        "date_from": null,
+        "date_to": null,
+        "exclude_undersubscribed": false,
+        "exclude_ids": []
+      },
+      "comparable_auctions": [
+        "MOCK-2023-002",
+        "MOCK-2023-005",
+        "MOCK-2023-008",
+        "MOCK-2024-015",
+        "MOCK-2024-020",
+        "MOCK-2024-022",
+        "MOCK-2025-024",
+        "MOCK-2025-028",
+        "MOCK-2025-029",
+        "MOCK-2025-033",
+        "MOCK-2026-036",
+        "MOCK-2026-038",
+        "MOCK-2026-040"
+      ],
+      "target_source": "bid settings"
+    }
+  }
+}
